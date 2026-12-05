@@ -1363,7 +1363,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "C.39.SA",
-      "title": "Choose Composition Scales and Model Abstraction for the Task",
+      "title": "Choose Which Parts and Wholes Matter and What the Model Must Distinguish",
       "staticPath": "/generated/patterns/C.39.SA"
     },
     {
