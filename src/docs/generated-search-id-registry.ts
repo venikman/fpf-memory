@@ -1048,7 +1048,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "C.23",
-      "title": "MethodFamily Evidence & Maturity (Method‑SoS‑LOG)",
+      "title": "Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)",
       "staticPath": "/generated/patterns/C.23"
     },
     {
@@ -1130,6 +1130,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "C.29.BB",
       "title": "Construct a Balance across a Boundary",
       "staticPath": "/generated/patterns/C.29.BB"
+    },
+    {
+      "id": "C.29.PO",
+      "title": "Establish What an Order Allows You to Conclude",
+      "staticPath": "/generated/patterns/C.29.PO"
     },
     {
       "id": "C.30",
@@ -1493,12 +1498,12 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "D.2",
-      "title": "Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)",
+      "title": "Identify Who May Benefit or Bear Harm",
       "staticPath": "/generated/patterns/D.2"
     },
     {
       "id": "D.3",
-      "title": "Describe an Ethical Conflict Across Levels or Scopes",
+      "title": "Describe the Claims and Grounds of an Ethical Conflict",
       "staticPath": "/generated/patterns/D.3"
     },
     {
@@ -2023,7 +2028,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "G.8",
-      "title": "Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)",
+      "title": "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)",
       "staticPath": "/generated/patterns/G.8"
     },
     {
