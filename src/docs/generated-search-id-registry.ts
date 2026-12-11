@@ -1367,6 +1367,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.39.SA"
     },
     {
+      "id": "C.39.SMS",
+      "title": "Build and Revise a Methodological Synthesis across Schools and Practices",
+      "staticPath": "/generated/patterns/C.39.SMS"
+    },
+    {
       "id": "C.39.WA",
       "title": "Develop an Account of the Whole Subject",
       "staticPath": "/generated/patterns/C.39.WA"
