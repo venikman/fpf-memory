@@ -1,12 +1,12 @@
 {
   "channel": "latest-published",
-  "sourceHash": "sha256:eb5ac5a845470de9a4bf6130ca7c35b169012e35af3d128660fc7629830ab423",
+  "sourceHash": "sha256:65606e0691c79bed46df5914fb5a6c5f89c8f7209cb1e9286f1f6048e2be192c",
   "compilerFingerprint": "sha256:71717c5d1549dd347d55c7033d2a4e0998c08f3f521d45ef4a6e6a0c8310d239",
-  "upstreamRef": "b979177afe56d41b5ee157f4379f0b99ad6ef709",
+  "upstreamRef": "69df9e4bd94a70c5f8a8b01779f13821beaf8edd",
   "upstreamRepoUrl": "https://github.com/ailev/FPF",
-  "upstreamCommittedAt": "2026-12-13T02:02:32Z",
+  "upstreamCommittedAt": "2026-12-13T18:17:31Z",
   "specPath": "published/current/FPF-Spec.md",
   "snapshotPath": "published/current/fpf-index/snapshot.json",
-  "specBytes": 19731970,
-  "publishedAt": "2026-12-13T02:02:32Z"
+  "specBytes": 19773332,
+  "publishedAt": "2026-12-13T18:17:31Z"
 }
