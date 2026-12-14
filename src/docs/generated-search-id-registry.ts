@@ -388,7 +388,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "A.11.OP",
-      "title": "Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement",
+      "title": "Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory",
       "staticPath": "/generated/patterns/A.11.OP"
     },
     {
@@ -1358,7 +1358,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "C.39.RQ",
-      "title": "Construct Situated Method Requirements",
+      "title": "Derive Criteria for a Method in Use",
       "staticPath": "/generated/patterns/C.39.RQ"
     },
     {
@@ -1943,7 +1943,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "F.10",
-      "title": "Apply and Interpret Evidence, Standard and Requirement Statuses",
+      "title": "Apply and Interpret Evidence, Standard and Clause Statuses",
       "staticPath": "/generated/patterns/F.10"
     },
     {
