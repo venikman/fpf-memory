@@ -1087,6 +1087,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.27"
     },
     {
+      "id": "C.27.RTA",
+      "title": "Relate the Timing of Work across a System and Its Creators",
+      "staticPath": "/generated/patterns/C.27.RTA"
+    },
+    {
       "id": "C.27.TA",
       "title": "Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness",
       "staticPath": "/generated/patterns/C.27.TA"
@@ -1495,6 +1500,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "C.43",
       "title": "Connect Observation, Choice and Action in Control",
       "staticPath": "/generated/patterns/C.43"
+    },
+    {
+      "id": "C.44",
+      "title": "Engineer Attention Control for Work with Multiple Demands",
+      "staticPath": "/generated/patterns/C.44"
     },
     {
       "id": "D.1",
