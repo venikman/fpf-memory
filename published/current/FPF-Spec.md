@@ -359,20 +359,20 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.23 | **Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)** | Stable | *Keywords:* MethodFamily, evidence, admission rules, admit, degrade, abstain, selector. *Queries:* "Which evidence establishes suitability for this use?", "When does the available evidence support only a narrower use?", "What could reopen an admission decision?" | **Builds on:** G.5, G.4, C.22, B.3. |
 | C.24 | **Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)** | Stable | Plan admitted Methods after the action is fixed. Can I still act on a test result? How much must be free before each call? When can I reorder calls? Return a CallPlan or CheckpointReturn. Reopen the commission, prescription or decision if the action changes. *Keywords:* agentic tool-use, call planning, service calls, route probe. | **Builds on:** A.15, A.15.1, A.15.2, B.1.6, C.16, A.10, B.3, C.18, C.19. **Coordinates with:** planned C.5, E.23, C.11, C.25, C.28, C.40.JF, C.44, G.5, G.6, G.9. |
 | C.25 | **Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle** | Stable | *Keywords:* quality bundle, -ility, quality family, scope, mechanisms, status, window, viability envelope, proxy, failure mode. *Queries:* "When is one characteristic enough?", "How many requests met every condition?", "Will a substitute need more space across a range of repairs?", "When does viability need C.26.3?" | **Builds on:** A.2.6, A.6.1, C.16, B.3. **Coordinates with:** C.16.Q, A.15, C.24, C.26.3. |
-| C.26 | **Quantum-Like Modeling Lens** | Stable | *Keywords:* quantum-like, QL-lite, QL-NQ, probe frame, order effect, incompatible probes, instrument update, state export, source-loss coarsening, minimal admissible output. *Queries:* "When is quantum-like useful as a mathematical lens in FPF?", "What representational mistake does QL-lite prevent?", "How do I use QL without making a physical quantum claim?" | **Builds on:** C.11, C.16, A.6, A.10, B.3, F.9, A.6.3.CSC, A.6.3.RT. **Constrains:** C.26.1-C.26.3. **Coordinates with:** A.15, C.25, C.18, C.19. |
-| C.26.1 | **Probe-Coupled Boundary Interaction** | Stable | *Keywords:* probe-coupled boundary, passive read, dashboard as instrument, workshop as state-changing interaction, API read, survey, bridge result, export loss, evidence window. *Queries:* "When does a dashboard, workshop, metric, or API read change what it reports?", "How do I stop treating a boundary interaction as a passive read?", "When should a probe-coupled case apply evidence or assurance patterns?" | **Builds on:** C.26, A.6, A.6.B, A.6.P, A.10, B.3, C.16, F.9, A.15. **Coordinates with:** C.26.2, C.26.3. |
-| C.26.2 | **Enacted Distributed State Evidence** | Stable | Establish what distributed participants accomplished together by tracing their contributions and connections in the relevant period. A single record can carry the evidence the claim needs. *Queries:* "What observation connects these participants' work?", "What would distinguish coordination from parallel responses?", "Which claim about the collective does the available evidence support?" | **Builds on:** C.26, A.15, A.10, B.3, F.9, C.16. **Coordinates with:** C.26.1, C.26.3. |
-| C.26.3 | **Viability-Envelope Boundary Regulation** | Stable | *Keywords:* viability envelope, homeostasis, allostasis, boundary regulation, sensor/probe/actuator split, metric-induced distortion, service viability, quality bundle, failure mode. *Queries:* "When is viability more than one green metric?", "How do boundary probes or metrics change a viability envelope?", "When does a service split or support load need envelope regulation?" | **Builds on:** C.26, C.25, U.Dynamics, A.6, A.15, C.16, A.10, B.3, A.3, A.19, C.18, C.19. **Coordinates with:** C.26.1, C.26.2. |
-| C.27 | **Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change** | Stable | *Keywords:* temporal claim adequacy, temporal claim, state reading, rate reading, temporal trend, rate-change, intervention-sensitive temporal change, effort window, resistance/inertia, rhythm/cadence, throughput, recovery, braking, coasting, stabilization, dynamic benchmark. *Queries:* "When does a speed, rhythm, throughput, or recovery claim need temporal adequacy?", "How do I separate state, rate, and intervention-sensitive rate-change?", "When is faster improvement not enough for benchmark, quality, viability, or QL claims?" | **Builds on:** C.16, A.3.3, B.1.4, B.1.6. **Coordinates with:** C.27.TA, A.3.4, C.18.1, C.19, C.22.1, C.24, C.25, C.26, C.26.3, G.9, A.10, B.3. |
-| C.27.TA | **Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness** | Stable | *Keywords:* temporal aspect, time window, freshness, currentness, rhythm, cadence, validity window, recovery timing. *Queries:* "Which time relation matters for this claim or object?", "How do I state freshness, rhythm, latency, or validity window without turning it into evidence, work, or dynamics law?" | **Builds on:** A.3.4, A.3.3, C.27, E.24. **Coordinates with:** A.10, B.3, A.15.1, A.15.2, A.20, A.21, C.16, C.29, E.18, G.11. |
-| C.27.RTA | **Relate the Timing of Work across a System and Its Creators** | Stable | *Keywords:* system in use, creator network, operating time, creation and development time, methodological time, temporal reference, anticipation, delayed observation, prospective memory. *Queries:* "What could I have known in time to decide?", "When must a new capability be ready to make a difference in use?" | **Builds on:** C.27.TA, A.6.P.RI, A.15.8. **Coordinates with:** A.1.STM, A.22.CGUS, C.39, C.43, E.18.NET. |
-| C.28 | **CausalUse-CAL: Causal-Use Questions, Identification, and Realizability** | Stable | *Keywords:* causal-use question, causality ladder, association, intervention, counterfactual, Pearl Causal Hierarchy, Structural Causal Model, causal diagram, causal estimand, identification, counterfactual sampling realizability, causal support components, CausalUseSupportResult, target trial, causal fairness, off-policy causal evaluation, causal-RL evaluation. *Queries:* "Can I say this caused that?", "Is this intervention claim supported?", "What evidence supports a counterfactual claim?", "When does a fairness metric need causal support?", "Is simulation enough for a counterfactual claim?", "Which pattern handles causal benchmark parity?", "When does the current question call for association, measurement, temporal analysis, QL modeling or an ordinary description rather than a causal claim?" | **Builds on:** A.10, B.3, C.11, C.19, C.24, C.26, C.27, D.5, G.5, G.9. **Coordinates with:** A.2.4, A.3.2, A.6, A.15, C.16, G.11. |
-| C.28.CM | **Construct and Challenge a Causal Model** | Stable | Start with the outcome to explain or change. Choose variables and mechanisms that can distinguish the competing accounts at the scales the question requires. Compare their consequences under observation, recording, selection and intervention. Use an existing model where it already answers the question. *Queries:* "Which differences among parts could change this account of the whole?", "Which observation or change would distinguish these explanations?" | **Coordinates with:** B.5.FM, B.5.2, C.16, C.27, C.28, C.28.MR, C.29, C.11.DUA and A.15.9. |
-| C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
+| C.26 | **Quantum-Like Modeling Lens** | Stable | *Keywords:* quantum-like, QL-lite, QL-NQ, probe frame, QQ equality, order effect, incompatible probes, instrument update, state export, source-loss coarsening, minimal admissible output. *Queries:* "What does reversing two questions predict?", "When is quantum-like useful as a mathematical lens in FPF?", "What representational mistake does QL-lite prevent?", "How do I use QL without making a physical quantum claim?" | **Builds on:** C.11, C.16, A.6, A.10, B.3, F.9, A.6.3.CSC, A.6.3.RT. **Constrains:** C.26.1-C.26.3. **Coordinates with:** A.15, C.25, C.18, C.19. |
+| C.26.1 | **Probe-Coupled Boundary Interaction** | Stable | *Keywords:* probe-coupled boundary, passive read, dashboard as instrument, workshop as state-changing interaction, API read, survey, bridge result, export loss, evidence window. *Queries:* "Why did reversing the checks change the results?", "When does a dashboard, workshop, metric, or API read change what it reports?", "How do I stop treating a boundary interaction as a passive read?", "When should a probe-coupled case apply evidence or assurance patterns?" | **Builds on:** C.26, A.6, A.6.B, A.6.P, A.10, B.3, C.16, F.9, A.15. **Coordinates with:** C.26.2, C.26.3. |
+| C.26.2 | **Enacted Distributed State Evidence** | Stable | Establish what distributed participants accomplished together by tracing their contributions and connections in the relevant period. A single record can carry the evidence the claim needs. *Queries:* "Did the next participant use the result?", "What observation connects these participants' work?", "What would distinguish coordination from parallel responses?", "Which claim about the collective does the available evidence support?" | **Builds on:** C.26, A.15, A.10, B.3, F.9, C.16. **Coordinates with:** C.26.1, C.26.3. |
+| C.26.3 | **Viability-Envelope Boundary Regulation** | Stable | *Keywords:* viability envelope, homeostasis, allostasis, boundary regulation, sensor/probe/actuator split, metric-induced distortion, service viability, quality bundle, failure mode. *Queries:* "Can we afford to find out?", "When is viability more than one green metric?", "How do boundary probes or metrics change a viability envelope?", "When does a service split or support load need envelope regulation?" | **Builds on:** C.26, C.25, U.Dynamics, A.6, A.15, C.16, A.10, B.3, A.3, A.19, C.18, C.19. **Coordinates with:** C.26.1, C.26.2. |
+| C.27 | **Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change** | Stable | *Keywords:* temporal claim adequacy, temporal claim, state reading, rate reading, temporal trend, rate-change, intervention-sensitive temporal change, effort window, resistance/inertia, rhythm/cadence, throughput, recovery, braking, coasting, stabilization, dynamic benchmark. *Queries:* "Did the limit hold between readings?", "When does a speed, rhythm, throughput, or recovery claim need temporal adequacy?", "How do I separate state, rate, and intervention-sensitive rate-change?", "When is faster improvement not enough for benchmark, quality, viability, or QL claims?" | **Builds on:** C.16, A.3.3, B.1.4, B.1.6. **Coordinates with:** C.27.TA, C.27.RTA, C.16.IR, A.3.4, C.18.1, C.19, C.22.1, C.24, C.25, C.26, C.26.3, G.9, A.10, B.3. |
+| C.27.TA | **Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness** | Stable | *Keywords:* temporal aspect, time window, freshness, currentness, rhythm, cadence, validity window, recovery timing. *Queries:* "Which report is freshest and which one still helps?", "Which time relation matters for this claim or object?", "How do I state freshness, rhythm, latency, or validity window without turning it into evidence, work, or dynamics law?" | **Builds on:** A.3.4, A.3.3, C.27, E.24. **Coordinates with:** A.10, B.3, A.15.1, A.15.2, A.20, A.21, C.16, C.29, E.18, G.11. |
+| C.27.RTA | **Relate the Timing of Work across a System and Its Creators** | Stable | *Keywords:* system in use, creator network, operating time, creation and development time, methodological time, temporal reference, anticipation, delayed observation, prospective memory. *Queries:* "How long can we still wait for a report?", "What could I have known in time to decide?", "When must a new capability be ready to make a difference in use?" | **Builds on:** C.27.TA, A.6.P.RI, A.15.8. **Coordinates with:** A.1.STM, A.22.CGUS, C.27, C.29.1, C.39, C.43, C.44, E.18.NET. |
+| C.28 | **CausalUse-CAL: Causal-Use Questions, Identification, and Realizability** | Stable | *Keywords:* causal-use question, causality ladder, association, intervention, counterfactual, Pearl Causal Hierarchy, Structural Causal Model, causal diagram, causal estimand, identification, counterfactual sampling realizability, causal support components, CausalUseSupportResult, target trial, causal fairness, off-policy causal evaluation, causal-RL evaluation, natural choice. *Queries:* "Can I say this caused that?", "Is this intervention claim supported?", "What evidence supports a counterfactual claim?", "When does a fairness metric need causal support?", "Is simulation enough for a counterfactual claim?", "Which pattern handles causal benchmark parity?", "When does the current question call for association, measurement, temporal analysis, QL modeling or an ordinary description rather than a causal claim?", "Would reversing the initial choice help?" | **Builds on:** A.10, B.3, C.11, C.19, C.24, C.26, C.27, D.5, G.5, G.9. **Coordinates with:** A.2.4, A.3.2, A.6, A.15, C.16, G.11. |
+| C.28.CM | **Construct and Challenge a Causal Model** | Stable | Start with the outcome to explain or change. Choose variables and mechanisms that can distinguish the competing accounts at the scales the question requires. Compare their consequences under observation, recording, selection and intervention. Use an existing model where it already answers the question. *Queries:* "Which differences among parts could change this account of the whole?", "Which observation or change would distinguish these explanations?", "Does asking for a choice change it?", "How can I check d-separation without listing paths?" | **Coordinates with:** B.5.FM, B.5.2, C.16, C.27, C.28, C.28.MR, C.29, C.11.DUA and A.15.9. |
+| C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?", "What proposal would the changed search generate?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
 | C.29 | **Mathematical Lens Use** | Stable | Use when a mathematical representation could expose a needed relation, invariant, obstruction, approximation or resource limit, or when a result is being carried beyond the representation's supported use. Construct the correspondence, derive a consequence and return its meaning and limits to the working question. *Queries:* "Which mathematical construction answers this question?", "What does it preserve or lose?", "What changes in the project if this consequence holds?" | **Builds on:** A.1.1, A.6.P, A.6.RCD, A.3.3, A.19, A.10, A.15, B.3, C.16, E.17.EFP, E.17.ID.CR, A.6.3.RT, A.6.3.CSC and F.9. **Related Methods:** C.29.1, C.29.2, C.29.3 and C.29.BB. **Coordinates with:** B.5.MPC, C.26, C.28 and C.39. |
-| C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold? Which individual results must I keep with row and column totals?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
-| C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "Will finer approximations ever settle the comparison?", "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
-| C.29.3 | **Computational Realization** | Stable | Use when a computation and a candidate executing system are available but their connection is unsettled. Relate preparation, system operation and readout; compare the interpreted result with the required equality, bound or behavior. *Queries:* "What does this command make the system do?", "Do range, timing or shared state invalidate the result?", "Do correct individual outputs compose into the required joint result?" | **Coordinates with:** C.29.2 for computation, A.6.1 for realization, A.3.3 for state, C.16 for observation, and B.5.MPC for the joint physical question. |
+| C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "What could each group have contributed to the total?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold? Which individual results must I keep with row and column totals?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
+| C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "When does capacity tell me every attainable amount?", "Will finer approximations ever settle the comparison?", "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
+| C.29.3 | **Computational Realization** | Stable | Use when a computation and a candidate executing system are available but their connection is unsettled. Relate preparation, system operation and readout; compare the interpreted result with the required equality, bound or behavior. *Queries:* "What can I commit before I know the order?", "What does this command make the system do?", "Do range, timing or shared state invalidate the result?", "Do correct individual outputs compose into the required joint result?" | **Coordinates with:** C.29.2 for computation, A.6.1 for realization, A.3.3 for state, C.16 for observation, and B.5.MPC for the joint physical question. |
 | C.29.BB | **Construct a Balance across a Boundary** | Stable | Use when a changing total must be related to transfers, production and removal. Choose an additive quantity and included parts, combine compatible accounts and revise them when the boundary changes. *Queries:* "Which transfers cross this boundary?", "What changes when the connector is included?", "Can a bound settle the question without measuring every term?" | **Coordinates with:** A.3.3.TR for state change, C.29.1 for aggregation, C.29.2 for computational preservation, E.18.2 for flow descriptions, and C.11.DUA for further inquiry. |
 | C.29.PO | **Establish What an Order Allows You to Conclude** | Stable | *Keywords:* partial order, level, grade, rank, ladder, rung, scaleless, scale-free, composition scale, scale invariance. *Queries:* "How many scales do our checks need?", "Which properties must I still check?", "Which cases can I leave out?", "Which sequences can we still rule out?", "Is this pair comparable?", "Does a higher grade cover this task?", "What stays the same across scales?" | **Builds on:** C.29, B.5.MR, A.18. **Coordinates with:** A.19, E.10, C.30.STRAT, C.28, C.18.1. |
 | C.30 | **Architecture and Selected-Structure Adequacy** | Stable | *Keywords:* grounded architecture, ArchitectureRelation, ArchitectureClaim, ArchitectureOf@Context, selected structure, actual and candidate architecture, architecture question, next architecture move. *Queries:* "Which holon and actual or candidate structure are we reasoning about?", "How does the organization of the whole account for the required result, and what would establish that it actually works this way?", "When does the question need description work or candidate synthesis?" | **Builds on:** A.22, C.2.1, A.6.3, A.7, E.17.0, E.17, E.10.D2, F.18. **Coordinates with:** C.30.AD, C.30.ASV, A.6.F, C.30.TFS-REL, C.30.LCA, C.30.ILC, C.32, C.32.MLAO, C.32.CONWAY, C.32.PAD, C.32.ADR, C.32.ADA, C.29, C.16, C.25, C.28, A.19.CPM, A.19.SelectorMechanism, C.18, C.19, G.5, C.11, A.10, B.3, A.20, A.21, A.15. |
@@ -422,7 +422,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.39.RP | **Organize a Repertoire for Method Development** | Stable | A comparison or proposal lacks a usable repertoire. Recover source contributions, variants, evidence and operating conditions; keep candidate status and stop when the receiving use has enough supply. | C.39.MF; F.0.1; A.3.1.DR and A.3.1.MR for distinct recovery questions; G.5 for a needed Method-family registry or selector-facing result; G.11 for an applicable refresh question. |
 | C.39.RQ | **Derive Criteria for a Method in Use** | Stable | What does the recipient need to do? Derive the criteria a way of working has to meet. Separate the contribution from the choice of means and identify what could change each condition. | C.39.MF; C.11 and C.11.DUA for demands and choice; A.3.1; C.32.MWA.PP for arrangements. |
 | C.39.MC | **Continue Method Development from Changed Conditions** | Stable | A new fact changes a connected Method-development question. Obtain the next needed result, preserve unaffected qualifications and reopen the affected questions and dependent uses without making a reading route into Work order. How far should you check a method you might reconsider? If testing stops at the first failure, which test orders will let the next developer reconsider a rejection (§4.4.1)? | C.39; A.3.1.QM, B.1.5.CM and C.32.MWA.PP for distinct results; A.15.7 for ongoing Work choice; A.22.CGUS only when a formal structure is needed. |
-| C.40 | **Develop Branching Search from Reusable Material** | Stable | Use when the work calls for a variant, a way to search, or an account of previous search. Examine a variant for its intended use. To design a search, connect generation, examination and retention. To explain what was tried, follow the actual attempts and their outcomes. If a proposal disappears, check each step separately (§4.2.1) and ask whether the order of arrival can hide the trial (§4.2.2). When can we drop a check that someone else takes over (§4.2.1)? Which selections survive a handover (§4.2.3)? Which findings can share a signal (§4.2.4)? Compare search rules with incomplete records (§4.8.2). Where would a new preference first change the search (§4.8.3)? Which parts of two methods must change together (§4.11.1)? Which combinations let us predict an answer from a parent’s trial (§4.11.2)? Can the team choose without the supplier (§4.11.3)? Which parents can replace one another after a change of grouping (§4.12.1)? Use C.40.CD when problems and ways need development together, and C.40.CU to develop an unfamiliar response into a useful and reproducible application. | **Uses:** professional variation and examination Methods. **Coordinates with:** C.39 for a missing obtaining explanation, C.38 for finite comparison, C.18 for archive and front claims, C.19 for live-pool policy, and C.11 for local choice. |
+| C.40 | **Develop Branching Search from Reusable Material** | Stable | Use when the work calls for a variant, a way to search, or an account of previous search. Examine a variant for its intended use. To design a search, connect generation, examination and retention. To explain what was tried, follow the actual attempts and their outcomes. If a proposal disappears, check each step separately (§4.2.1) and ask whether the order of arrival can hide the trial (§4.2.2). When can we drop a check that someone else takes over (§4.2.1)? Which selections survive a handover (§4.2.3)? Which findings can share a signal (§4.2.4)? Compare search rules with incomplete records (§4.8.2). Where would a new preference first change the search (§4.8.3)? Which parts of two methods must change together (§4.11.1)? Which combinations let us predict an answer from a parent’s trial (§4.11.2)? Can the team choose without the supplier (§4.11.3)? Which parents can replace one another (§4.12.1)? Which losing variants could win after a restriction lifts or a group splits (§4.12.2)? Use C.40.CD when problems and ways need development together, and C.40.CU to develop an unfamiliar response into a useful and reproducible application. | **Uses:** professional variation and examination Methods. **Coordinates with:** C.39 for a missing obtaining explanation, C.38 for finite comparison, C.18 for archive and front claims, C.19 for live-pool policy, and C.11 for local choice. |
 | C.40.CD | **Develop Problems and Ways of Solving Them Together** | Stable | Use when a changed problem affects the way worth trying, and its result can change the next useful question. Construct the problem change, develop the obtaining operation, examine target use and retain the connection to the original need. *Queries:* "What question does this failure or new construction open?", "Which part of the original need does the narrower result answer?", "How do problems and methods develop together?" | **Uses:** B.5.QD, B.5.RC, B.5.TU and C.39.RO. **Coordinates with:** C.40 for material variation; B.5.MPC and B.5.MPC.R for the physical, mathematical and computational connection; C.18 and C.19 for archive and continuation-policy claims; C.11.DUA for worthwhile inquiry. |
 | C.40.CU | **Develop a Useful and Reproducible Use of a Construct** | Stable | Use when an unfamiliar response or a possible use beyond the assigned function needs to become a useful repeatable application. Let the receiving use select the worthwhile probe, compare whole ways of obtaining that use, realize the arrangement and make its conditions and operations recoverable for another occasion or performer. A changed deadline or receiving condition can require a different arrangement without invalidating the original response. | **Builds on:** C.40. **Uses:** C.28.CM, C.16.MR, C.16.IR, C.16.RM, C.38, C.11 and direct domain realization Methods. **Coordinates with:** C.40.CD, C.39.RO, B.1.5.EW, B.1.5.RS and C.32. |
 | C.40.OCN | **Construct a Bounded Opportunity** | Stable | Use when a useful future contribution is unsettled. Connect the problem, proposed promise, the directions needed for the intended use, supports and qualified reachability into one inspectable opportunity or an exact gap. | Uses: C.40.OI, C.40.OC, C.40.NU, C.40.PC, C.40.DC, C.40.JF, C.40.OP, C.40.RQ and A.15.9. Coordinates with: Decision Design; PSDA.19 for a development-direction advising engagement; C.11 for choice. |
@@ -67543,7 +67543,9 @@ Compare speed and cost on one task family. G.5 and G.9 can use that comparison a
 
 The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
-**Find a case that needs the missing choice.** Can the old generator still produce an acceptable answer? Try to construct one. To rule it out, show why each proposal it can produce fails at least one requirement. Running out of search time alone leaves that question open. If the old method works, the case may test recognition of that fact. Look for a permitted change that makes the restriction decisive ([C.40:4.2](https://fpf.tools/C.40:4.2)).
+**What choice has to return?** Suppose a restriction is lifted. If any satisfactory answer will do, try the old generator first. You can test whether the successor notices that the old method suffices. To force a change, find a permitted task on which every answer it can produce fails. Give the reason each fails. An unsuccessful search alone leaves that question open.
+
+If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
 
 **Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. Would securing the service meet the promise? Would teaching the operation? After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
 
@@ -67575,13 +67577,17 @@ To guarantee this, the test must concern a member of the pair. If a material out
 
 For orders AB, AC and BC the early reply can be yes or no. Ask whether the pair contains A. Test A if it does and B otherwise. A service that generates only yes-or-no questions can find this solution.
 
-**Now let the customer allow three replies.** The old question still works. Suppose the customer also adds DE. No material belongs to all three old pairs. So the technician must be able to test at least two different materials, one per order. DE requires a third option, still with only one test per order. The evaluator can now accept questions with three replies, but the old generator can never propose one. A successor could generate groups by choosing test materials instead. A covers AB and AC, B covers BC and D covers DE. Have the customer send the first letter on the list A, B, D that belongs to the pair. Check that the technician can receive any of the three letters and test the indicated material.
+**Now allow three replies.** The old question still works. Suppose the technician wants to test A for AB, C for AC and B for BC. Can the successor design the question? Before the pair is disclosed, each reply must lead to one test. Two replies cannot select three different tests.
+
+Work backwards. Choose a member to test for each pair. Group the pairs by the test chosen and send its name. This generates every deterministic test assignment possible here, up to how the replies are worded. The minimum number of replies for an assignment equals the number of distinct tests it uses. If the generator can propose only yes-or-no questions, change how it forms questions or use another generator. An evaluator that still rejects three replies must change too.
+
+**When must even the old solution change?** Return to supplying any good member of the pair. The technician is free to choose the tests again. Add DE. Keeping the three assignments just requested would require a fourth reply. The three original pairs share no material, so they need at least two tests to choose from. DE needs a third. The customer can send the first member of the list A, B, D that belongs to the pair. The technician still makes one test. Can they receive all three replies and perform the indicated test?
 
 **Could the same technician cover all four orders?** Suppose each material requires its own test fixture. In earlier trials the supplier knew the order and fitted two fixtures, including the one needed for that order. The technician succeeded every time. Now suppose the fixtures must be fixed in place before anyone knows the order. Two cannot suffice, even with the right question. Fit A, B and D if the bench permits it. Otherwise try changing the terms. Could the technician obtain and fit the indicated fixture after the message in time for the test?
 
 **Which restriction matters?** Change what the customer can report in the four-order problem. Suppose the customer knows which material is bad and can say whether the first member of the pair in alphabetical order is good. One bit now suffices. Once the pair is disclosed, supply the first member if the answer was yes and the other otherwise. This works even without the test result.
 
-**Back to the acquisition claim.** Supplying that grouping would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
+**Back to the acquisition claim.** Supplying the assignment of a test to each pair would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
 
 **Comparing costs of adaptation.** In a different example, two research setups, A and B, adapt to the same catalyst-search family. The declared threshold is at least 80 accepted predictions out of the same 100 held-out cases under a fixed validation rule. Both start with the same training corpus and no prior exposure to those held-out cases. Time starts when adaptation begins; the budget counts all adaptation and evaluation calls. The rule checks threshold attainment at the end of each round.
 
@@ -69854,15 +69860,11 @@ Useful outputs:
 
 ### C.26:1 - Problem frame
 
-FPF already has local patterns for decisions, boundaries, bridges, work, measurement, search, and quality bundles. Some architecture cases break when those patterns are applied as if every read, question, dashboard, workshop, bridge, or simplified representation were a passive view of a stable state.
+**What did reversing the questions change?** Perhaps different cases reached the second question, an earlier answer changed a later one, or the report lost the link between them. Start with the ordinary account of the work. For two checks with early stopping use C.26.1 §4.4.1. If an explanation already settles the choice of order, use it.
 
-Use this pattern to examine a possible contextual-model obstruction that the ordinary subject account does not yet settle and that could change the inference or action.
+Use this pattern to examine a possible **contextual-model obstruction**. Which inference requires a shared value, state or probability law across the different conditions of observation? Does the proposed construction permit it? For example, matching all individual distributions may still leave no joint law (§5.1). A different representation may impose a testable restriction on the next observation (§4.6).
 
-Retain a QL use only when a named obstruction is established under stated assumptions—for example, failure of a proposed joint probability law, incompatible probe algebra or an order-sensitive instrument result. A label, diagram, ordinary locality or model plurality does not establish that result. The claim is relative to the specified construction and use; it is not proof that every non-QL treatment must fail.
-
-**What goes wrong if missed.** A dashboard, workshop, metric, bridge, export, or coarsened model is treated as a passive faithful readout even when the probe, frame, publication, or representation shortcut changes what can be inferred.
-
-**What this buys.** The user keeps the ordinary FPF pattern in charge and adds the minimum quantum-like lens needed to prevent that representational mistake.
+Retain a quantum-like (QL) use only when you can establish the specific obstruction under the stated assumptions and show what changes for the inference or action. This leaves open other ways to reach that result. Treating an output as a faithful passive read can cost you the distinction needed for the decision. A bounded finding can tell you which reading to keep, which comparison to drop or what to observe next.
 
 **Identify the claim before the lens.** Name its subject and the interpretation, scope, probe/model frame and comparison conditions on which it depends. Recover an exact C.2.1 episteme or `U.ClaimScope` when the receiving use consumes that identity. For an empirical-grounding claim, test the exact covered claims and direct mappings under C.2.1:4.3; known absence and an unresolved grounding assertion remain different.
 
@@ -69874,26 +69876,9 @@ Cite the same obtaining A.13 assignment occurrence, its declared species, and F.
 
 In FPF, `quantum-like` names a detached mathematical and representational lens, not a physical claim about the target. It is comparable in use to probability, calculus, optimization, or state-space modeling. A QL-lite note can supply a small recognition or conditional comparison. Choose additional mathematical or empirical support from what the receiving use needs the claim to establish, following :12b.
 
-| Working view | Value |
-| --- | --- |
-| Primary reader | Architect, method author, steward, or manager deciding whether QL wording improves a concrete FPF representation. |
-| Primary EntityOfConcern | A local use of quantum-like mathematical language in pattern prose or work guidance. |
-| Admissible move | Admit, select another applicable pattern body, narrow, or escalate the QL wording by ordinary FPF pattern, QL cue, payoff, minimal admissible output, and local stop. |
-| Outside work | Physical quantum claims, general ontology, ordinary uncertainty/complexity, ordinary DDD locality, ordinary compression, and search/regime generation. |
-| What changes in practice | The writer identifies the representational mistake that the lens prevents. |
+An architect, method author, steward or manager can use this test to admit, narrow, replace or further support a particular use of QL mathematics. For a dashboard or API, C.26.1 can tell you whether a read helped create the reported state. For a team, C.26.2 can recover coordination from what the participants did. To protect a function under several constraints, C.26.3 can identify the observations and changes that keep the system viable. Each can answer its own question without QL.
 
-Ordinary modeling questions that can expose a QL need are listed below. C.26.1–C.26.3 also supply independently useful ordinary accounts of probe effects, distributed-state evidence and viability envelopes. Using one of those accounts does not activate QL; the lens requires the residual obstruction stated above.
-
-| Modeling question | Practical gain |
-| --- | --- |
-| Probe-aware design | Design a workshop, dashboard, API read, survey, readiness check, or metric publication as a state-shaping interaction when it is not only a readout. |
-| Comparison-frame discipline | Notice earlier that two options, scores, or judgments cannot be compared in one frame without a bridge, coupling, or declared joint-comparison route. |
-| Export limits | Prevent false cross-context substitution: a carried value, report, or label may not export the same state for the intended use. |
-| Low-recoverability distributed-state reading | Talk about team, organization, market, or service-mesh behavior without reducing the state to one report. |
-| Envelope-first viability | Move from "which single metric wins?" to a viability envelope with variables, sensors, actuators, costs, and failure modes. |
-| Admissible coarsening use | Use a cheaper state representation when it helps, while keeping source, loss, admissible use, non-admissible use, and reopen condition visible. |
-
-Plain glosses:
+**Read the terms in the proposed inference.**
 - `quantum-like`: a detached mathematical or representational lens, not a claim about what the target is made of.
 - `probe`: an operation that both produces an output and may change the represented state or admissible use of the output.
 - `frame`: the exact probe frame, measurement frame, comparison frame, or model frame selected by its subject pattern; the effective reference scheme remains a separate part of the claim-use account.
@@ -69903,37 +69888,9 @@ Plain glosses:
 - `export`: a carried representation whose use may lose timing, coordination, system-role or participation relations, use conditions, confidence, or relation structure.
 - `coarsening`: an intentionally cheaper state representation with declared loss and reopen conditions.
 
-Phrase hygiene:
+A state reading is a claim about that condition. An *instrument* in a model can specify how the interaction yields an outcome and changes the state. In the work itself identify what carried out the operation, including any physical sensor, and what happened to the subject. A claim about a distributed state needs the observations and the organization they support. Any new entity needs its own grounds.
 
-| Risky phrase | Better FPF phrase |
-| --- | --- |
-| Dashboard changed the state. | Name the reported measure and its time. If publication changed how the work was done, identify the change and how it was established. |
-| Metric acted as observer. | Measurement/publication regime functioned as a probe interaction. |
-| Organization knows. | Coordinated work traces support a low-recoverability state reading over a declared collective bearer. |
-| Market is entangled with product team. | Market participants and the product team respond to each other; identify the observed responses and the model used to relate them. |
-| Boundary collapsed after workshop. | State which boundary participants agreed to use, or which practice changed and how the change was established. |
-| State cannot be copied. | No faithful-enough export supports the named receiving use under its effective reference scheme and declared loss. |
-| Same metric in two contexts. | Same-named results under independently recovered measurement and comparison frames; compare only through an admitted joint-comparison route. |
-| Quantum-like service health. | Viability-envelope reading affected by probe, export, or coarsening cue. |
-
-Example style:
-
-| Style | Example |
-| --- | --- |
-| Bad | The team's quantum-like distributed state collapsed after the readiness dashboard observation. |
-| Better | A snapshot captured before publication shows which checks had passed at that time. After publication the team gave priority to the displayed checks. |
-| Best | Use the dated snapshot for the checks it records. If release also depends on later work or on a condition the display omits, recover evidence for that condition under `A.15`, `C.16` or `B.3`. Use `C.26.1` if sampling or publication leaves the reading in doubt. |
-
-Read these terms by the distinctions the model needs.
-
-| Term | What to preserve in use |
-| --- | --- |
-| Probe | An interaction that elicits a reading. Measuring an existing quantity and inserting a physical sensor are two possible cases. |
-| State reading | A claim about the state inferred under the stated conditions. |
-| Frame | Say what governs the comparison, probe or model. A reference to the surrounding context alone leaves this open. |
-| Instrument | The operation that produces a reading may be carried out with a physical device. Identify what the operation does. |
-| Distributed state | Give the observations and the distributed-state reading they support. A new entity requires its own grounds. |
-| Faithful-enough export | State which properties the receiving use needs the transfer to preserve and which losses it permits. |
+For example, suppose a snapshot recorded checks before publication. Afterwards the team gave priority to the displayed checks. Use the snapshot for the earlier results. Recover any later or omitted conditions of release from the work and its evidence. Trace a change in behavior to the publication before attributing it to the display. Likewise, when market participants and a product team seem to respond to each other, describe the observed responses and test the proposed relation.
 
 ### C.26:2 - Problem
 
@@ -69975,48 +69932,9 @@ Application sequence:
 3. State the proposed inference: for example, reading pre-probe state from an output, combining local probabilities, exporting a state claim or using a coarsened representation. Identify the premise that is unsupported or contested.
 4. Use the available observations, procedures or formal objects to test that premise. The ordinary subject method may settle it. For a joint-probability question, compare local outcomes, their overlap marginals and the conditions of the proposed common law; :5.1 gives a finite construction and impossibility argument. For a probe effect, use C.26.1's procedure-and-timing reconstruction; for another formal obstruction, use its stated definition and argument.
 5. Return the supported result: an adequate ordinary account, an unresolved premise, or a named obstruction and its consequence. A QL-lite note can carry the last result in ordinary prose; the vocabulary alone supplies no argument.
-7. Identify what the result will be used to establish. Add the applicable account when prediction, model adoption, comparative performance, assurance or another relied-on conclusion needs it. A reusable conditional explanation within the same assumptions can remain small; apply :12b and reuse adequate existing support.
+6. Identify what the result will be used to establish. Keep a short local explanation when it prevents a false reading. A mathematical consequence needs its definitions, assumptions and argument. A prediction, model adoption or comparative advantage needs the evidence appropriate to that use (§§4.3, 4.5 and 12b).
 
-C.26 ordinary output: produce one of these, then stop or select the neighboring applicable pattern body:
-
-- an adequate ordinary account without QL;
-- the exact unresolved premise that prevents the requested inference;
-- a QL-lite explanation of a supported obstruction and its bounded consequence;
-- a C.26 child result, which may stand without QL;
-- further mathematical, empirical or assurance work only when its contribution is needed by the receiving claim.
-
-Keep the entry cost proportional to the use. A QL situation does not begin with a full record.
-
-| Working view | Use it when | Ordinary output |
-| --- | --- | --- |
-| Recognition note | A concrete probe, frame or export question could change the receiving answer. | A short explanation of that question and the useful next action; a cue alone does not establish QL activation. |
-| Decision-bearing account | The QL reading changes a boundary, bridge, work, measurement, viability or representation decision. | The premises, construction, support and use limits needed by that decision; add carrier, time, rival or further-route details only when they affect it. |
-| Assurance account | A receiving question needs a justified prediction, model-adequacy, comparative-performance or other assurance conclusion that the current explanation does not support. | The mathematical argument, observations, measurement relation, comparison or assurance result needed for that claim. Reuse adequate existing contributions; select the remaining subject work. |
-
-The everyday pattern move is a small recognition note plus a bounded action. Add a decision-bearing or assurance account when its receiving use requires one.
-
-Choose detail by the receiving question:
-
-| Receiving question | Useful account |
-| --- | --- |
-| Recognize a possible probe, frame or export mistake | A short explanation of the cue and the action it changes. |
-| Derive or reuse a conditional consequence | The assumptions, construction and comparison needed to recover that consequence. |
-| Predict behavior or adopt a model for a consequential use | The model-adequacy account required by :12b for that use, using existing validation where adequate. |
-| Claim an advantage over an alternative | A comparable baseline, result quality, cost and mathematical or empirical support for the stated advantage. |
-| Establish a mathematical property | The definitions, assumptions, argument and limits needed for the mathematical claim. Empirical premises require their own support when the use consumes them. |
-| Answer an assurance question | The applicable `B.3` and `A.10` contributions, and `C.16` when a measurement relation is needed. |
-
-Apply the same selection when writing, checking or reusing a pattern. The role of the reader does not determine the form or amount of support. Use `C.11.DUA` when deciding whether additional work can improve the receiving decision enough to justify its cost.
-
-Checking discipline:
-
-| Checking failure | Repair |
-| --- | --- |
-| "QL word appeared, escalate to assurance." | Ask what claim and evidence demand are being made. |
-| "This sounds metaphorical, remove it." | Ask what representational mistake the wording prevents. |
-| "Use ordinary FPF only." | Name the ordinary FPF pattern that carries the residual claim. |
-| "No quantum-like unless mathematically formalized." | Allow QL-lite when it prevents local false reading and no formal claim is made. |
-| "Everything with feedback is QL." | Apply `C.16`, `C.25`, or `A.15` first to ordinary feedback, control, and metric-gaming cases. |
+**When checking the explanation**, try to recover the result with the ordinary account. Where it suffices, use it directly. Where it fails, identify the specific construction that fails and what the alternative supplies. Neither unfamiliar language nor a feedback loop settles that question. A conditional result may need a proof and still need no empirical claim.
 
 Cluster maxim: retain the support adequate for the receiving question. Add assurance work when a consequential unresolved premise requires it; reuse, publication or a formal notation alone does not change what has to be established.
 
@@ -70024,18 +69942,7 @@ Use a cited pattern for the contribution needed by the claim you are making. A c
 
 **Model-use structure and crossing boundary.** Select a `BoundedModelUseStructure` only when the organization of one exact model episteme, admitted model-use holons, obtaining applicability/use/coherence relations, applied constraints, invariants, and one named receiving use changes the decision. Compare two such structures only after each is independently selected on that basis. Assert a subject crossing only when an exact direct governor makes one direction-sensitive crossing occurrence obtain among those exact structures. When the direct governor is absent, return the missing-governor blocker.
 
-QL boundary selection:
-
-| Gate question | Applicable FPF pattern |
-| --- | --- |
-| Is this ordinary boundary, interface, API, or protocol ambiguity? | `A.6` and the direct boundary or interface pattern. |
-| Is this ordinary Bridge between exact local senses, publication/export, substitution, or declared loss? | `F.9`, publication, representation, and loss-accounting patterns. |
-| Is this ordinary measurement, metric gaming, scale, coordinate, or noise? | `C.16`. |
-| Is this ordinary evidence, provenance, method, or carrier issue? | `A.10` and, when assurance-bearing, `B.3`. |
-| Is this ordinary work, routine, incentive, alignment, or authority issue? | `A.15` and neighboring work/authority patterns. |
-| Is this ordinary quality-bundle, viability, feedback, or dynamics tuning? | `C.25`, `U.Dynamics`, and measurement or work patterns. |
-| Is this ordinary representation transition or controlled coarsening? | `A.6.3.RT`, `A.6.3.CSC`, and ordinary representation patterns. |
-| After the ordinary subject patterns, does one named contextual-model obstruction such as no-global-section, incompatible probe algebra, or order-sensitive instrument behavior still change the admissible inference or action? | Use `C.26` or the relevant `C.26.*` child with the minimum sufficient field set; otherwise omit QL wording. |
+For the appropriate subject method see §4.2. A QL-lite note can keep the obstruction and its consequence together. For a quality ascription or a model claim, keep the identity and use boundary with it.
 
 The following questions can organize a retained QL use in ordinary prose or a record. Include the identity, grounding and viewpoint distinctions only where the claim or receiving use consumes them.
 
@@ -70060,60 +69967,13 @@ Examples of the decision difference to recover, whether the ordinary account is 
 | Service is healthy because latency is green. | The latency reading meets its bound. The service commitment also covers the currency of information shown to customers. | Check that condition before confirming the joint commitment. A verified breach already settles a decision requiring both. |
 | Summary preserves architecture state. | The summary omits distinctions from the source. | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
 
-Minimum ordinary-pattern return from the QL activation test:
+For example, did DeliverySystem-12 meet all release checks at the end of W? The recorded decision to reprioritize work after publication and the work log showing its enactment during W explain the change of priorities (C.16 and A.15). To decide about release, match the timestamped results to the required checks at the required times. One failure settles this joint rule. Confirm a pass when every required condition is supported. Where both verdicts remain possible, look for evidence of the condition that could change the answer.
 
-```text
-Ordinary patterns: C.16 + A.15.
-Disposition: no QL wording. The stated facts establish a performative metric effect; no contextual-model obstruction surviving those ordinary patterns is established.
-Claim: Did DeliverySystem-12 meet all required release checks at the end of W?
-Probe effect: In this constructed case the team recorded its decision to reprioritize work in response to the published dashboard. Its work log shows that change taking effect during W.
-Decision: Match the timestamped results to the required checks and their times. One established failure answers the question for this joint rule. Report a pass when every required check is supported at the required time. If the existing evidence still permits either verdict, recover evidence for the condition that could change it.
-Stop: The recorded decision and its enactment explain the change in work priorities.
-```
+**When can I stop?** A corrected reading, an unresolved premise with its consequence or a mathematical result may finish the job. Use C.11 if a choice remains. Weigh an optional inquiry against what its attainable result could change (C.11.DUA §4.2). A separate obligation to measure or report still stands. Drop QL wording when the ordinary account suffices.
 
-The changed priorities can be assessed under the work and measurement patterns. Reopen C.26 when a named contextual-model obstruction survives that account and changes a conclusion or action. Existing evidence can settle the decision.
+Retain the lens when **both** conditions hold. The argument identifies a remaining obstruction, such as incompatible probe algebras, no global section or an order-sensitive instrument result under the specified model. And the obstruction changes a permissible inference or action. A Bridge loss, feedback, locality, complexity, a graph or a short description alone establishes neither.
 
-Finish with the useful result the receiving question needs. A mathematical consequence or corrected reading may be sufficient. Use `C.11` only when a choice remains.
-
-| Result | Continuation |
-| --- | --- |
-| Supported bounded reading or consequence | Use it within its established conditions and stop if it answers the receiving question. |
-| Action-changing uncertainty | Name the missing premise. Reuse available grounds, or consider a further probe or inquiry when its attainable answer justifies the cost. |
-| Another subject question | Use the pattern that supplies the needed operation or criterion. |
-| No QL contribution needed | Keep the sufficient ordinary account. |
-
-Retire QL when the residual cue disappears. If `A.6`, `F.9`, `C.16`, `A.10`, `B.3`, `A.15`, `C.25`, `A.6.3.CSC`, `A.6.3.RT`, or another ordinary FPF pattern now carries the claim without a false passive read, false shared frame, false faithful export, unsupported distributed-state reading, or QL-specific coarsening residue, remove QL wording from the active working note or pattern prose.
-
-Retain the lens only when both sides of the activation test support its use. C.26 remains active only when one named contextual-model obstruction survives the ordinary subject patterns and changes an admissible engineering inference or action: for example, a no-global-section result, an incompatible-probe algebra, or an order-sensitive instrument effect.
-
-Bridge loss, feedback, coupling, openness, compression, coarsening, vocabulary, graph shape, and DDD locality are not QL cues by themselves.
-
-Preserve each local result in its own algebra unless an independently admitted joint-comparison route exists; do not assume a global frame or infer a structure crossing from comparison.
-
-Cue families for examining a proposed obstruction. Every row remains subject to the activation test above; the listed effect alone is insufficient.
-
-| Cue family | Question to examine |
-| --- | --- |
-| Probe, order, or frame | The operation changes the admissible reading of the output, comparison, or represented state. |
-| Export or bridge | The export is not faithful enough for the intended use, and ordinary bridge and loss discipline does not fully carry the remaining export/use issue. |
-| Distributed-state reading | Coordinated behavior, traces or work support a collective-state reading that a single report may not preserve. Its causal explanation is separate; QL still needs a contextual-model obstruction. |
-| Viability envelope | Probe, sensor, actuator, export, boundary condition, or coarsening changes the admissible viability reading. |
-| Coarsening | A reduced representation may lose a distinction needed for this use. Establish the loss and its consequence; retain QL only when the separate contextual-model obstruction condition is met. |
-
-Apply both sides of the activation test:
-
-| Positive activation pressure | Negative activation test |
-| --- | --- |
-| A named obstruction is established under the specified model, probe and receiving-use conditions and changes the inference or action. | General uncertainty, complexity, feedback, distributed work, locality or representation change alone does not establish that obstruction. |
-
-Keep incompatible-probe outputs in their own algebras. A common label or diagram does not supply a joint probability space, comparison relation, grounding relation, or cross-structure occurrence.
-
-Read the observation and its intended use before choosing a more precise formulation. Ordinary FPF methods can settle the following questions:
-- For “the metric reported readiness,” identify which check passed. To claim that publication changed behavior, trace the change in the work through which the metric was produced or used.
-- "two risk scores disagree" becomes "the two scores may come from non-shared comparison frames with no declared admissible joint comparison route";
-- For “the workshop discovered the split,” identify what participants recorded or agreed. Attribute a change to the order of questions only when the procedure and evidence support that effect.
-- "the team knows" becomes a bounded claim about the coordinated work evidenced, with its relevant interpretation limits;
-- "this smaller model is enough" becomes a claim that its retained distinctions suffice for the named use, with any actual loss and limit stated.
+Keep local results in their own algebras pending a justified comparison or joint construction. For example, two risk scores with the same name may have different comparison frames. Establish a common basis before ranking them. A shared diagram supplies no automatic grounding, joint probability space or crossing between structures.
 
 #### C.26:4.1 - Inherited QL boundary
 
@@ -70238,50 +70098,23 @@ Evidence-use class scales by use:
 
 Use this section when a fuller state representation is too costly or detailed for the work and you need to establish what a coarser representation can still explain or support. Begin with the ordinary account of the reduction. Use the QL lens if the remaining obstruction meets the conditions in section 4.
 
-For a shorter rendering of the same claims, use `A.6.3.CSC`. For another way to represent the same selected entity, use `A.6.3.RT`. When comparing a more abstract model with a more concrete one, use `B.5.MR:4.2–4.3` to establish what the concrete model preserves and which alternatives it excludes. `A.19` and `U.Dynamics` govern state and change. Use C.26 when the decision also encounters the contextual-model obstruction tested in section 4.
+Use A.6.3.CR for ordinary rewording. For an account of the same subject intended for a narrower use, with controlled loss and a way back to the source, use A.6.3.CSC. For a change of representation language or reasoning medium with the same selected entity, use A.6.3.RT. When comparing a more abstract model with a more concrete one, use B.5.MR §§4.2–4.3 to establish what the concrete model preserves and which alternatives it excludes. A.19 and U.Dynamics govern state and change. Use C.26 when the decision also encounters the contextual-model obstruction tested in §4.
 
-Question-to-pattern map:
-
-| Main question | First FPF pattern or relation |
-| --- | --- |
-| Coarsened rendering of source episteme or source publication for narrower use | `A.6.3.CSC` |
-| Same-selected-entity representation-language or reasoning-medium transition | `A.6.3.RT` |
-| Cross-context equivalence, substitution, projection, export, or loss | `F.9` for an exact SenseCell Bridge and its bounded-use claim; `F.9.1` only for an optional stance note about that claim. Use the subject pattern for other export or loss claims. Keep the lens-specific preserved and lost structure here. |
-| Measurement coordinate, scale, score, result, or dashboard reading | `C.16` |
-| Evidence carrier, provenance, method, support, or time window | `A.10` |
-| Assurance claim, release support, audit, readiness, or compliance use | `B.3` |
-| Search-space pruning, option generation, or missing alternatives | `B.5.2` for new explanations, `C.40` for constructing and testing variants, `C.18` for what was generated or kept, `C.19` for treatment of the live pool, `A.19` for the space in which the change is described |
-| Named contextual-model obstruction remaining after the applicable ordinary account | `C.26` |
+Recover the measured quantity under C.16, its evidence and time window under A.10 and any assurance under B.3. For a transfer between exact local senses use F.9, with F.9.1 only for an optional stance note. For other exports use the applicable subject method. For pruning and missing options use §4.2, step 6. Keep the preserved and lost state distinctions here.
 
 To decide from a coarser reading, identify what detailed states or histories could produce it under the model. If none can, check the reading and the model before using them together. If every compatible history permits the proposed action, the missing detail cannot rule out that action. A shared reading may still leave open which action is best. If one compatible history permits an action and another rules it out, recover what distinguishes them before relying on the reading for that choice. For a decision based on probability or expected value, use the applicable probability model and its evidence.
 
 When the commission is to explain a result, follow the proposed explanation through the histories that the coarser representation treats alike. Different mechanisms can warrant the same immediate action. A common ground for the result may explain it across all those histories. If the recipient needs to know which mechanism operated on this occasion, recover the distinguishing relation or report the alternatives the evidence still supports.
 
-For a bounded coarsening use, start with these questions. An adequate ordinary explanation can answer them without a separate card.
+Where the use requires a more detailed account, preserve the following distinctions.
 
-| Mini-entry | Question |
+| Question | What to establish |
 | --- | --- |
-| Source | Which fuller state representation, trace set, model, measurement scheme, or dynamics account loses distinctions in the shortcut? |
-| Shortcut | What smaller representation will the recipient use, and which explanation, comparison or action must it support? |
-| Loss | Which precision, distinction, uncertainty, comparability, traceability, or relation structure is lost? |
-| Admissible use | Which requested conclusion, explanation or action does the reduced representation still support, and on what grounds? |
-| Return condition, when needed | Which change in premises or receiving use would require recovering omitted detail or re-evaluating the shortcut? |
-
-When the receiving use needs a more detailed account of the shortcut, add the relevant distinctions below to that same explanation.
-
-| Field | Question |
-| --- | --- |
-| Source representation | Which fuller model, state space, trace set, measurement scheme, probability model, dynamics model, or representation loses distinctions in the shortcut? |
-| Coarsened representation | Which typed, symbolic, finite, operator-like, Hilbert-like, rough-set, low-bit, or source-loss-affected representation is used instead? |
-| Shortcut mechanism | Which projection, typed-state reduction, finite-dimensional representation, operator-like update, rough-set approximation, state aggregation, compression, or linearization is doing the representational work? |
-| Shortcut purpose | What work requires this representation, and what must the recipient be able to establish or do with it? |
-| What is lost | Which precision, distinction, uncertainty, compatibility, traceability, causal detail, or cross-context relation is lost? |
-| Loss budget | Which distinctions, accuracy and grounds must survive for the commissioned use? |
-| Admissible use | For which conclusions, explanations or operations does the shortcut preserve the distinctions and grounds they require? |
-| Non-admissible use | For which claims, audits, bridges, comparisons, future actions, or high-stakes decisions does the shortcut lack the required distinctions, source support, or recoverability? |
-| Ordinary explanations still active | Which ordinary abstraction, causal abstraction, approximate causal abstraction, state aggregation, representation learning, POMDP simplification, heuristic compression, CSC, RT, or low-bit implementation account remains sufficient if the QL cue is absent? |
-| Evidence or formal source | Which model, trace, experiment, source, or formal argument supports the shortcut? |
-| Reopen trigger | Which dispute, drift, threshold crossing, failure, audit, bridge demand, or decision change requires consulting the source representation or checking the exact subject assertion under an ordinary FPF pattern? |
+| What did we replace and how? | Identify the fuller model, traces, measurement scheme or dynamics, the reduced representation and the map between them. A projection, rough-set approximation, finite aggregation and low-bit implementation may each discard different information. |
+| What must the recipient still be able to do? | Derive the required distinctions, accuracy and grounds from the explanation, comparison or action. |
+| What did we lose? | Compare actual losses of precision, uncertainty, traceability, compatibility, causal or cross-context relations against that need. Identify which uses still work and which claims, audits or actions lose support. |
+| Why trust the shortcut? | Give the model, observation, experiment or proof. Check whether ordinary abstraction, aggregation, learning, compression or partial observation already accounts for it (§4.3). |
+| When do we need more? | Locate the change in use, drift, threshold, dispute or assurance demand that requires the omitted detail. Recover it from the source or re-establish the claim. |
 
 For a linearity claim, identify the operator or equation, its domain and the argument establishing linearity. A proof of the required property can finish that question; any performance advantage needs a separate comparison.
 
@@ -70302,6 +70135,24 @@ If the shortcut carries a transition-speed, stabilization or control claim, supp
 | Damping or resistance | What absorbs, slows, filters, or resists the transition? |
 | Effort or actuator capacity | Which action, probe, resource, or authority relation can change the transition fast enough? |
 | Evidence | Which trace, model, experiment, or operational observation supports the dynamic reading? |
+
+#### C.26:4.6 - What can reversing two questions predict?
+
+If the first question can change the answer to the second, a single table of fixed answers may fail (C.26.1 §4.4.1). An ordinary model can draw the first answer, remember the question and answer, then draw the next answer according to that history. With unrestricted conditional probabilities it can fit any two such ordered tables. **Which observation could show that a more specific account is wrong?**
+
+**Change from counts on the same cases to probabilities.** Consider two consecutive binary questions A and B. Use the same initial state or mixture for either order. Keep the questions and their coding fixed, with no intervening information or evolution. In the [projective model of Wang and colleagues](https://jbusemey.pages.iu.edu/quantum/PNAS2014.pdf#page=5), each answer projects the state onto its answer subspace, with the usual squared-length probability and normalization. The **QQ equality** predicts the same probability of disagreement in both orders. Individual answer probabilities and the probability of two yeses may change.
+
+To derive it, let P and Q be the orthogonal projectors for yes to A and B respectively. With a unit initial vector, the probability of yes then no is the squared length left after applying P then I−Q. Add the probability of no then yes. The operator whose expectation gives the sum is
+
+    P(I−Q)P + (I−P)Q(I−P) = P + Q − PQ − QP.
+
+Interchanging P and Q leaves it unchanged. Averaging over the same mixture preserves the equality. The calculation needs no physical quantum device. More general instruments can change the update and lose this prediction.
+
+**What if questioning stopped at the first no?** Write a and b for the respective first-yes probabilities in AB and BA, and u and v for the probabilities of two yeses among all starts. If the second answer after a first yes is always known, disagreement in AB lies between a−u and 1−u. The missing contribution comes from the first no, of probability 1−a. Likewise BA gives [b−v, 1−v]. Use this argument for a proposed complete questioning procedure only if continuing after no would preserve the observations you used. Disjoint intervals rule out the equality. Their overlap gives the possible common values under this equality alone. Other requirements of the model can restrict them further.
+
+**For example**, suppose A always gets yes when first. B gets yes half the time when first. The probabilities of two yeses are 1/2 in AB and 1/4 in BA. A fixed pair of answers cannot give both. The projective model can. Start on the yes axis of A and put the yes axis of B at 45 degrees to it in a plane. Each switch then gives the other yes with probability 1/2 after either answer. In AB the disagreement probability is 1/2. In BA the observed yes then no accounts for 1/4. To reach 1/2, no then yes must account for another 1/4. **Among those who first said no to B, half should say yes to A.** A rule that always answers yes to A after that no fits the same screened results and predicts all of them will.
+
+This gives a reason to obtain the previously omitted response if the difference matters. Arrange comparable fresh starts, assign order independently of preparation and ask both questions throughout when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
 
 ### C.26:5 - Archetypal Grounding
 
@@ -70359,6 +70210,7 @@ The pattern may under-admit some mathematically valid QL models when the author 
 | CC-C26.3 | The text states a practical representational payoff. |
 | CC-C26.4 | The text states the minimal admissible output. |
 | CC-C26.5 | The text states a local stop or neighboring-pattern handoff. |
+| CC-C26.Order | For a claimed prediction across orders, identify what is held fixed, what the update implies for an observable outcome and whether selection or missing answers could account for the comparison. |
 | CC-C26.6 | The text inherits `QL-NQ` and does not repeat global physical-quantum exclusions as local guidance. |
 | CC-C26.7 | A representation shortcut identifies its source, retained and lost distinctions, and the use they support. Add a specific excluded use or return condition where it changes the receiving action; a separate card is optional. |
 | CC-C26.8 | A comparative speed, cost, compression or tractability claim states a comparable baseline, operation/resource basis, claimed gain, relevant loss/error conditions and support. A linearity claim states the operator or law that is linear; it does not by itself establish a performance advantage. |
@@ -70472,7 +70324,7 @@ The following anchors support the pattern's operational modeling moves.
 | --- | --- | --- |
 | Mathematical formalisms can be transferred as modeling lenses without claiming the target domain is made of the source-domain stuff. | [Wigner on mathematical usefulness](https://www.organism.earth/library/document/unreasonable-effectiveness-of-mathematics), [Jaynes on probability as logic](https://openlibrary.org/books/OL22584017M/PROBABILITY_THEORY_THE_LOGIC_OF_SCIENCE), and Khrennikov's quantum-like modeling line. | Treat QL as a math-lens transfer: name the useful structure, the ordinary FPF pattern, and the local stop before any claim requiring additional evidence or authority. |
 | Quantum-like open-system and instrument formalisms can model state and probe interaction without physical quantum ontology. | [Basieva, Khrennikov, and Ozawa](https://www.sciencedirect.com/science/article/pii/S0303264720301994) and [arXiv](https://arxiv.org/abs/2010.15573), plus [Khrennikov on open systems](https://www.mdpi.com/1099-4300/25/6/886). | Use the source's instrument or open-system construction when it supplies the needed mathematical contribution under :4; retain `QL-NQ`. |
-| Question order, contextual judgment, and instrument-like operations are practical cues, but not automatic proof that QL is necessary. | [Quantum instruments for question-order effects](https://www.sciencedirect.com/science/article/pii/S0022249620301152), [Quantum Cognition](https://www.annualreviews.org/content/journals/10.1146/annurev-psych-033020-123501), and [process-theory non-exclusivity](https://arxiv.org/abs/2604.08604). | Use order or frame effects to locate the question, then establish the specific obstruction and consequence; retain adequate classical instrument, Bayesian, causal or measurement accounts. |
+| Question order, contextual judgment, and instrument-like operations are practical cues, but not automatic proof that QL is necessary. | [Quantum instruments for question-order effects](https://www.sciencedirect.com/science/article/pii/S0022249620301152), [Quantum Cognition](https://www.annualreviews.org/content/journals/10.1146/annurev-psych-033020-123501), [the QQ equality](https://jbusemey.pages.iu.edu/quantum/PNAS2014.pdf#page=5), and [process-theory non-exclusivity](https://arxiv.org/abs/2604.08604). | Use §4.6 for the projective prediction. Retain a sufficient classical instrument, Bayesian, causal or measurement account. |
 | Same-content-looking measurements under different probe or measurement frames should not be silently treated as the same random variable or as jointly distributed. | [Contextuality-by-Default](https://www.sciencedirect.com/science/article/abs/pii/S0022249616300207). | Use C.26 only when the exact frames change variable identity, joint availability, or admissible comparison and a named obstruction survives ordinary measurement and Bridge patterns; otherwise keep those ordinary subject patterns. |
 | Viability and active sensing often mix reading and acting, but ordinary control and measurement patterns remain primary. | [Free-energy and quantum-cognition link](https://www.frontiersin.org/articles/10.3389/fnbot.2022.910161/full), [physiological regulation and FEP](https://www.sciencedirect.com/science/article/pii/S0149763423004281), [active inference behavior](https://www.sciencedirect.com/science/article/pii/S0301051123002612), and [smart-building active inference](https://arxiv.org/abs/2503.18161). | Recover the envelope and observation/action account first; retain QL only for a further named contextual-model obstruction. |
 | Boundary and DDD-locality questions are already disciplined by ordinary architecture practice. | [Computational boundary of a self](https://philpapers.org/rec/LEVTCB-3), [Markov blankets of life](https://philarchive.org/rec/KIRTMB), [Azure domain analysis](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis), and [DDD 2025 SLR](https://www.sciencedirect.com/science/article/pii/S0164121225002055). | Apply direct boundary, local-sense, work, model-use, interface, and Bridge subject patterns first. If Markov-blanket wording is present, recover its exact claim and subject pattern; retain C.26 only where a named probe, order, comparison, export, or state-reading obstruction remains load-bearing. |
@@ -70525,6 +70377,8 @@ Use this pattern when a boundary read, meeting, metric, API read, dashboard, wor
 
 The useful move is to recover what the interaction read, what it changed and which state its output can support. That ordinary result can finish the use. Add QL only under the separate C.26 activation test.
 
+If reversing two checks seems to change the result, begin with the cases that actually reached each check (§4.4.1).
+
 | Working surface | Value |
 | --- | --- |
 | Primary reader | Architect, platform lead, domain modeler, or manager judging a boundary read, workshop, dashboard, metric, API read, or bridge result. |
@@ -70562,34 +70416,13 @@ Examine how the interaction produced the output and whether its effects matter t
 
 A probe-coupled interaction may be useful and intentionally state-shaping. Its output may still report a pre-probe quantity accurately. The relevant question is which quantity was read, at what point in the interaction, and how the result is used.
 
-Start with these recognition questions; ordinary prose is sufficient when it preserves their answers.
+*What did I need to know, about which subject and at what time? → How did this interaction produce the answer? → What could it have changed by the time of each reading? → Which other histories could leave this same record? → What can I still conclude, what should I change and what would I have to recover first?*
 
-| Mini-entry | Question |
-| --- | --- |
-| Ordinary governing pattern | Which ordinary FPF pattern already carries the baseline boundary, bridge, measurement, work, or viability question? |
-| Reading to examine | What state, time and conditions is the output being taken to report? |
-| Possible probe effect | Which operation could change that state or the meaning of the output before, during or after the read? |
-| Practical change | Does the recovered procedure support the intended reading, require qualification or redesign, or leave an action-changing question unresolved? |
-| Remaining question, if any | What needed claim remains unsupported, and which subject method can supply its missing grounds? |
+Start from the ordinary boundary, bridge, work, measurement or viability account. Identify the boundary or interface and any direct relation crossed or queried under its own pattern. Use §4.6 for the observable, procedure, instrument, channel, output and evidence carrier.
 
-Use the fuller account below when the receiving decision or a substantive dispute needs distinctions missing from the recognition note. Reuse an already adequate account; publication or reuse alone does not require a new record.
+When it matters to the decision, distinguish a change to the system or its work from a change in interpretation, carrier, emitted result, formal model or update law. Recover the pre-probe hypothesis, state at sampling and subsequent effects (§4.4). Look for changes in traces, labels, timing, priorities, decisions or exported meanings that would distinguish the live accounts. Include memory, hysteresis or frame dependence where they affect the reading. State what remains inferred, approximate or disputed.
 
-Distinctions for a fuller decision-bearing account:
-
-| Field | Question |
-| --- | --- |
-| Boundary | Which boundary or interface is involved, and which direct relation, if any, is crossed or queried? Identify each under its applicable subject pattern. |
-| Probe or interaction | Which operation or interaction produces the output, using which instrument or channel? |
-| QL cue or formal cue | If QL is retained, which named contextual-model obstruction meets C.26's activation test? An ordinary probe effect can be handled without this field. |
-| Reading to examine | What passive-read or lossless-transfer assumption does the receiving use make? |
-| Pre-probe state or hypothesis, when needed | What is known or assumed about the state before the interaction? |
-| State at and after the read | Which state did the output measure or describe, and what changed during or after its production? Preserve uncertainty where the sequence or effect is unknown. |
-| Update class, if load-bearing | Is the update a system change, work change, epistemic reading update, carrier update, emitted-output update, formal model update, or update-law change? |
-| State-change evidence | Which traces, changed decisions, changed labels, changed priorities, behavior shifts, timing changes, or export failures support the state-change reading? |
-| Uncertainty / confidence posture | What remains inferred, approximate, disputed, probe-dependent, or not yet distinguishable? |
-| State history / memory, if load-bearing | State this only when path dependence, order effect, hysteresis, or retained trace changes the current lawful reading. |
-| Decision | What changes now: mark probe-coupled, redesign probe, order, or frame, add evidence, rewrite bridge or export, split, merge, orchestrate differently, or apply a neighboring FPF pattern? |
-| Decoupling / redesign option | Can the probe, order, frame, bridge, metric, dashboard, API read, or boundary interaction be redesigned so the needed output is less state-changing or more faithfully exportable? |
+This can be a short explanation. For a further use add the support it needs (§4.9). Consider a less disruptive probe or a more faithful transfer if that could change the decision (§4.2). A QL claim also needs the particular obstruction under C.26 §4.
 
 #### C.26.1:4.1 - Activation boundary
 
@@ -70644,12 +70477,52 @@ Operational sequence:
 2. Reconstruct the order of operations that can affect that quantity: preparation, sampling or questioning, state changes, output construction and later use. Read interface contracts, query definitions, timestamps, question wording or observed actions for those steps. Keep an unavailable step explicit rather than filling it with an assumed passive read.
 3. Trace a plausible effect from the operation to the reported quantity. For example, a query may populate a cache, publishing a score may change what people report, or discussion may change the agreement later summarized. Use existing mechanism or causal grounds; `C.28.CM` can develop an unresolved causal account. Temporal succession alone does not establish the effect.
 4. Determine whether the output concerns the state before, during or after that effect. Compare the intended interpretation with the procedure and observations. An operation that changes later state does not automatically invalidate an earlier reading. Distinguish an actual change in the subject from a changed label, carrier or interpretation.
-5. Retain only effects, export losses, order, memory or frame conditions that change the current use. If material alternatives remain, seek the existing trace or procedural fact that distinguishes them. A new comparison or probe is warranted only when its attainable result could change the receiving action enough to justify its cost. If the needed distinction cannot be made, state the unresolved interpretation and its consequence.
+5. Retain the effects, export losses, order, memory or frame conditions that matter for this use. Seek an existing trace or procedural fact that distinguishes material alternatives. For an optional comparison or probe, weigh the attainable gain against the cost (C.11.DUA §4.2). Meet any separate measurement or reporting obligation. If the distinction remains open, state its consequence.
 6. Return the supported reading and choose any needed continuation: qualify the output, redesign the probe or export, change the boundary arrangement, or use the subject method for the remaining question. A sufficient reading finishes here.
 
 For example, suppose an API request measures a cold-cache response and then fills the cache. The first response time can still support a cold-cache claim; a later response time cannot be used as that same cold-cache observation without further grounds.
 
 Recover the cache initialization, write point and measured interval from the procedure or trace. When those are unavailable, the unresolved point is which cache regime the timing represents.
+
+##### C.26.1:4.4.1 - Why did reversing the checks change the results?
+
+**Follow one case from entry to use of its result.** Who fixed the order and stopping rule, who implemented them and which rule actually ran? Start with the cases offered, including those screened out. Distinguish a check never made, a missing record and a recorded failure. Compare the readings with the report under the same case identifiers, units, cutoffs and times. A change of grouping, a retry counted twice or a lost link may explain the difference.
+
+**Try selection alone.** Suppose each case has a fixed pass or fail on A and on B. In either order only passes continue, and every such case gets a second result. Reversing the order can change who reaches the second test. Its pass rate can change even if the very same cases pass both.
+
+For example, of four cases, one passes both tests, one only A and two only B. With A first, one of two passes B. With B first, one of three passes A. These second stations do different tests on different groups. **Compare B with itself.** When first, B passes three out of four. When second, B passes one out of the two that passed A. For the whole intake, either order yields one double pass in four. For the load on the second station, the difference of one check matters.
+
+**Can fixed answers explain the record?** Compare AB and BA on the same n distinct cases, once per order, with equivalent starting conditions. Establish how the initial state was restored or reproduced, including any memory of the first run. Use the same test meanings, with accurate recording and no other losses. Let a and b count first passes in AB and BA respectively. Let u and v count passes on both in those same runs.
+
+With case identities, intersect the two sets of first passes. Each set of double passes must equal that intersection. This also suffices for compatibility. Assign each case its two observed first answers and check the second answers they predict.
+
+With only totals and no other restrictions on pairing, fixed answers fit exactly when
+
+    u = v = k,     max(0, a + b − n) ≤ k ≤ min(a, b).
+
+Indeed the four groups passing both, A alone, B alone and neither must have sizes k, a−k, b−k and n−a−b+k. Nonnegative whole sizes construct a fit. For instance, with four cases and three first passes each way, one double pass each way is too few. At least two must belong to both sets. Equal totals alone miss this contradiction.
+
+**How many cases must conflict even after the links are lost?** Count a case once if its two records disagree on any check observed in both. With the same coverage and unrestricted pairing, the least possible count is
+
+    max(abs(u − v), a + b − n − min(u, v)).
+
+Pair as many double passes as possible. They agree only with double passes, giving min(u,v) agreements. Among records without a double pass, each compatible pair needs at least one first failure. Two records of pass then fail in opposite orders conflict on both answers. Match each pass followed by failure with an opposite first failure as far as possible, then pair spare first failures with each other. This covers the smaller remaining side or exhausts all first failures. It gives min(n−u, n−v, 2n−a−b) further agreements. Subtract both agreement counts from n. The calculation uses four tallies and the intake size.
+
+If some links survive, this remains a lower bound. Where only permitted pairs and one-to-one matching constrain the links, give a conflicting pair cost one and any other allowed pair cost zero. Minimize the total over complete matches ([SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1)). Include any constraints on combinations before claiming the minimum is attainable. If no complete match is possible, revisit coverage, identities and recording assumptions.
+
+**What would distinguish two accounts?** Return to the four cases yielding one in four. The totals also fit two cases initially able to pass both, one passing only B and one passing neither, if for one of the first two cases either first test spoils the second. Two cases now pass both *first* tests, against one in the passive example. If you can link first results only before removing identifiers, count that intersection while you can. One number distinguishes these accounts. Identifying a particular case for retesting needs more.
+
+**Change the stopping rule.** Suppose A fails when first. In reverse order B passes and A then fails. Every observed result fits fixed answers. If you now continue after A fails, what will B do? It could still pass, or the failed A could have damaged what B tests. The missing result is B *after that failure*. Obtain it under those conditions or establish it from the mechanism before relying on it.
+
+If a fixed reading fails, locate the first conflict where links permit. Check preparation, elapsed time, state updates between readings and the actual reporting rule. For instance, compare the second reading with a reading at the same elapsed time after the same preparation with the first operation omitted. A change during the wait can mimic a probe effect. Establish what else is held fixed and how assignment was made before drawing a causal conclusion (C.28.CM §§4.4–4.6). Without reproducible starts, fresh comparable groups can support a rate comparison under its own assumptions. They supply no pairing of individual histories. For a testable restriction on ordered response probabilities see C.26 §4.6.
+
+**Before changing the order**, distinguish the decision from its explanation. A breach under the actual rule can settle today's decision (C.25 §19.3). For a guarantee, check what the authorized performer could do after each attainable observation, including silence, in the state the observation leaves (C.24 §4.1, C.26.3 §4.5). If access will end, decide what needs preserving for another developer. Retaining linked first answers may be the last chance to distinguish the accounts. Use C.39.MC §4.4.1 for checks known to leave each other unchanged.
+
+**Can we change tomorrow's order using only AB?** Suppose the same n cases will return and there is independent reason to rely on fixed answers. Reversing to BA still gives u double passes. But how many cases will reach A? Of the a cases that passed A, exactly u passed B. Among the n−a that failed A, the answer to B is missing. If these are the only constraints, the load on A can be any whole number from u to u+n−a. For a proposed load t in that range, assign t−u of the untested cases a pass on B and the rest a failure.
+
+Compare this range with the number of such checks A can perform in the available window. If cases require different resources, also establish which mix can be handled. If the whole range fits, no further test is needed for that limit. If even u exceeds capacity, the switch cannot fit. Otherwise, if permitted and still feasible, recover B results only for the cases that failed A. After p additional passes and f failures the range is [u+p, u+n−a−f]. Stop the optional checks as soon as the comparison is settled. If the missing tests would change later work, check the continuation before running them.
+
+To **revise a search**, distinguish recounting what was tested from applying another rule to the old queue. At the first different choice, can the successor obtain the skipped input and establish the outcome in the required state? If the new choice alters subsequent proposals, even complete records of old trials may omit the next candidate. Recover the means and authority to generate and test it, or establish what the mechanism implies. A new run can show what happens now. Keep the historical count separate.
 
 #### C.26.1:4.5 - Well-formed probe-coupled boundary state
 
@@ -70746,6 +70619,7 @@ The pattern also biases authors against overusing QL. When no probe-coupled read
 | CC-C26.1.6 | The relevant output-producing sequence is recovered; pre-probe, read-time and post-probe states are distinguished where needed, with missing information preserved. |
 | CC-C26.1.7 | A claimed probe effect has support, and material uncertainty is retained. |
 | CC-C26.1.8 | State history, memory, path dependence or order/frame sensitivity is stated when load-bearing. |
+| CC-C26.1.Order | An explanation by order accounts for selection into the later check, starting conditions and what linking or summarizing the records preserved. |
 | CC-C26.1.9 | The result distinguishes a supported passive reading, a supported probe effect and an unresolved interpretation; only the positive effect claim asserts a change caused by the interaction. |
 | CC-C26.1.10 | The output is one of the pattern finish conditions. |
 | CC-C26.1.11 | The decoupling, probe-redesign, order-redesign, frame-redesign, bridge-redesign, or boundary-redesign option is stated when it could reduce the problem. |
@@ -70865,37 +70739,9 @@ Recover the enacted pattern before asking how it arose:
 
 This separates two questions: what the collective was doing, and why it did so. The account need not posit an unexplained coordination residue.
 
-Start with these recognition questions. Ordinary prose is sufficient when it retains their answers.
+*What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → What could the recipient infer or do if the report lost that connection?*
 
-| Mini-entry | Question |
-| --- | --- |
-| Collective bearer | Whose coordinated work or behavior is being read: which team, organization, service mesh, market slice, or other declared collective system? |
-| Carriers / window | Which observations or records of the coordinated work support the reading, and during which window? Distinguish the observed work or commitment from its evidence carrier. |
-| Minimal state reading | What is the minimal state reading supported by the coordinated work or behavior, or by the trace pattern? |
-| Live alternative, if any | Which plausible reading would change the state claim or its use, and what available observation distinguishes it? |
-| Practical change | What can be done now without exceeding the evidence: adjust communication, triage, routing, planning, probe design, or return to a fuller evidence record? |
-
-Use the fuller EDSE record below when the receiving claim or action needs distinctions that the recognition note does not retain. Reuse adequate existing content; publication, reuse, or leaving the immediate discussion alone does not require a fuller record.
-
-Full EDSE record:
-
-| Field | Question |
-| --- | --- |
-| Collective bearer | Which declared collective `U.System` is being described? |
-| Observed coordinated work, behavior, and trace pattern | Which role-work, service behavior, market participant traces, routine, commitment, artifact use, or coordinated action is observed? |
-| State reading | Which minimal state reading is consistent with the work? |
-| QL cue or formal cue if retained after ordinary work, evidence, or routine explanation | Which named contextual-model obstruction survives ordinary work/evidence explanations and meets C.26's activation test? Omit this field for an ordinary EDSE use. |
-| Evidence carriers | Which logs, trace records, commitment records, artifacts, dashboards, API responses or documents support the reading? |
-| Probe or measurement approximation | Which survey, dashboard, API read, interview, trace query, metric, or publication approximates the state, and how may that probe change, thin, or frame the state reading? |
-| Attempted export and faithful-enough criterion | What export was attempted, and what would count as faithful enough for the current decision? |
-| Loss cause and higher-fidelity export | Does the available account preserve what this use requires? If a consequential distinction was lost, what caused the loss, and which observation or representation could recover it? |
-| Time window | During which window does the claim hold? |
-| Persistence posture | Is the reading momentary, recurring, stabilized for the incident/release/window, or expected to persist under stated conditions? |
-| Decay and refresh condition | What would make the reading expire, refresh, lose support, or need a new probe? |
-| Rival interpretation, when material | Which plausible interpretation remains possible and changes the claim or receiving action? |
-| Rival explanation not ruled out | Which ordinary explanation remains possible? |
-| Minimal supported claim | What may be said without exceeding the evidence, carrier set, time window, or export limit? |
-| Supported action or use | Which planning action, communication action, incident action, routing action, bridge use, evidence use, or decision use may now be taken without exceeding the claim? |
+Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and practical alternative to the attempted export (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
 #### C.26.2:4.1 - Minimal claim principle
 
@@ -70932,6 +70778,18 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 | Dashboard-following, metric gaming or social desirability | Determine whether the output evidences the claimed state or behavior induced by the reporting arrangement. Use `C.26.1` for the unresolved probe question. |
 | Copied artifact, template, policy sentence or API response | Copying the statement does not establish its enactment. Locate the observed actions and any export loss. Use `F.9` only for a cross-context sense correspondence, and the publication pattern only for a publication question. |
 | Diffusion, contagion, media amplification or signaling | Keep the observed pattern and qualify the proposed mechanism or expectation claim according to its grounds. |
+
+##### C.26.2:4.3.1 - Did the next participant use the result?
+
+The two stations may have a common schedule and also check admission. Which decision, if any, used the first result? Recover the rule in force and follow the answer through dispatch and receipt. Which value did the chooser actually use, and when? Look for an applied rule branch or the grounds of an actual decision. A copied identifier can connect records while leaving use open. A result can also be used when a separate condition already settles the verdict.
+
+For example, one team tests compatibility and another measures performance. A shared morning list and independent checks could yield the same afternoon list of joint successes as screening by the first team. Pick a proposal that failed compatibility. If performance testing started before the compatibility result existed, that result could not have admitted the proposal. It could still have affected a later choice. A later start alone leaves both accounts open.
+
+A trace of the scheduler reading the result and applying the admission rule establishes use by the scheduler. The second team may receive only the filtered queue. Recover who chose the rule, who configured it and who can change it. To assess a replacement, first keep the rule and change the performer, then keep the performer and vary the rule. Follow the result to its use each time (E.18.NET §4.7, B.1.5.EW §4.3).
+
+**If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
+
+For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. Check whether the recipient can revise or replace the rule and obtain the missing trial. Distinguish that ability from actually resuming the search.
 
 #### C.26.2:4.4 - Export-loss discipline
 
@@ -71223,36 +71081,9 @@ Recover whether the proposal concerns a Method or description, setting proposal,
 
 Use C.26.3 when the work must regulate a multi-characteristic viability envelope under disturbance. Use `C.25`, `U.Dynamics`, measurement, boundary, causal, and work patterns to state the qualities, changes, observations, relations, and Work on which the envelope claim relies. Add `C.26` / QL only under the residual-obstruction condition in §1. If no such obstruction remains, omit the QL fields and checks and retain an otherwise useful envelope-regulation result.
 
-Start with these recognition questions; ordinary prose can supply the answers.
+*What must remain possible, for whom and under which disturbance? → Which combination of conditions protects it? → What can I still observe or change? → While I do that, which other condition could fail? → How will I know the protected result was maintained?*
 
-| Mini-entry | Question |
-| --- | --- |
-| Viability bearer | Is it one System with its A.1 identity, one A.22 `U.Structure` with constituents, selected obtaining relations, applied constraints, and a named selection-use frame, or a population/market slice with its own declared basis? A list of system-role kinds and assignment occurrences is not a bearer. |
-| Protected promise / function | Which `U.PromiseContent`, stakeholder value, function, operating regime, commitment payload, or delivery promise is protected? |
-| Envelope variables | What would prevent the protected work or result, which quantities or conditions reveal that failure, and what requirement or resource limit sets their admissible bounds? |
-| Disturbance | What pushes the identified viability bearer outside the declared envelope? |
-| Sensor / probe / candidate intervention | What reads the situation? What change is proposed, which object carries that proposal, and what actual Work, transformation, relation, or resulting state exists, if any? |
-| Trade-off / failure | What gets worse, what cost is paid, and what failure would show the envelope move did not work? |
-
-Use the fuller account below when the receiving viability decision needs distinctions missing from the recognition note. Reuse adequate existing content. A supported diagnosis can finish without an intervention proposal.
-
-Full envelope-regulation record:
-
-| Field | Question |
-| --- | --- |
-| Viability bearer | Is it one System with its A.1 identity, one A.22 `U.Structure` with constituents, selected obtaining relations, applied constraints, and a named selection-use frame, or a population/market slice with its own declared basis? A list of system-role kinds and assignment occurrences is not a bearer. |
-| Protected promise / function | Which `U.PromiseContent`, stakeholder value, function, operating regime, commitment payload, or delivery promise is protected? |
-| Current service/access claims, if any | Which independently governed service/access claims are current, and what subjects, relations, and subject patterns do they name? |
-| Envelope variables | Which characteristics or quality-bundle dimensions define viability? |
-| Viable region / bounds | Which requirements, safety or operating limits, commitments or available resources determine acceptability for this use? Distinguish those criteria from observed values and provisional targets. |
-| QL cue or formal cue if retained | Which probe, order, export, coarsening, incompatible-frame, open-information-system update law, probe-frame relation, export admissibility, or measurement-changing-state cue remains after ordinary viability patterns are active, and what specific contextual-model obstruction does it leave for inference or use? |
-| Disturbance | What pushes the identified viability bearer outside the declared envelope? |
-| Sensors / probes | Which metric, dashboard, alert, health check, review, trace query, observation setup, or probe reads the envelope, and can it change behavior or hide unmeasured dimensions? |
-| Candidate intervention and recovered direct object | What change is proposed? Recover whether the proposal concerns a Method or description, setting proposal, `U.WorkPlan`, access or permission claim, or Bridge proposal or description. Separately identify any dated `U.Work`, independently grounded `U.Transformation` or other actual change, obtaining relation occurrence, or resulting state already claimed to exist. Which objects are current, and under which subject patterns? |
-| Boundary condition preserved / changed | Which access, ownership, context, interface, promise, or environment condition matters? |
-| Trade-off condition | Which envelope dimension is protected, relaxed, delayed, made more expensive, or deliberately held constant? |
-| Adaptation cost | What is spent, delayed, damaged, risked, or made harder by the adaptation? |
-| Failure mode | What breakdown, drift, unsafe persistence, or loss of viability shows that the move failed? |
+Identify the viability bearer (§1) and protected promise or function. Derive the envelope variables and bounds together with their subjects (§4.5). Recover any service and access claims separately. Locate the disturbance, the sensors and the effects of probing. Follow the proposed intervention to the direct object and any change in access, ownership, interface, promise or environment. State the trade-off, cost of adaptation and failure that would expose it (§§4.6–4.7). A short account can suffice. Use C.26 only for a further contextual-model obstruction.
 
 #### C.26.3:4.1 - Homeostasis and allostasis reading
 
@@ -71317,13 +71148,31 @@ Envelope-regulation sequence:
    A historical average describes performance; it does not set acceptable performance. If a needed limit is absent, recover it with the party entitled to set the requirement or make the trade-off. Until then, a proposed threshold remains a scenario assumption: return the effects or feasible range and identify the unresolved acceptability question.
 4. Identify the disturbance or regime change and the observations needed to locate the current state against those bounds. Use existing observations where adequate. Recover what each sensor or probe measures, including timing, coverage and a supported behavior-changing effect; use `C.26.1` for a material unresolved interpretation. Match the observation to the time covered by each bound. An hour's total can settle a limit on that total. One verified breach in a five-minute interval defeats a bound required in every interval. To confirm compliance throughout, cover all the intervals by observations or by a justified bound on the unobserved ones.
 5. If regulation is needed, trace the failure to an available change in the mechanism, resource, operating rule or boundary condition. Reuse a suitable domain Method. When the dependency is unresolved, `C.28.CM` develops the causal account; `C.28.MR` derives consequences of a specified mechanism change, and `C.29` contributes when formulation or transfer needs mathematical work. Recover the proposal's object and distinguish it from any performed Work, actual transformation or obtaining relation. An F.9 endpoint/profile change requires testing the resulting Bridge candidate; Work does not revise a fixed Bridge occurrence.
-6. Follow each proposed change to every affected constraint, including displaced work, transition time and adaptation cost. Use a calculation, simulation, case evidence or other justified account appropriate to the decision. Keep its assumptions and uncertainty visible. Improving one variable is sufficient only if the remaining required conditions also hold.
+6. Follow the proposed change to every affected constraint, including displaced work, transition time and adaptation cost. First derive what the constraints imply. For remaining effects use an appropriate model, case evidence or other justified grounds. State the conditions and uncertainty of a prediction. Claims of actual change and outcome require evidence of those events. Improving one variable suffices only when the remaining requirements also hold.
 7. Return the supported diagnosis or conditional proposal. A known violation can rule out restoration of the envelope even while another effect remains unknown. A positive viability claim needs all its required conditions supported; an unresolved limit or effect may instead warrant a restricted action, further inquiry or no change. New inquiry is conditional on its attainable contribution to the receiving decision, not a required extra step.
 8. Add rate, inertia, damping, latency, resistance, acceleration or a reprobe condition only when it changes that result.
 
 Ordinary output: explain the viability bearer, variables and bounds, disturbance, observations and failure condition. When regulation is proposed, add the identified proposal, trade-off and adaptation cost. A record is useful when its layout helps recover those distinctions; ordinary prose can preserve them.
 
 For a diagnosis, return the supported state and any limit on that conclusion. To design a way to regulate the service, work back from a threatened condition to a change within the responsible performer's reach. Establish which observations can arrive before action is needed. For a guarantee, determine whether an available response protects the result across the situations still indistinguishable at that time. If they require different responses, find a timely distinguishing observation or another way to protect the result. For a risk or frequency target, assess the response under the conditions and tolerance that target specifies. A qualified existing operating method may already supply the answer. For an operating assignment, use the resulting method in the work, observe the protected result and respond to departures while the obligation lasts. The proposal, its actual performance and the service obtained each have their own grounds.
+
+##### C.26.3:4.5.1 - Can we afford to find out?
+
+If several actions are individually possible, **look for one the performer can choose with the information already available**. When none protects every remaining case, ask which observation would separate cases needing different actions. Check the envelope throughout the observation and the continuation, including the cases that reach no second check (C.26.1 §4.4.1). A check can use up the very capacity a response needs.
+
+**Fix one attainable preparation before comparing responses** (C.24 §4.1, A.3.1.QM §4.1.1). Which observations, reports and responses will still be possible after that preparation? If the preparation changes, redo the comparison, including the remaining capacity.
+
+For one limiting resource, use a finite table when available. For each distinguishable report y, group all possible situations after that observation in G(y). Include silence when possible. For each response d available from this preparation, enter the capacity c(d,s) it needs in situation s. Cross it out for the group if any member rules it out on other grounds. Take the largest requirement across the group, then the smallest such amount among the remaining responses. Keep the response that achieves it.
+
+    R(y) = min over d of [max over s in G(y) of c(d,s)].
+
+If a group has no response, this preparation fails. If the same reserve r remains after observation and other commitments in every case, it suffices exactly when r ≥ max over y of R(y). Less fails for at least one report. At that reserve, the retained response for each report works. This assumes attainable requirements, that extra capacity can be left unused and that the performer can identify the row and implement its response. Include the cost of doing so. Once the entries are known, one scan suffices.
+
+For example, each of two signals has a response costing one unit, but they require different programs. Only one program fits and loading ends before diagnosis. Suppose a fallback available with either program handles both signals for two units. A reserve of one fails with either preparation. Two suffice. With several resources keep the requirements of the same response together.
+
+For example, suppose three spare channels are available. Exactly one of two faults occurs. Each calls for a different rerouting action needing two channels. Both are ready to use. The only common fallback needs all three. A diagnostic occupies one channel until rerouting finishes. If it distinguishes the faults reliably, two channels remain and suffice. Now suppose **each** fault can leave it silent, and silence is recognizable in time to act. The silent group needs three. Use the fallback directly or arrange to release the diagnostic channel in time. Confirm release under both faults and check the other operating bounds.
+
+An existing operating rule can give a sufficient reserve without a search for the least one. A single admissible case exceeding a hard limit can rule out that response. If a search stops short, say which guarantee is still open (C.16.IR §4.3).
 
 #### C.26.3:4.6 - Viability envelope record
 
@@ -71559,19 +71408,11 @@ Apply these source contributions:
 
 ### C.27:0 - Use This When
 
-Use this pattern when you need to establish what a claim about speed, rhythm, throughput, recovery, convergence, rollout, adoption, braking, coasting, redirection or stabilization supports. The assessment can answer a request to explain a temporal pattern or inform what someone will do.
+**What did you measure? What happened in between? What could you change?** Use this assessment when a claim about speed, rhythm, throughput, recovery, convergence, rollout or adoption matters to an explanation or a choice.
 
-The practical question is:
+A state or rate reading can settle the question. For a limit that must hold throughout a period, try to fit an excursion between observations (§3.5). For an intervention, establish the input, the time it has to work, resistance or cost and the grounds for the predicted change. The result may favour braking, pausing, stabilizing, redirecting or coasting. State any limit on use or condition for reconsideration that matters.
 
-> Are we only reading a state, only reading a rate, or claiming that an intervention changes a rate, rhythm, recovery, or regime?
-
-If the claim is only a state or rate reading and that answers the receiving question, stop. For an intervention-sensitive claim, recover the proposed input, relevant time, resistance or cost, and grounds for the predicted change. Return the supported use and any material limitation; add a reopening condition when later reliance needs it.
-
-**What this buys.** The practitioner distinguishes a trend from an intervention model. Braking, pausing, stabilizing, redirecting, coasting, widening, narrowing, or slowing rollout remain available when acceleration would be the wrong move.
-
-**Primary working object.** The temporal claim whose adequacy matters to the conclusion, explanation or action the recipient needs. Recover its content and subject from the available plan, report, model, observation or other account. An exact C.2.1 episteme or `ClaimAddress` is needed when the receiving use relies on that independently referable identity. Here `ClaimAddress` means exact edition plus intrinsic claim identity declared by that edition's ClaimGraph.
-
-When an adequacy assertion is independently identified under C.2.1, its EntityOfConcern is the source episteme or addressed claim, not the reference used to designate it. An ordinary assessment can state its conclusion directly. Publication under E.24.PUB is separate from that claim and identity.
+Recover **the claim and its subject** from the plan, report, model or observation. Where its exact identity matters, identify the C.2.1 episteme or use a `ClaimAddress` (edition and intrinsic claim identity in its ClaimGraph). For a separately identified adequacy assertion, the EntityOfConcern is that episteme or addressed claim. The reference designates it. E.24.PUB covers its publication.
 
 **First useful move.** Recover what is claimed to change over time, for which subject and conditions. Use `C.27.TA` when its temporal meaning needs clarification, then classify the claim:
 
@@ -71585,47 +71426,24 @@ Dyn0, Dyn1, and Dyn2 classify authored claims. They do not classify Systems, tea
 
 **Not this pattern when.**
 
-- The temporal wording is ordinary explanation and changes no practical use.
-- The result needed is only a positive temporal-aspect claim. Use C.27.TA.
-- To reconstruct what someone could have known in time to choose or to prepare for a future choice, use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
-- The question is measurement construction or comparability. Use C.16.
-- The question is a transition law, simulation, prediction, or control model. Use A.3.3.
-- The question is a bounded transformation. Use A.3.4.
-- The question is planned or performed Work. Use A.15.2, A.15.1, and F.6 as applicable.
-- The question is causal use, benchmark parity, a promise, assurance, value, harm, viability, scaling, adaptation, search health, publication, or residual QL. Use the direct pattern for that question; keep C.27 only if a separate temporal-claim adequacy question remains.
-- The reader has only a cue such as braking difficulty, rhythm mismatch, demand accumulation, divergent event traces, or more activity without better results. Keep the cue through A.16, A.16.1, B.4.1, or B.5.2.0 until a temporal claim can be stated.
+- Stop if the temporal wording changes no practical use. To state a temporal property use C.27.TA. To recover what someone could know or prepare in time use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
+- For measurement or comparability use C.16. A.3.3 handles dynamics, prediction, simulation and control models, A.3.4 bounded transformations, A.15.2 and A.15.1 planned and performed Work, F.6 attribution.
+- For a different question use §5 to find its method. Keep any remaining question about temporal adequacy here. If all you have is a cue such as braking difficulty, mismatched rhythms, queue growth, divergent traces or more activity with no apparent gain, use A.16, A.16.1, B.4.1 or B.5.2.0 until you can state the claim.
 
 ### C.27:1 - Problem
 
-The recurring failure is:
+> We measured the rate. Do we know how to change it?
 
-> An author measures or names a rate and then assumes that this is enough to know how to change that rate.
+The count of cases awaiting review can fall when someone removes duplicates. More reviews can mean more rework. Adding reviewers, data, tokens, calls or model capacity may have little effect on a shared bottleneck. A local gain can vanish across the whole service.
 
-Typical consequences include:
-
-- a past slope is used as a future control law;
-- visible throughput rises while hidden queues, rework, quality loss, service demand, or burnout worsen;
-- a local rate change is projected across scale without an aggregation relation or bearer continuity;
-- rhythm is used without an identified bearer, temporal reference, window, or supported use;
-- a planning assumption substitutes for the grounds needed for causal proof, benchmark superiority, a release gate, a public promise, or an assurance claim;
-- more reviewers, data, tokens, tool calls, model capacity, or parallelism is assumed to produce linear improvement;
-- slowing, braking, pausing, or recovery is treated as failure merely because speed is the implicit value;
-- probe, frame, token, dashboard, or active-sensing language activates QL before ordinary patterns have carried their questions.
-
-C.27 repairs one authored-claim failure. It is not a dynamics model, a measurement calculus, or a physics analogy promoted into FPF ontology.
-
-
-Faster is not automatically better. A temporally adequate claim is not automatically valuable, safe, legal, ethical, feasible, promised, or assured. Direct value, quality, harm, promise, legal, safety, and assurance patterns carry those claims.
+Even a genuine trend leaves open the effect of a change, how long it will last and whether we want it. A forecast used to explore a plan needs more support before it can carry a promise. Sometimes slowing down protects the work.
 
 ### C.27:2 - Forces
 
-1. **Cheap recognition versus costly overformalization.** Keep the state, rate and intervention-sensitive distinction easy to recover. Use C.27 when a temporal distinction can change what the recipient may conclude, explain or do.
-2. **Effort profiles versus derivative words.** Interventions can be impulses, scheduled pushes, feedback policies, adaptive regimes, brakes, pauses, coasting periods, or redirections. The useful question is what input occurs over which window.
-3. **Domain-specific resistance.** Lag, queue pressure, habit, coordination cost, technical debt, service demand, physical inertia, or another domain-local resistance can matter. None becomes a new mass or force kind.
-4. **Temporal meaning and coupling.** Preserve the temporal claim's bearer, predicate and timing under C.27.TA; add an exact separate reference when needed. Cross-bearer phase, synchronization, coupling or entrainment appears only when the receiving use relies on that relation.
-5. **Readable practice versus hidden claim inflation.** Ordinary actor and practice wording should stay readable. Exact System, assignment, authority, Work, causal, benchmark, promise, and assurance details appear only when the current claim relies on them.
-6. **Preservation versus copied neighboring schemas.** Rare uses need trigger questions, but C.27 should cite the result of C.16, C.28, G.9, C.26.3, or another direct pattern instead of reproducing its schema.
-7. **Value neutrality versus acceleration bias.** C.27 must allow acceleration, deceleration, braking, redirecting, coasting, pausing, stabilizing, recovering, sustaining, widening, and narrowing without deciding which is valuable.
+- A snapshot can be cheap to interpret. Establishing a property over time can require a model of what the instrument missed.
+- An impulse, a schedule, a feedback rule and a pause change the work differently. Lag, coordination cost, queue pressure, habit, service demand, technical debt or physical inertia can matter. Use the resistance that operates in the subject.
+- Use ordinary actor and practice wording while the reference is clear. Recover exact identities, coupled rhythms and other results where the inference needs them. Cite the contributions once (§5).
+- Judge how the course can change separately from which direction or speed is desirable.
 
 ### C.27:3 - Solution
 
@@ -71633,11 +71451,10 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 1. Recover the temporal claim from the available account, keeping its subject, quantity or condition and relevant time explicit. Cite an exact episteme or ClaimAddress when that identity is consumed by the use.
 2. Resolve what the timing means: a dated observation, elapsed duration, order, recurring cadence, validity condition or another temporal property. Use `C.27.TA` if this is unclear; a separate temporal-aspect artifact is unnecessary when the claim already states it adequately.
-3. Classify the claim as Dyn0, Dyn1 or Dyn2. For timing specified by a proposed schedule, derive the interval from the scheduled events. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. If duplicate entries were removed between counts, establish how much of the recorded change came from the correction before crediting it to completed work. The same endpoints can follow a steady decline or a rise followed by a sharper fall. To judge the path between them, use records or a supported model of the intervening period. To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
+3. Classify the claim as Dyn0, Dyn1 or Dyn2. For timing specified by a proposed schedule, derive the interval from the scheduled events. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. If duplicate entries were removed between counts, establish how much of the recorded change came from the correction before crediting it to completed work. The same endpoints can follow a steady decline or a rise followed by a sharper fall. To check the path between them, try §3.5. To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
 4. For Dyn0 or Dyn1, return an adequately grounded snapshot, duration or rate when that answers the question. An agreed start and finish time can settle whether one completed case met its deadline. When a shared window or end-to-end guarantee must be derived from the activities, use C.27.TA to relate their timings and handovers to the time promised for the whole. Use C.16 when the measurement is still in question.
 5. For Dyn2, connect the proposed input to the claimed temporal effect. Recover the baseline, relevant window and resistance or cost; identify whether the basis is observation, a planning assumption, a model consequence or a causal result. Reuse adequate grounds. When the effect is the unresolved causal question, use C.28 and its construction or mechanism-replacement method as needed.
-6. Return the supported conclusion and only the neighboring result on which it depends. Unknown resistance or another missing premise can justify a narrower or unresolved result.
-7. Add more detail only when it can resolve a remaining receiving question; an incomplete form is not itself a reason to open a larger profile.
+6. Return the supported conclusion. If resistance or another premise is unknown, narrow the result or keep the question open. Stop when the remaining detail cannot change the answer.
 
 #### C.27:3.1 - A Sufficient Dyn2 Account
 
@@ -71661,20 +71478,11 @@ unsupportedUse?:
 reopenTrigger?:
 ~~~
 
-When an independently identified C.27 adequacy episteme uses this record, its EntityOfConcern is the source episteme or addressed claim denoted by `sourceTemporalClaimRef`.
+When this card identifies a separate assessment, `sourceTemporalClaimRef` designates the claim or episteme assessed (§0). Identify the temporal claim under C.27.TA in `positiveTemporalAspectClaimRef`. In ordinary prose state its content directly.
 
-- `positiveTemporalAspectClaimRef` identifies the temporal claim used by that reference-bearing account. Ordinary prose may instead state the temporal aspect directly, keeping its meaning under C.27.TA.
-- move names the claimed temporal change, for example accelerate, brake, coast, recover, stabilize, widen, narrow, or a domain-local move.
-- claimedInterventionOrInput says what is claimed to affect the temporal behavior. It does not assert performed Work, authority, capability, or causal effect.
-- interventionWindow is omitted when the C.27.TA window is enough. Add it only when the input occurs over a different interval.
-- resistanceOrCost names the relevant lag, constraint, stored work, queue pressure, coordination cost, residue, or another domain-local obstacle. Unknown is an acceptable local answer.
-- reasonForReading names one exact evidence relation, measurement result, model assumption, planning assumption, diagnostic judgement, or direct neighboring result. These alternatives do not become one generic evidence kind.
-- supportedUse states the result's practical reach; unsupportedUse names a live overreach only when it needs to be excluded explicitly.
-- reopenTrigger is included when continued reliance needs a condition for revision, new evidence or another direct result.
+Name the proposed change (the move) and the input expected to bring it about. Keep actual Work, authority, capability and effect separate. Reuse one window where it suffices. Split sampling, baseline, intervention, rhythm, follow-up and validity when they differ consequentially. Give the intervention window if it differs from the temporal claim's window.
 
-One local window may stand for claim, sampling, intervention, rhythm, and validity when the difference changes neither the claim nor the receiving action. Split them when, for example, evidence is sampled over a different interval, input precedes the observed outcome, comparison needs a baseline, follow-up occurs later, or validity expires sooner than the trace.
-
-Unknown resistance can support a local diagnosis or planning discussion. It cannot support durable acceleration, causal, benchmark, promise-like, gate, or assurance use without the direct evidence or assumption boundary required for that use.
+Identify resistance such as lag, stored work, queue pressure, coordination cost or residue. “Unknown” can support a local diagnosis. Forecasting sustained acceleration or making a stronger claim (§5) needs its own grounds. Give the actual basis in `reasonForReading` — an evidence relation, measurement result, model or planning assumption, diagnostic judgement or result from another method. State the supported use. Rule out a plausible misuse if it would change a decision now. Give a reason to reopen when later reliance depends on it.
 
 #### C.27:3.2 - Readable Actor and Intervention Boundary
 
@@ -71713,9 +71521,27 @@ activeNeighborResults:
     contributionToThisUse:
 ~~~
 
-When the profile is used to identify an adequacy episteme, its EntityOfConcern is the source episteme or addressed claim denoted by `sourceTemporalClaimRef`. The profile's references preserve the direct results it consumes; they are not substituted for those results.
+Identify the assessment's subject as in §3.1. In `activeNeighborResults` give each result's own kind, reference and contribution. Keep a measurement, causal conclusion, parity assessment, operating envelope, Work occurrence, evidence relation or assurance claim identifiable as such (§5).
 
-Each activeNeighborResults entry names the result kind supplied by its direct pattern. Do not replace a C.16 measurement result, C.28 causal-use result, G.9 parity result, C.26.3 envelope-regulation claim, Work occurrence, evidence relation, or assurance claim with a generic C.27 field.
+#### C.27:3.5 - Did the limit hold between readings?
+
+**How far can each reading carry the claim?** Which quantity had to stay within which limit and over what period? A device that records a peak can answer a question that spot readings leave open. Check its response to a short excursion. For spot readings, find what limits the change between them. A slope fitted to the readings needs separate grounds before you can use it as a speed limit.
+
+Suppose an error must stay at or below `B`. It can change in either direction by at most `Lh` in any elapsed time `h`, with `L > 0`. Take a finite record. Each reading at time `s` places the error in a closed range `[l,u]` ([C.16.IR](https://fpf.tools/C.16.IR:4)). Use the same time reference, units and subject throughout. If the reference signal jumps, check both sides and use the rate bound only where it holds.
+
+**First check that the readings fit together.** Start with the first range. At the next reading, extend the surviving range down and up by `L` times the elapsed time and intersect it with the new range. Repeat in time order. An empty intersection calls for checking the records and the model. Otherwise each surviving value can be reached from some earlier one by a straight segment. With simultaneous readings take their intersection. This test suffices for consistency when those ranges and the rate bound are the only restrictions on the curve. For a nonnegative error keep the ranges nonnegative. With a common unknown calibration offset, for instance, check that one offset works throughout.
+
+**Mark the time each reading covers.** Use each report’s own upper end `u` here. Intersections check consistency. A tighter bound derived from several reports needs its premises whenever you use it. At time `t` the error is at most `u + L|t − s|`. For every reading with `u ≤ B`, mark the interval
+
+`[s − R, s + R]     where R = (B − u)/L.`
+
+If the marks cover the required period, the limit held. Include both ends. Sort the intervals by their starts and extend the covered stretch until you finish or find a gap. Consistency and coverage take two linear scans after sorting the readings and the marks in their respective orders. For exact rational data compare endpoints by multiplication if division would round away a gap. With zero possible change, intersect all the ranges once and use that constant range everywhere.
+
+**What does a gap mean?** For a nonempty finite record under just these restrictions, follow the lowest of the upper bounds `u + L|t − s|` at each instant. This curve obeys the rate bound because none of the individual bounds changes faster. At each reading its own bound keeps the curve at or below the upper end. The curve stays above or at the lower end because it dominates every compatible history, and the first check found that one exists. So it is itself possible and exceeds the limit in every gap. Where every reading was taken in the required period and every lower end is at most `B`, clipping this curve at `B` also fits. Then the same readings allow both outcomes. A lower end above `B` inside the period already proves a breach. If the equipment imposes further restrictions, check the proposed curves against them before concluding that both are possible.
+
+**Example.** A printer checks the alignment of two colours. The absolute error can change by at most one micrometre per second. The limit is 10 micrometres. Exact readings of 6 and 8, six seconds apart, cover four seconds from the left and two from the right. The limit held throughout. Using only the larger reading and the distance to the nearest sample gives 11 and leaves the question open. Change the last reading to 9. A straight rise from 6 to 9 fits. So does a rise at unit speed to 10.5 at 4.5 seconds followed by a fall at unit speed to 9.
+
+**Back to the work.** A later observation can settle what happened earlier. To find out how long the operator could justify continuing at the time, keep only reports usable by the choice and allow for how long it takes to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)).
 
 ### C.27:4 - Archetypal Grounding
 
@@ -71756,33 +71582,9 @@ If the measured first-sprint reduction is 20, there is progress, but the uniform
 
 Source claim: “Slowing rollout for two weeks will keep CheckoutSystem-1 inside its usable envelope.”
 
-The temporal claim states the reduced rollout cadence and two-week window. The C.26.3 account states the envelope and identifies CheckoutSystem-1 through its A.1 System identity. This example uses separate exact references because the temporal assessment consumes both claims.
+Apply §3.1 to the proposed change of setting. Use the exact slow-rollout claim as `sourceTemporalClaimRef`, its two-week cadence claim under C.27.TA as `positiveTemporalAspectClaimRef` and the separate C.26.3 envelope claim for this A.1 System. The proposal delays feature availability. Service demand can continue.
 
-~~~text
-sourceTemporalClaimRef:
-  exact ClaimAddress to the slow-rollout claim
-positiveTemporalAspectClaimRef:
-  exact C.27.TA claim that states CheckoutSystem-1's reduced rollout
-  cadence during the two-week window
-move:
-  brake the rollout
-claimedInterventionOrInput:
-  proposed rollout-setting change
-interventionWindow:
-  two weeks
-resistanceOrCost:
-  slower feature availability and continuing service demand
-reasonForReading:
-  proposed cadence and the bounds from the C.26.3 envelope account
-supportedUse:
-  compare the two-week rollout scenario against the stated bounds
-unsupportedUse:
-  selection on the claim that slowing rollout will preserve viability
-reopenTrigger:
-  changed envelope bounds, disturbance, service demand, or rollout result
-~~~
-
-Knowing the bounds identifies what to check. To select the slower cadence on the ground that it will preserve viability, establish how it affects the constrained quantities over the two weeks, including effects that could defeat the proposal. A C.26.3 account that already supports that intervention consequence can supply the basis. Where the effect remains uncertain, the team can compare scenarios or consider a bounded trial under its own risk and authority conditions.
+The proposal and bounds let the team compare scenarios. To choose this one on the grounds that it preserves viability, establish what the slower rollout does to the constrained quantities **throughout** those weeks, including effects that could defeat it. A C.26.3 analysis can already supply this result. For spot checks try §3.5. Reconsider if demand, disturbances, bounds or the rollout change. If the effect is still uncertain, a limited trial needs its own authority and risk decision.
 
 #### C.27:4.3 - Practice Rhythm
 
@@ -71790,55 +71592,33 @@ Source claim: “Daily twenty-minute drills stabilize the learner's task rhythm.
 
 The plan for LearnerSystem-1 prescribes one twenty-minute drill daily for four weeks. The instructor wants to know whether the learner starts comparable work sessions at more regular intervals. The drill schedule and the observed starts of those work sessions concern different activities. Choose the events whose spacing matters, an observation period and a measure of regularity suitable for the work. The same weekly count can describe evenly spaced starts or a cluster. Look for dated starts of comparable sessions and, if unaided initiation matters, what triggered them. A timetable can answer a separate question about the practice the instructor prescribed.
 
-~~~text
-sourceTemporalClaimRef:
-  exact ClaimAddress to the stabilization claim
-positiveTemporalAspectClaimRef:
-  exact C.27.TA claim about the daily drill cadence prescribed for LearnerSystem-1
-move:
-  stabilize
-claimedInterventionOrInput:
-  scheduled daily drills
-interventionWindow:
-  four weeks
-resistanceOrCost:
-  fatigue, attention drift, task novelty, or habit formation
-reasonForReading:
-  the draft schedule for planned time, records of who practised, when, for how long and with what help, and dated starts of comparable work sessions for observed work rhythm
-supportedUse:
-  organize the proposed drills and compare regularity where session observations cover the comparison
-unsupportedUse:
-  attribution of a change in work rhythm to the drills from their schedule alone
-reopenTrigger:
-  retention falls, task family changes, or the rhythm proxy stops matching performance
-~~~
+Here `positiveTemporalAspectClaimRef` identifies the claim about prescribed daily drills. For a claim about their effect, consider which conditions could change it, such as fatigue, attention drift, novelty or habit formation. Reopen if retention falls, tasks change or the proxy ceases to track performance.
 
 Comparable records before and during the scheduled period can establish a change in the observed spacing even if every drill was cancelled. To assess the effect of doing the drills, establish which drills took place and for how long. Compare the observed rhythm with what the learner’s work schedule and other conditions support in the absence of those drills. A new duty roster could itself fix session starts. The draft schedule alone gives 560 minutes of proposed practice over 28 days. To repeat the practice, establish what the learner did, which cues or feedback an instructor or device supplied and whether that help will be available. If a reminder prompted each work session, the observations show the rhythm under that condition. To judge whether the learner starts sessions unaided, use evidence that distinguishes the learner’s own initiation from a prompted start.
 
 #### C.27:4.4 - Compact Case Bank
 
-| Case | What C.27 preserves | Direct next pattern or stop |
+| Question or claim | Where the inference turns | Use |
 | --- | --- | --- |
-| “Backlog is 120 items today.” | Dyn0 snapshot | stop; C.16 only when the measurement construction matters |
-| “Backlog fell by 20 items per week.” | Dyn1 rate | return the supported rate when asked for it; use C.16 if the measurement needs examination |
-| “Each review takes at most two days. Can the applicant expect a reply within two days?” | durations, their start and end events, and whether the reviews can overlap | Use C.27.TA:5.4. Two successive reviews can consume four days before any additional handover delay. For concurrent reviews, check when both can start and when their results can be used together. |
-| “More tool calls will speed debugging.” | outcome rate, System actor only when Work is claimed, input, resistance, evaluation evidence, stop or replan, and unsupported reasoning-quality inference | C.24, A.15.1, F.6, evaluation, and evidence as applicable |
-| “Method A improves faster than Method B.” | Dyn1 versus Dyn2 comparison, baseline and other windows, effort parity, hidden costs, and no causal or universal superiority | G.9 and C.16; C.28 only for causal use |
-| Equal final scores | adaptation window, effort parity, rework, validity, and recovery may still differ | G.9 |
-| “Velocity improved after becoming the target.” | measure, target pressure, actual Work change, gaming or selection, causal claim if any, and proxy divergence remain separate | C.16, E.13, C.28 when causal; C.26 only for residual QL |
-| “Team throughput rose, so the organization became agile.” | source and target bearers, aggregation, bearer continuity, mix shift, and transfer boundary | aggregation and evidence patterns; C.18.1 when a scale variable is claimed |
-| “Adoption continues after incentives stop.” | coasting basis, window, evidence or assumption, supported use, and reopen | planning, evidence, or assurance when current |
-| “The old rollout policy improved recovery, so the new policy will too.” | behavior policy differs from proposed policy; overlap, uncertainty, and transfer risk are current | evaluation or control pattern |
-| “The process sped up” across orders, invoices, shipments, and tickets | object bearers, event traces, interactions, queue effects, and aggregation cannot collapse into one scalar | object-centric process evidence and aggregation patterns |
-| “The team's release rhythm became smoother after review moved earlier.” | exact team release-cycle bearer, release and review windows, event-log, queue or rework evidence, transfer delay or queue pressure, and local method use; no organization-agility or promise inference | C.27.TA, C.16 or evidence, and the direct method pattern |
-| “The new playbook shortened incident recovery.” | detection-to-mitigation or mitigation-to-recovery interval, incident mix, dependency and coordination resistance, local use, no guarantee or causal proof | C.28, promise, service, and assurance only when their uses are current |
-| “The shortlist arrived faster, so search improved.” | faster narrowing can reduce novelty, diversity, frontier coverage, or search health | C.17, C.18, and C.19 |
-| “More data, reviewers, tokens, calls, or capacity doubles improvement.” | scale variable, scale window, probes, elasticity, and parity are missing | C.18.1 and G.9 |
-| “Release velocity rose while service demand and recovery time worsened.” | acceleration, braking, recovery, hidden cost, and unsupported improvement claim remain visible | C.26.3, C.25, and direct harm, safety, or assurance patterns |
-| “We can halve review time for this regulated release.” | temporal action and window do not establish safety, legality, quality, or release permission | direct legal, quality, safety, gate, and assurance patterns |
-| “The process is agile.” | recover the local head before treating agility as a temporal claim | A.6.P first; C.27 only if braking, redirection, or rate change is current |
-| “This chapter accelerates orientation.” | ordinary explanatory prose | no C.27 record unless used for a decision, comparison, promise, or intervention claim |
-| Dashboard, probe, token, or active-sensing wording | ordinary measurement and use questions remain primary | C.16, planning, evidence, control; C.26 only for a residual QL cue |
+| “120 items today.” “Down 20 a week.” | Dyn0 state or Dyn1 rate. Stop if sufficient. | C.16 for measurement |
+| Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §5.4 |
+| Will more calls speed debugging? | Who uses which answer, with what resistance? What improves, when do we replan and what would show better reasoning? | C.24, A.15.1, F.6 and evaluation |
+| Does A improve faster than B? | Separate trend and intervention, match baselines, effort and windows. Check hidden costs before generalizing. | G.9, C.16, C.28 for cause |
+| Equal final scores | How long to adapt, at what cost in effort, rework, recovery and validity? | G.9 |
+| Velocity rose after becoming the target | Separate changed work, gaming, selection and proxy divergence. | C.16, E.13, C.28 for cause |
+| Does higher team throughput imply organizational agility? | Check aggregation, mix and continuity across bearers. What licenses the transfer (§5)? Every team can raise output yet be unable to switch products. | C.18.1 for a scale variable |
+| Adoption after incentives stop | Identify what sustains it, how long and what would defeat it. | §3.3 |
+| Transfer a recovery policy | Where do the old and proposed policies overlap? Which responses remain untried? | Evaluation or control |
+| Faster processing of orders, invoices, shipments and tickets | Trace interactions and queues before combining rates. | Object-centric evidence |
+| Earlier reviews and smoother releases | Match the team's release and review windows. Check transfer delay, queue pressure and rework. | C.27.TA, C.16 and local method |
+| Did the playbook shorten recovery? | From detection to mitigation or mitigation to recovery? Check incident mix and coordination costs. | C.28, service and assurance |
+| Shortlist arrived earlier | Faster narrowing can lose novelty, diversity or frontier coverage. | C.17–C.19 |
+| Will twice the resources double the improvement? | Identify the variable, range, probes, elasticity and parity. | C.18.1, G.9 |
+| More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
+| Can we halve review time for a regulated release? | Time saved leaves the grounds for release open. | Legal, quality, safety and gate requirements |
+| “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
+| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to decide, compare, promise or intervene. | §0 |
+| Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
 
 ### C.27:5 - Optional Boundary-Trigger Reference
 
@@ -71882,27 +71662,15 @@ Skip this section for ordinary local diagnosis and planning. It is a trigger-and
 
 #### C.27:5.1 - Pattern-Use Notes
 
-- A local resistance value of unknown is allowed. It blocks stronger use without the direct evidence or assumption boundary required for that use.
-- A historical trend does not supply a control horizon, update rule, constraints, or stability.
-- Evidence from policy A does not carry policy B merely because both policies concern the same rate.
-- Equal final scores do not erase unequal adaptation windows, effort, rework, validity, or recovery.
-- Scalar throughput does not describe a whole multi-object work cycle when interactions and aggregation change the result.
-- Metric improvement does not establish System improvement.
-- A temporal metric does not become value merely by publication or target use.
-- Measurement as action does not make QL relevant by itself.
-- A causal, benchmark, promise, gate or assurance conclusion retains the direct grounds required for that use. Cite the neighboring result only when the temporal assessment relies on it.
+Unknown resistance can support a diagnosis. Before relying on a trend to intervene, supply the horizon, update rule, constraints and any required stability argument. A comparison may still need equal effort and follow-up. If the measure has become a target, check what changed in the work and what changed only in the measure. Use the destination above for any stronger conclusion.
 
 ### C.27:6 - Bias-Annotation
 
-Lenses: **Onto**, **Prag**, **Epist**, **Arch**, **Gov**.
-
-- **Onto:** source claim, described subject, temporal-aspect claim, adequacy claim, direct relation, publication occurrence, form, and carrier remain distinct.
-- **Prag:** state and rate readings remain sufficient when they answer the question; Dyn2 adds only the explanation needed for its receiving use.
-- **Epist:** evidence, measurement, model assumption, planning assumption, diagnostic judgement, and causal result are not interchangeable.
-- **Arch:** C.27 keeps temporal-claim adequacy and cites the direct pattern for every other question.
-- **Gov:** a local card does not widen into a budget, gate, benchmark, promise, assurance, or public claim without the direct result required for that use.
-
-Plain speed, acceleration, effort, inertia, rhythm, agility, process, practice, service, and tool-call wording may help recognition. In a technical claim, recover the rate, temporal window, input or Work, resistance, exact bearer, and direct relation.
+- **Onto.** Distinguish the description, its subject, the timing claim, its assessment and any direct relation, even when ordinary words suggest the same referent.
+- **Prag.** Stop at an adequate state or rate. For a change recover the input, window, resistance and grounds.
+- **Epist.** Check whether an estimate became a fact or an association became a cause in the telling.
+- **Arch.** Use §5 for the separate results. Publication can change access while preserving the claim.
+- **Gov.** Budget, permission, comparison, promise, public reliance and assurance each need their own grounds.
 
 ### C.27:7 - Conformance Checklist
 
@@ -71944,43 +71712,21 @@ Plain speed, acceleration, effort, inertia, rhythm, agility, process, practice, 
 
 ### C.27:9 - Consequences and Reopen Conditions
 
-C.27 makes intervention-sensitive temporal claims inspectable. An adequate state or rate reading can remain sufficient; a stronger forecast needs its temporal and effect grounds.
+A snapshot or trend can support its original use even after the case for changing the work fails. Keep the assumptions that would change that judgement.
 
-Refresh follows the receiving use:
+Reconsider when the bearer, rhythm, coupling, clock, proxy or a window for sampling, comparison, effort, follow-up or validity changes. Check changed staffing, tools, assignments, authority, capacity, queues and demand against the claimed resistance. Overshoot, oscillation, stalling, hidden queues, rework, burnout, quality loss and new service or safety demands can expose a missed constraint. Check the evidence again before extending claims about coasting, braking, recovery or stabilization.
 
-- include a reopening condition when later reliance depends on it;
-- a transferred claim may need a validity interval, current evidence or another stated condition;
-- G.11 carries refresh orchestration, and B.3.4 carries evidence decay and epistemic debt.
-
-Reopen when, for example:
-
-- a claim, sampling, intervention, baseline, follow-up, or validity window changes;
-- a rhythm bearer, temporal reference, rhythm window, proxy, or coupling changes;
-- effort, resource, actual System actor, assignment, authority, or availability changes;
-- resistance changes because tooling, work mix, queue topology, constraints, or service demand changed;
-- a measure becomes a target, gate, dashboard, incentive, or public comparison;
-- cross-scale transfer is attempted;
-- results reverse, overshoot, oscillate, stall, or become unstable;
-- hidden queues, rework, burnout, quality loss, service demand, safety demand, or coordination debt appear;
-- the use changes from local diagnosis or planning to benchmark, causal, assurance, promise-like, publication, gate, or formal-model use;
-- a coasting, braking, recovery, or stabilization claim outlives its evidence or assumption.
+Reopen the relevant question in §5 on a change of scale, target, audience, model or use. A transferred claim may need a new validity interval or fresh evidence (B.3.4 on decay and epistemic debt, G.11 on refresh).
 
 ### C.27:10 - Rationale
 
-The source contribution is the shift from “what is the speed?” to “what effort or input, over which windows, changes rate, rhythm, direction, or stability against what resistance and cost?”
-
-C.27 adopts:
-
-- the state, rate, and intervention-sensitive rate-change distinction;
-- effort profiles over time rather than one acceleration word;
-- braking, redirection, coasting, recovery, stabilization, and rhythm as legitimate working questions;
-- interval-sensitive practice transfer, including the error introduced by copying static poses or rate words without the timing and effort pattern.
-
-C.27 uses physical vocabulary only for the temporal property or dependency claimed. Choose calculus, control modeling or another subject method when its operation is needed to answer that question.
+To transfer a practice, can you recover its timing and effort from a sequence of poses? To reproduce a recovery, can you infer the input from the slope? Both questions require the dependency between what someone does and the course of change. That is the step from Dyn1 to Dyn2. Keep the physical interpretation where it applies. Use calculus, control modelling or another subject method when its operations are needed.
 
 ### C.27:11 - SoTA-Echoing
 
-The source set below is the June 2026 basis for C.27's claim-adequacy rules. Reopen the source use when newer work changes one of the named obligations.
+**From readings to a limit.** [Hong, Ghoukasian and Kratsios, Appendix B](https://arxiv.org/pdf/2609.03129#page=31) use the McShane and Whitney bounds in Lipschitz regression. Section 3.5 uses the upper envelope construction with bounded reading errors. To guarantee a ceiling we need the greatest admissible error, even when the best estimate is much lower. The rate constraint needs grounds in the actual process.
+
+The following sources informed the June 2026 account of changes in rate and rhythm. Revisit them when the use or the available methods change.
 
 | Source line | Lesson retained in C.27 | Boundary |
 | --- | --- | --- |
@@ -72008,23 +71754,9 @@ Source references:
 
 ### C.27:12 - Relations
 
-| Direct pattern | C.27 consumes or states | That pattern keeps |
-| --- | --- | --- |
-| C.27.TA | the positive temporal aspect, with an exact episteme or ClaimAddress when required | bearer, predicate, temporal reference, applicable extent or condition, coupling, currentness |
-| C.2.1 and A.7 | source and adequacy-claim identities when consumed | episteme identity, EntityOfConcern, ClaimGraph, description and described-object separation |
-| C.16 | exact measurement result when relied on | characteristic, scale, unit, construction, sampling, comparability, evidence |
-| A.3.3 and A.3.4 | boundary that a temporal claim needs dynamics or concerns a transformation | transition law, model, simulation, prediction, control, transformed object and relation |
-| A.15.2, A.15.1, F.6, and A.2.1 | planned input, actual System actor, assignment when relied on, and performed Work reference | plan, Work identity, actor, assignment, authority and attribution |
-| C.28 | exact causal-use result when temporal wording is used causally | intervention, comparator, timing, outcome, estimand, assumptions, rival causes, identification and evidence design |
-| G.9 | dynamic comparison question | parity plan and report, baseline, freshness, comparator, budget and evidence pins |
-| C.18.1, C.22.1, C.17, C.18, and C.19 | temporal question in scaling, adaptation, creativity, open search, or pool policy | scale, task-family, novelty, archive, frontier and search-health claims |
-| C.26.3 | the envelope-regulation claim used by braking, recovery, cadence or stabilization; exact separate reference when required | bearer, protected claim, envelope, disturbance, probes, interventions, cost and failure mode |
-| E.13, promise, service, value, quality, harm, and assurance patterns | temporal action and bounded supported or unsupported use | value, proxy, promise, acceptance, quality, harm, safety, legal, ethical and assurance claims |
-| A.10, G.6, B.3, B.3.4, G.10, G.11, and G.12 | the temporal reading that relies on evidence or currentness | evidence paths, provenance, assurance, decay, shipping, refresh, series and publication pins |
-| E.17 and E.24.PUB | only the publication distinction that changes use | source-backed face, publication occurrence, form, carrier, audience and availability |
-| C.26 | only that a residual QL cue remains after ordinary patterns | probe, frame, order, export and coarsening discipline |
-
-Recover the temporal claim and its grounds, return the smallest adequate assessment, and use a direct neighboring result only for a remaining question. Stop when that answers the receiving use.
+- **C.27.TA** states the temporal property of the bearer. **C.27.RTA** reconstructs timely access and action. For the identity of the source and the assessment see **C.2.1** and **A.7**.
+- **C.16.IR** constrains the values compatible with an observation. **A.3.3** supplies a law of change when one is needed. **A.3.4** identifies the transformation. **C.43** connects the decision to a possible effect.
+- For the direct results on which a use depends see §5. Include only their relevant contribution (§3.4).
 
 ### C.27:End
 
@@ -72036,14 +71768,7 @@ Recover the temporal claim and its grounds, return the smallest adequate assessm
 
 ### C.27.TA:0 - Use This When
 
-Use this pattern when a project needs to state a positive temporal-aspect claim about one object or claim—for example, its time window, cadence, freshness, recovery timing, or currentness.
-
-Use it when the working question is:
-
-- which time window, interval, duration, latency, cadence, rhythm, synchronization, currentness, freshness, validity window, recovery timing, stabilization timing, trajectory, effort over time, inertia, or refresh condition matters;
-- which bearer has that temporal property: system, episteme, work plan, work occurrence, claim, source, benchmark, architecture-selected structure, method description, publication, or project-world object;
-- which temporal reference makes the statement reviewable: calendar time, clock time, event order, cycle, sprint, epoch, release train, sampling interval, follow-up interval, or domain-local timing reference; and
-- whether the property is merely stated, measured, used in a temporal claim, used in a transformation claim, or used in a work, evidence, or decision relation.
+**What is timed, against what reference and over what extent?** Use this pattern to state a temporal property of a system, claim, episteme, work plan, occurrence, source, benchmark, selected structure, method description, publication or another object. Choose a clock, event order, cycle or local reference that lets the recipient tell whether the rule holds. An order can matter even when dates are unknown.
 
 **Primary EntityOfConcern.** The `EntityOfConcern` is the independently identified bearer or claim being qualified. A temporal label such as *cadence*, *freshness*, or *recovery timing* is a predicate or qualifier in the ClaimGraph; it is not a second entity.
 
@@ -72055,48 +71780,19 @@ When the claim depends on another direct relation, cite that relation's declarat
 
 **First result.** A practitioner can state the timing claim: “CheckoutSystem-1 released at least once in each reporting week of R14.” This gives a colleague a criterion to apply. To report that it was met, check the release events against those weeks as in section 5.1.
 
-Open the fuller statement only when the receiving use also depends on measurement, a scheme or scope, a selected Structure, a source or use boundary, currentness, reopen conditions, coupling, another direct relation, or an explicit rule citation or blocked overread.
-
-**What goes wrong if missed.** A cadence has no bearer, a currentness claim has no reference date, or a recovery estimate omits its starting event. Readers then cannot tell which temporal claim could support the receiving action.
-
-**What this buys.** A practitioner can state one positive temporal-aspect claim before selecting `C.27`, `A.3.4`, `A.3.3`, `A.15.2`, `A.15.1`, `C.16`, `C.28`, `G.9`, or the relevant evidence, source, gate, or assurance pattern for the receiving use.
-
-**Not this pattern when.**
-
-- If the question is adequacy or supported use of an authored temporal claim, use `C.27`.
-- If the question is bounded transformation under conditions, use `A.3.4`.
-- If the question is a state-space and transition-law episteme, use `A.3.3`.
-- If the question is work planning or dated work, use `A.15.2` or `A.15.1`.
-- If the question is measurement construction, rate construction, scale, score, or metric comparability, use `C.16` and related characterization patterns.
-- If the question is causal use of an intervention or policy, use `C.28`.
-- If a fact could be current yet arrive too late for action, [C.27.RTA](https://fpf.tools/C.27.RTA:4.4) relates the opportunity to act to the time needed to obtain and use the evidence.
-- If the temporal phrase is ordinary prose and no practical use changes, do not introduce a C.27.TA statement.
+Use the full statement only for references or qualifications on which the conclusion depends (§4.2). For the methods that use it see §4.3. For a fact that might arrive too late to guide action, use [C.27.RTA](https://fpf.tools/C.27.RTA:4.4). Stop at ordinary wording when the timing makes no practical difference.
 
 ### C.27.TA:1 - Problem Frame
 
-Distinguish two concerns. One concern is temporal-claim adequacy: whether an authored claim about speed, rhythm, rate-change, recovery, or stabilization can carry a named use. The other concern is positive temporal subject matter: windows, duration, cadence, synchronization, freshness, currentness, inertia, effort over time, recovery, stabilization, and trajectory as aspects of objects or claims.
-
-C.27.TA addresses the second concern. It lets a practitioner state what temporal aspect is in play without immediately opening an adequacy card, a dynamics model, a work plan, a causal-use record, or a transformation statement.
+“The crew will check weekly” gives the intended cadence. “Weekly checks suffice to detect loss of alignment” also depends on what could happen between checks. Which recurrence rule (§4.4)? One check in each calendar week permits a gap of thirteen days (§5.1). An eight-day loss can go unseen. Compare the longest gap with how long the event remains visible (C.44 §4.5). To infer alignment throughout from spot readings, use C.27 §3.5.
 
 ### C.27.TA:2 - Problem
 
-Common failures:
-
-1. **Cadence and rhythm lack a bearer or timing.** A text says "release cadence" or "team rhythm" without naming the bearer, timing reference, or the extent to which the claim applies.
-2. **Freshness lacks a reference date or use condition.** A source, benchmark, dashboard, or claim is called current without a reference date or the conditions that make it current for the intended use.
-3. **Recovery and stabilization hide their interval.** A claim says "recover faster" or "stabilize" without saying after which disturbance, over what duration, and for which bearer.
-4. **Effort and inertia lack a subject or course of change.** A text speaks about momentum, residue, stored work, adaptation cost, or resistance without linking it to the relevant object and course of change.
-5. **Transformation statements leave timing implicit.** A transformation statement names a change but leaves timing and ordering implicit, so method, mechanism, work, evidence, and temporal claims get tangled.
+A cadence can lack a bearer, a freshness claim a reference date and a recovery estimate a starting event. Effort, inertia and residue can refer to different objects. A deadline for a transformation can leave open how to achieve it.
 
 ### C.27.TA:3 - Forces
 
-| Force | Tension |
-| --- | --- |
-| Positive temporal subject vs claim adequacy | Some temporal aspects merely need to be named; others become authored temporal claims whose adequacy must be judged by C.27. |
-| Bearer and interval | Interpreting a rhythm, latency, recovery time, or validity window requires its bearer and temporal reference. |
-| Local timing vs durable use | A local work note may need one interval; a public claim, benchmark, source use, or assurance relation may need currentness and refresh discipline elsewhere. |
-| Transformation and dynamics pressure | A temporal aspect can time a transformation or dynamics model without becoming the transformation or the dynamics episteme. |
-| Measurement pressure | Some temporal aspects require measurement construction; others only need a named temporal reference. |
+The same word can call for a simple calendar reference in one task and a measured duration in another. A local note can suffice today while a later use needs the conditions for renewal. State the timing before deciding what else to model.
 
 ### C.27.TA:4 - Solution
 
@@ -72104,23 +71800,7 @@ Common failures:
 
 A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Its temporal reference and extent must make that property interpretable: these may be a dated interval, a duration from an event, or a relation among recurring event types. For example, "each approval follows its corresponding review" specifies relative order without selecting a calendar window. A separate adequacy judgement under `C.27` is needed only when its answer could change the receiving use.
 
-Typical temporal predicates and qualifiers include:
-
-- `timeWindow`;
-- `duration`;
-- `latency`;
-- `freshness`;
-- `currentness`;
-- `validityWindow`;
-- `cadence`;
-- `rhythm`;
-- `synchronization`;
-- `trajectory`;
-- `recoveryTiming`;
-- `stabilizationTiming`;
-- `effortOverTime`;
-- `inertiaOrResidue`;
-- `refreshOrReopenCondition`.
+Typical predicates and qualifiers include `timeWindow`, `duration`, `latency`, `freshness`, `currentness`, `validityWindow`, `cadence`, `rhythm`, `synchronization`, `trajectory`, `recoveryTiming`, `stabilizationTiming`, `effortOverTime`, `inertiaOrResidue` and `refreshOrReopenCondition`.
 
 
 
@@ -72197,9 +71877,11 @@ A plain "release cadence" or "workshop rhythm" may remain ordinary prose. It nee
 
 #### C.27.TA:4.5 - Currentness, Freshness, And Validity Window
 
-A currentness or freshness claim identifies the bearer, the property asserted, and the reference time or edition for the intended use. State a validity interval when the claim promises or establishes validity over that interval. "The registry entry was current when checked on 3 June" establishes no later validity period. A source, benchmark, model, dashboard, or claim may be fresh enough for one use and stale for another.
+**Which report is freshest?** A delay can reverse the order. Suppose an observation made at noon arrives at 12:08. One made at 12:03 arrived at 12:05. At 12:09 the latest arrival concerns the older observation. If updates were generated at observation, the freshest received update is six minutes old.
 
-Add a source-use boundary, currentness condition, refresh condition, or reopen condition only when the receiving use changes when that value changes. Use the direct source, evidence, benchmark, assurance, or refresh pattern for the separate provenance, parity, assurance, or refresh-work claim.
+**Which report still supports the decision?** Fix what it must establish and until when. In [C.27 §3.5](https://fpf.tools/C.27:3.5), suppose the noon reading leaves twelve minutes of cover. The later, less precise reading leaves seven minutes from 12:03. At 12:09 the older one still covers three minutes ahead. The newer one covers only one. To act on either, check when it became usable by the person or device choosing and how long the action takes (C.27.RTA §4.4.1).
+
+Return to the intended use. A registry entry confirmed on 3 June may need a validity rule or a fresh check for 4 June. Name a source, edition, validity period, condition for review or refresh when the conclusion depends on it. Establish provenance, benchmark parity or actual updating separately.
 
 #### C.27.TA:4.6 - Recovery, Stabilization, Inertia, And Effort Over Time
 
@@ -72225,7 +71907,7 @@ Identify what each report needs to be current about for the comparison, the rele
 
 For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce the hours of lost capacity by the end of the next two release cycles.
 
-C.27.TA states the expected recovery timing for the selected structure discussed by the C.30 architecture claim, under the release-cycle reference and window. Use A.22 and the applicable architecture pattern to identify that structure independently; the claim episteme is not its proxy. Use A.3.4 for the proposed structure transformation and evidence/result patterns for any observed effect.
+Identify the arrangement in the station independently of its description (A.22, C.30). Apply §4.2 to the timing of the expected reduction. A.3.4 concerns the change itself. The following example keeps the questions separate.
 
 ```text
 TemporalAspectStatementClaimContent:
@@ -72255,15 +71937,7 @@ If the agreement instead gives each reviewer two days from receipt, assess the t
 
 ### C.27.TA:6 - Bias-Annotation
 
-Lenses: **Onto**, **Prag**, **Epist**, **Arch**, **Gov**.
-
-Distortions to watch for:
-
-- **unqualified rhythm:** rhythm or cadence appears without its bearer, timing reference or the extent needed to interpret the claim;
-- **freshness-as-permission:** currentness is treated as permission, evidence, or gate passage;
-- **time-as-transformation:** timing language is treated as the transformation relation;
-- **temporal aspect mistaken for dynamics:** a temporal aspect is treated as a state-space or transition-law episteme;
-- **temporal aspect mistaken for measurement:** a temporal aspect is treated as a completed measurement construction.
+**Onto, Prag, Epist, Arch, Gov.** A rhythm can lose its bearer or reference in retelling. A date can be mistaken for permission or evidence. An interval can be mistaken for a measurement, transformation or law of change. Recover the missing relation before drawing the stronger conclusion.
 
 ### C.27.TA:7 - Conformance Checklist
 
@@ -72293,6 +71967,7 @@ Distortions to watch for:
 
 | Source family | Contribution to C.27.TA | FPF decision |
 | --- | --- | --- |
+| [Yates et al., *Age of Information*](https://arxiv.org/abs/2007.08564) and [Liška et al., *Report Actionability Lifetime*](https://doi.org/10.3390/computation14120331) | The age of the freshest update uses its generation time. How long a report helps depends on uncertainty, change and the decision. | Keep both questions in §4.5. For a guarantee derive the time from supported bounds. A distribution of lifetimes answers a different question. |
 | Control and model-predictive practice | Horizons, constraints, update intervals, and feedback timing are distinct from the controlled object and the control law. | Express temporal aspects as predicates or qualifiers in claim content; use `A.3.3`, evidence, and control-related patterns for models and control claims. |
 | David Deutsch and Chiara Marletto, "Constructor theory of time" (`arXiv:2505.08692v3`). | A task or transformation specification need not itself specify duration or the internal course of performance; duration and dynamics can be recovered through timer and clock relations among attributes. Reopen this row if a later version changes the task/duration/timer/clock separation used here. | Require C.27.TA temporal aspects to name bearer and temporal reference. Use `A.3.4` for the transformation, `A.3.3` for dynamics episteme, and C.27 for an unresolved temporal-adequacy question that changes the receiving use. |
 | Dynamic treatment regimes and policy evaluation | Intervention timing, follow-up interval, policy window, and outcome window must be separated before causal or policy claims are made. | Use C.27.TA for temporal windows; use `C.28` and evidence patterns for causal-use and policy claims. |
@@ -72301,11 +71976,7 @@ Distortions to watch for:
 
 ### C.27.TA:10 - Consequences
 
-- C.27 addresses adequacy and supported use of authored temporal claims.
-- A.3.4 identifies the transformation; C.27.TA states its temporal aspect.
-- A.3.3 stays the dynamics episteme pattern.
-- Use the direct patterns for work planning, actual work, source currentness, benchmark parity, and evidence use.
-- Users gain one positive temporal-aspect claim before adequacy, dynamics, causal, benchmark, or assurance patterns are needed.
+Once the interval is clear, the parties can agree on the timing and still disagree on whether it was met or can be repeated. §4.3 locates the further results they may need.
 
 ### C.27.TA:11 - Relations
 
@@ -72414,6 +72085,32 @@ If the task allows risk, compare the consequences of the alternatives under unce
 
 **When a method changes during use,** follow one item through the affected operations. When does each participant settle which rule applies to it? For example, an author starts checking references as the editor stops. Who checks a manuscript that the author cleared yesterday and will submit tomorrow? Count from the decision that put it under the old rule. C.40:4.2.1 derives how long to keep a check that someone else takes over.
 
+##### C.27.RTA:4.4.1 - How long can we still wait for a report?
+
+**Start with the action you can still take without the next report.** What must hold until it takes effect? How late can you start? A report may let you wait longer. Count it from the first time this participant can actually use it, including any work of interpretation. If it never comes, what will bring the earlier decision back to attention?
+
+For example, suppose an error must remain at or below `B` and can change at most `L` units per unit of time, with `L > 0` ([C.27 §3.5](https://fpf.tools/C.27:3.5)). A reading at `s` with upper end `u ≤ B` supports the limit up to `D = s + (B − u)/L`. Suppose the report first becomes usable at `r ≥ s`. A stop takes `a` time units from commitment to effect. The same bound on change holds until the stop takes effect. When can this report alone establish that the limit will hold from commitment through stopping?
+
+`r ≤ time of commitment ≤ D − a.`
+
+The whole interval can disappear in transit. Count equality only where the evidence can be used and the effect achieved at the respective boundaries. Check available command times, resources and authority. To claim continuous compliance since an earlier start, check the elapsed part separately.
+
+**Which report matters?** From the finite set of reports usable at the choice, take the latest `D` among those with their own `u ≤ B`. If there are none, these reports give no such guarantee. A precise older reading may reach further than a newer one. With compatible readings, the rate bound and no other information about the curve, this is exact. Beyond that time every available upper bound exceeds the limit and the upper curve in C.27 §3.5 attains their minimum. If silence itself reveals something, include it first (§4.3). If stopping changes the possible rates, derive the bound for that operation.
+
+**How many reports must you keep?** To show from the record that the operator could always justify the time needed to stop, mark the intervals above. For a claim about the process alone, mark both sides of each measurement as in C.27 §3.5. Keep only the period or slots at issue.
+
+For either question, start at the left end of the period. Among intervals covering it keep one reaching furthest right. From the end you reached, repeat until you finish or cannot extend. For separate decision slots, restart at the first uncovered slot. This takes the fewest reports when each costs the same and each contributes one fixed closed interval. At each step an interval in an optimal completion must extend the covered stretch. Replace it with the one chosen here. Earlier decisions are already covered and the replacement reaches at least as far.
+
+To withstand any `k` individual report losses require `k + 1` covers per position ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Drop empty intervals. If no interval can cover the next position, the record is insufficient. This counts records for the specified inference. Count each report only for what it can establish on its own. If the bound used other reports, would it still be available in time? Check that the survivors keep their meaning and their times of use. A shared failure can remove more than one. Review the design separately before dropping actual observations.
+
+**Return to the printer in C.27 §3.5.** At second zero the operator knows the reading of 6. It covers through second 4. A stop takes one second, so the operator must commit by second 3 unless something extends the cover. The reading of 8 at second 6 on a run that continued can establish afterwards that the whole six seconds met the limit. It cannot justify waiting at second 3.
+
+Now suppose the team developing the inspection method adds a reading at second 2. If it gives 4, it covers through second 8. Usable at second 3, it lets the operator postpone the stop until second 7. Usable just after second 3, it misses that choice. The team can move the measurement earlier, shorten the transfer or put the decision where the reading is available. Recalculate the reach of any changed reading.
+
+**Make the choice executable.** For instance, the operator can arm a timer at the start to issue the stop at second 3. Postpone it only if a consistent report extends the cover and the timer can accept the change in time. If the two operations coincide, which takes precedence? A missing report leaves the stop in place. A contradiction calls the bound itself into question. Verify the timer, the actual braking and the protection achieved.
+
+**What can a successor reuse?** Start from the choices, including those with no message. Which reading applied when? Who could use it, on what grounds and when? Which decision actually followed? Try changing the delay. Which choices would the same reports still support? If the limit changes, a pass mark can hide the difference between two readings. Even the exact peak for the run can settle a revised verdict while leaving the earlier choice open. Who can change what the instrument sends before the originals disappear? Check the handover on a run already in progress (§4.4). Who chose the rule, who computed the bound and which report influenced the command ([C.26.2 §4.3.1](https://fpf.tools/C.26.2:4.3.1))? A revised rule may stop the press before the next measurement. At that first difference derive the new observations and later choices under the revised work. The old record may lack an entire trial. To test the new rule, arrange a way of observing that branch or give a model for it.
+
 #### C.27.RTA:4.5 - Decide what to prepare and what to remember
 
 You may need to imagine possible futures, forecast which are likely, prepare for an event or remember to act on an earlier decision. Try changing one of these contributions while keeping the others available.
@@ -72462,7 +72159,7 @@ Knowing the outcome can make an earlier clue appear decisive. Where possible, re
 ### C.27.RTA:7 - Conformance Checklist
 
 1. Which work and which participant does each time concern? Where does the point of reference change?
-2. What had happened, what was accessible, what was understood and what was learned later?
+2. What had happened, what was accessible, what was understood and what was learned later? If a reading supported waiting, how far did it reach after allowing for the time to act?
 3. For each relevant opportunity, what choice was feasible on the evidence then available? What supports its reach across the possible cases? If the participants decide separately, can their rules work together in every case?
 4. What will bring the participant back in time, what should be recovered and what would end or revise that intention?
 5. If a prediction matters, how could you distinguish its contribution from a fixed response to the command? What changes in preparation or in the response to the same feedback? What changes after a surprise?
@@ -72513,29 +72210,17 @@ If a scheduling model already includes that work and the point of commitment, us
 
 **Plain-name.** Causal-use calculus.
 
-**Intent.** Develop a causal answer to the question the practitioner faces, or assess what a proposed causal claim is supported to say. Establish the conditions under which the explanation or intervention consequence follows.
+**Intent.** Explain an outcome, derive an intervention consequence or assess a causal claim.
 
-**Primary EntityOfConcern.** The causal-use question arising from an outcome to explain, a proposed intervention or an offered claim. What would change under the intervention, what explains the observed difference, or what can be said about the counterfactual?
+**Primary EntityOfConcern.** The causal-use question. What explains the difference? What would change under the intervention? What can we infer about a counterfactual?
 
-**Scope.** Use the domain's causal models, intervention and outcome definitions, and scientific evidence to determine which statement is supported and under which limits.
+**Scope.** Establish what follows from the subject's causal models, interventions, outcome definitions and evidence, and where it holds.
 
 ### C.28:0 - Use This When
 
-Use `C.28` when a recipient needs to explain an outcome, derive what an intervention would change, or assess an offered result about a causal effect, counterfactual, fairness claim, policy or benchmark. Common cues include:
+Use C.28 when an explanation or decision depends on **what caused an outcome or what a change would achieve**. “Recipients did better, so the method works”, “this policy would have prevented failure”, “the metric proves fairness” and “the benchmark establishes causal superiority” all need the question behind the claim. Which conclusion will someone rely on?
 
-- “method A improves the outcome”;
-- “users who received X did better, so X works”;
-- “this policy would have prevented the failure”;
-- “the model shows what would have happened”;
-- “this fairness metric proves the intervention is fair”; and
-- “this benchmark shows that one causal method is better”.
-
-The cue opens a question, not a verdict. Ask what claim is being supported and what use of the evidence depends on that support.
-
-**Not this pattern when.** If the task only reports a measurement, temporal change or model output without causal reliance, continue with that direct task. Section :4.11 locates the relevant neighboring pattern when a return is needed.
-
-
-**Simulation at entry.** “The simulator produced these traces” can finish as a model-output report. “These traces support what would happen under policy P” opens C.28: identify the model, assumptions, validation and the causal use they support.
+**When to stop.** A measurement, temporal change or simulator trace can stand as a report (:4.11). If the trace is used to predict what a policy would cause, establish the model, assumptions, validation and supported use.
 
 #### C.28:0.1 - What Goes Wrong If Missed
 
@@ -72548,23 +72233,23 @@ The cue opens a question, not a verdict. Ask what claim is being supported and w
 
 #### C.28:0.2 - What This Buys
 
-The first result is a supported statement with its limits and the next useful step. Section :4.0 locates additional support components by the question each answers; open a specialist profile only when its result is needed.
+A supported answer, its limits and the next useful step. Add a specialist result (:4.0) only when the question needs it.
 
 #### C.28:0.3 - First-Minute Questions
 
-1. What outcome needs explanation, which change is under consideration, or what proposed claim needs assessment? What causal question must the answer settle?
-2. Is the requested statement about an observed association, an intervention, or a counterfactual?
-3. What observations, experiments, model assumptions or derived results are available?
-4. Which live threat could overturn the conclusion: for example, confounding, time order, missing comparison cases, interference, measurement error or transfer to another population?
-5. What statement is supported under those conditions, and what further evidence or calculation would change it?
+1. Which outcome, proposed change or claim needs explaining or assessing?
+2. Do we need an association, an intervention result or a counterfactual?
+3. Which observations, experiments, assumptions and derivations do we have?
+4. Could confounding, timing, missing comparisons, interference, measurement error or a change of population overturn the answer?
+5. What can we say now? What evidence or calculation would change it?
 
-When the causal question requires relations that have not yet been constructed, use C.28.CM to turn the subject account and material alternatives into explicit causal models. Return with their premises, conditional consequences or a precise missing relation. A verdict on the supplied evidence can complete a request to assess that evidence. If the recipient needs an explanation, give the mechanism and its grounds using an adequate existing model or develop the missing account. If the explanation remains open, state what the available evidence has settled and which relation still needs to be established.
+Assessing the evidence may finish a review. An explanation also needs a mechanism and grounds. Use an adequate model or develop the missing relations and alternatives in C.28.CM. If still open, give what follows and the exact gap. For a rule correcting an initial choice, separate what we can infer about the rule from whether we can get that choice in time (:4.10).
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** Suppose the available comparison says that self-selected teams using method A completed more tasks than teams not using it, while task difficulty and prior team capability were not controlled. Report the observed association; the claim that A caused the improvement remains unsupported by that comparison. The next useful question is whether a design or existing evidence can distinguish the method's effect from those rival explanations.
+**Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A.
 
-This sentence-level result can finish the task and remain reusable. When a receiving use needs its distinctions separately addressable, the following local form can retain them:
+That answer can stand alone. For separate references use:
 
 ```text
 CausalUseTriageRecord:
@@ -72579,7 +72264,7 @@ CausalUseTriageRecord:
   nextCausalUseAction
 ```
 
-`supportedUse` states the causal statement or evidential reliance supported under the named limits. `unsupportedUse` states the nearby stronger statement or reliance left unsupported by that evidence.
+`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open.
 
 ```text
 nextCausalUseAction =
@@ -72600,23 +72285,15 @@ nextCausalUseAction =
   abstainDownstream
 ```
 
-Triage can complete a request to assess an offered claim by stating what the evidence warrants. For a commissioned causal account, use that result to locate the remaining explanatory work. A short statement can carry a complete answer.
-
+Use triage to locate any explanatory work still needed.
 
 ### C.28:1 - Problem Frame
 
-
-The practical question is “what does this evidence support us to say about this causal question, and what would overturn that conclusion?”
+What does the evidence support, and what would overturn that conclusion?
 
 ### C.28:2 - Problem
 
-Three kinds of collapse can produce causal overclaim:
-
-1. **Rung collapse:** observation, intervention, and counterfactual comparison are treated as the same question.
-2. **Support collapse:** data regime, identification, estimation, direct sampling, and simulation are treated as one alternative-valued “basis”.
-3. **Authority collapse:** an evidential conclusion is treated as publication, choice, deployment, fairness, or assurance authority.
-
-C.28 keeps those distinctions visible while allowing a cheap stop.
+Observation, intervention and comparison with the same case under another action can give different answers. Data, identification, estimation, direct sampling and simulation can contribute together. Their combined support still leaves separate decisions about publication, choice, deployment, fairness and assurance.
 
 ### C.28:3 - Forces
 
@@ -72630,13 +72307,7 @@ C.28 keeps those distinctions visible while allowing a cheap stop.
 
 ### C.28:4 - Solution
 
-Use the smallest result that answers the current question:
-
-1. recover the question and its subject, and assess any claim already offered;
-2. retain the question in ordinary prose or a small card when it must be reused;
-3. run the common threat screen;
-4. add only the specialist result needed now; and
-5. issue a small `CausalUseSupportResult` when another pattern must consume the conclusion.
+Recover the question and subject. Assess the offered claim, check threats and add only the required specialist results. Reuse adequate prose directly. A card can help when the question needs a separate reference. Supply a referenced conclusion through `CausalUseSupportResult` when required.
 
 #### C.28:4.0 - Public contract and support components
 
@@ -72663,9 +72334,7 @@ CausalSupportComponentRefs:
   transportabilityResultRef?
 ```
 
-These fields answer different questions. Do not compress them into one exclusive value. Each optional specialist ref identifies the exact result or record used. Keep a component's own assumptions, uncertainty or sensitivity, supported and unsupported uses, and reopen information with that component when its defining contract requires them; do not copy fields merely to complete a standard list.
-
-The common `CausalUseSupportResult` still states its own `supportedUse`, `unsupportedUse`, `limits`, optional evidence window, and `reopenCondition`. Naming a specialist subject in prose does not make its result available to a consumer.
+Combine the exact components needed. Keep assumptions, limits on use, uncertainty or sensitivity and conditions for review with each as required. The common `CausalUseSupportResult` retains its own `supportedUse`, `unsupportedUse`, `limits`, optional evidence window and `reopenCondition`. A topic name supplies no result.
 
 | Component | Question it answers | Does not establish |
 | --- | --- | --- |
@@ -72689,7 +72358,7 @@ CausalEmpiricalDataRegime =
   realizedCounterfactualSamplingData
 ```
 
-`realizedCounterfactualSamplingData` is used only when an A.10 evidence path cites dated sampling Work and the resulting sample or data. A realizability result or WorkPlan alone establishes no empirical regime. Model output is recorded separately through `simulationResultRef`, not as an empirical regime.
+`realizedCounterfactualSamplingData` requires an A.10 path to dated sampling Work and the resulting data. Neither feasibility nor a WorkPlan suffices. Keep model output in `simulationResultRef`.
 
 #### C.28:4.1 - Causality-Ladder Rung
 
@@ -72706,9 +72375,7 @@ CausalityLadderRung =
 
 Potential-outcome notation alone does not select the third rung. The population average effect `E[Y(1)] - E[Y(0)]` uses two interventional marginals and can be a second-rung question. A joint claim such as `P(Y(1) > Y(0))`, or what would have happened to this case given its observed history, needs the corresponding third-rung information. See [Yang and Bareinboim, §2](https://causalai.net/r130.pdf) for the hierarchy's distinction among those distributions.
 
-Lower-rung data may contribute to a higher-rung result only through a replayable identification, bound, or other specialist result. The rung label itself supplies no support.
-
-The rung names the *question* put to a causal model. The levels in `B.5.MR:4.3` name what a model specifies as it is abstracted or refined. A discipline can model a process and ask what was observed, what a specified intervention would produce, or what would have happened in a particular episode. Naming an intervention in a question does not establish that it was performed or reveal its effect. Even a documented action establishes an observed outcome only when the outcome itself is available.
+Bridge rungs by an identification argument, bound or other checkable result. The rung concerns the *question*. Abstraction levels (`B.5.MR:4.3`) concern what the model specifies. The same model can support questions on all three rungs. Naming an intervention leaves its execution and effect open. Even a documented action needs outcome evidence to establish what followed.
 
 #### C.28:4.1a - Causal-Use Claim Kind
 
@@ -73094,34 +72761,71 @@ Additional evidence is worth planning only when it can change a material causal 
 - `unsupported`: the claimed causal statement or reliance is not supported;
 - `undecided`: the available work does not establish a causal conclusion.
 
-When another pattern uses the result for a decision, it checks whether the named support and limits answer its question and applies its own remaining decision conditions. For `undecided`, it chooses whether to seek evidence, abstain or use an available non-causal result. “Report association only” limits the evidential claim; any decision to publish, choose or deploy remains with the receiving pattern.
+For `undecided`, consider seeking evidence, abstaining or using a non-causal result. Apply the receiving decision conditions separately within the supported limits. Even “report association only” leaves the decision to publish, choose or deploy to the recipient.
 
 #### C.28:4.10 - Causal action policy class
 
-Use `CausalActionPolicyClass` only when the action-selection regime changes the causal question. Identify the decision variables, horizon and natural mechanism; say whether the question compares one specified rule or an admissible family. Keep that rule or family with the question. When both behavior and evaluation policies occur, identify which one the field summarizes.
+**Which rule can we assess? Which can we run?** Identify the decisions, horizon, ordinary mechanism and information available at each choice. Compare specific rules or an admissible family. When recording `CausalActionPolicyClass` distinguish the rule that produced the data from the one being evaluated. Omit the field if it changes no support, comparison or decision. `unknown` leaves classification open.
 
-The mechanism distinctions follow [Maiti and Bareinboim, *Sequential Causal Games*, Definitions 2.3, 2.5, 2.7–2.8](https://causalai.net/r145.pdf). Let `X°` be the natural action and `Z` the allowed pre-action information. Order actions causally; `Z` excludes descendants of the current or later action variables.
+In causal order let `X°` be the action the ordinary mechanism would select at the current step. The allowed prior information Z excludes descendants of this and later actions. Following Maiti and Bareinboim, [*Sequential Causal Games*](https://causalai.net/r145.pdf#page=5), Definitions 2.3, 2.5, 2.7–2.8:
 
-| Value | Operative distinction |
-| --- | --- |
-| `naturalBehaviorPolicy` | Leave the natural action mechanism in place. |
-| `interventionalPolicy` | Replace it by a rule `X = g(Z)`, including a fixed action or declared randomized rule. The current natural proposal is not an additional input. |
-| `counterfactualPolicy` | Permit a replacement `X = g(Z, X°)` after observing the natural proposal. This family includes the identity and natural-proposal-independent special cases. |
-| `mixedPolicy` | Use a declared combination of natural and interventional choices, corresponding to the available-class union in Definition 2.8. State the component choices and their selection rule or distribution. |
-
-For this interface, when a concrete rule is represented in the wider counterfactual family, record its simpler natural or interventional case when that reduction holds throughout the stated scope. Keep `mixedPolicy` when the specified combination matters. If selection itself requires the current natural proposal, expose that counterfactual dependence. For a family comparison, retain the declared available family and any restrictions. Thus the scalar is an informative summary of the supplied rule or family, not a disjoint ontology of policies.
-
-**Constructed three-rule example.** For binary `X°`, compare:
-
-| Rule | Outputs for `X° = 0, 1` | Concrete classification |
+| Class | What selects the action? | Example for X° = 0, 1 |
 | --- | --- | --- |
-| Follow the natural action | `0, 1` | `naturalBehaviorPolicy` |
-| Replace it by zero | `0, 0` | `interventionalPolicy` |
-| Replace it by `1 - X°` | `1, 0` | `counterfactualPolicy` |
+| `naturalBehaviorPolicy` | The ordinary mechanism | Follow it → 0, 1 |
+| `interventionalPolicy` | Replace it with `X = g(Z)`, possibly randomized | Always use 0 → 0, 0 |
+| `counterfactualPolicy` | May observe X° and use `X = g(Z, X°)` | Reverse it (`1 - X°`) → 1, 0 |
+| `mixedPolicy` | A specified combination of natural and interventional choices | Toss an independent fair coin to follow or always use 0 |
 
-The last evaluation needs the natural proposal and its relation to outcomes; a fixed-action evaluation does not answer it. A mixed example chooses with equal probability, using an independent coin, between following the natural mechanism and replacing its action by zero. Retain both component choices and their probabilities.
+Here `mixedPolicy` refers to the available-class union in Definition 2.8. The wider counterfactual family includes rules that ignore X° and the identity. For a specific rule give the simpler classification if it holds throughout the scope. Preserve the components and selection law of an actual mixture, dependence on X° even in selecting a component, and any restrictions on a family.
 
-`unknown` records unresolved classification, not another member. Omit the field when it changes no support, comparison or receiving decision.
+##### C.28:4.10.1 - What would reversing every choice achieve?
+
+Consider **one binary choice** at fixed Z with no interference between jobs. For each case let N = X° and let Y₀, Y₁ be outcomes under the two actions. Use one target population, outcome, horizon and subsequent regime. Each action must be possible. Its consequences for that case must be the same however it was assigned. For example, stopping the work to ask for a proposal can break this condition.
+
+Use the ordinary mean n = E[Y_N] and the two intervention means m₀ = E[Y₀], m₁ = E[Y₁]. Obtain each on its own grounds (:4.4–:4.6). The mean among those who chose 0 can differ from the mean if everyone used 0.
+
+**Following and reversing cover both actions once in every case.** Hence
+
+`Y_N + Y_(1−N) = Y₀ + Y₁`, so `E[Y_(1−N)] = m₀ + m₁ − n`.
+
+These are all four deterministic rules using N alone. Independent mixing averages their values. For a larger-is-better outcome, reversing beats both fixed choices and following exactly when n is below the smaller fixed mean. Its gain over the best of those three then equals `min(m₀,m₁) − n`. Compare that gain with the cost of acting on N. If Z varies, apply the comparison within supported strata before averaging a rule that uses Z.
+
+**Example.** Two repair routes each work for half the jobs if always used. With ordinary routing a quarter succeed. Reversing would give three quarters. We needed no individual proposals to derive that rate. We still need the proposal for each job *before dispatch* to run the rule (C.28.MR:4.3). Nor do the means identify who benefits in general. Carry estimation uncertainty through the contrast. If a request to see the proposal changes the work, evaluate that procedure (C.28.CM:5.3).
+
+##### C.28:4.10.2 - Which changes to a choice rule can the totals settle?
+
+With **three routes**, suppose equal shares initially take each route, none succeed and always using any one route would succeed on a third of all jobs. Arrange the routes in a circle. Each job might succeed only on the next route, or only on the preceding one. The same totals allow moving everyone one place forward to succeed on all jobs or none. Yet switching uniformly to one of the other two gives one half for every compatible account. More generally, summing over the K actions as above gives `(Σ mₐ − n)/(K − 1)` for uniform switching to a different action (K > 1), even when several actions could succeed.
+
+**Bound the gain of one rule g over another h.** Keep the single-choice conditions above. For binary success, suppose we also have the ordinary shares pᵢ choosing i and dᵢ choosing i **and** succeeding, both out of all jobs. Picture one row per proposal i and one column per action a. A cell is the share of all jobs in row i that would succeed under a. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
+
+Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the signs +1, 0, −1, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
+
+1. In column a give a row coefficient +1 if only g sends it to a, −1 if only h does and 0 otherwise. The weighted sum of cells over all columns is the difference in success rates.
+2. Count the diagonal with its coefficient. The remaining success share `mₐ − dₐ` must lie between 0 and `1 − pₐ`. Also check `0 ≤ dₐ ≤ pₐ` and that the pᵢ form a distribution. If n is given, check that the dᵢ sum to n. Resolve inconsistent inputs before using the bounds.
+3. To maximize the difference, fill +1 rows to capacity first, then 0 rows, then −1 rows, excluding the diagonal. Reverse this order to minimize. Sum the contributions across actions.
+
+Moving any possible share to a higher coefficient improves the sum. Both limits are attainable given only these constraints. Within each row the same jobs can succeed under several actions, so successful subsets for different columns can overlap freely. Additional restrictions such as exactly one workable route can couple columns. Then the limits still enclose the answer but may be loose.
+
+**When do the totals settle the difference exactly?** For probabilities or equally weighted jobs, ignore empty rows and the known diagonal in each column. A zero residual, a full residual capacity or equal coefficients on the remaining rows fixes its contribution. Otherwise take one job from each of two rows with different coefficients. Give one a success and the other a failure under this action. Both are available, so the rest fits. Exchange their outcomes. All supplied totals stay fixed and the difference changes. For probabilities exchange two equal positive shares small enough to fit both rows and the available success and failure masses. Given only these margins, one such column keeps the answer open.
+
+For two given deterministic rules, accumulate the off-diagonal + and − capacities in one pass over rows. Each differing row adds to at most two columns. The remainder of `1 − pₐ` has coefficient zero. This takes linear work and space in K for indexed actions. If the limits straddle the decision threshold, look for a row whose allocation differs between the extremes in a column that affects the comparison. Can we establish the effect of assigning that action there? In the circle example, assigning the next route within one known group and observing success or failure separates the two proposed accounts, given exact outcomes. Other accounts may remain.
+
+**What can I pass on before the next rule is known?** If the effects are established, keep the gain Δ(i,a) over following N from changing just proposal group i to action a. Include the group share in each gain. Set Δ(i,i) = 0. Then `gain(g,h) = Σᵢ (Δ(i,g(i)) − Δ(i,h(i)))`. Groups partition the jobs. If the recipient can ask about any such rule, each single change can itself be requested. The answers must then allow recovery of every Δ. Bounds on them can share a constraint. Optimize the difference jointly as above.
+
+**Whole jobs of unequal weight.** Use one unit in which all job weights are positive integers. Use shares of **weight** throughout, with W the weight of all jobs. Check the consistency conditions in step 2 above and require Wpᵢ, Wdᵢ and Wmₐ all to be integers.
+
+1. Fix which jobs belong to each proposal row. For this calculation its [attainable subtotals](https://fpf.tools/C.29.1:4.4.1.2) suffice. Check the row weighs Wpᵢ and can supply Wdᵢ from whole jobs.
+2. In each column a allocate exactly W(mₐ − dₐ) outside the diagonal. If each remaining row covers every integer through its capacity, fill in the order of step 3 above. Otherwise [optimize the score at that weight](https://fpf.tools/C.29.2:4.3.1), using the row coefficients as scores per unit. An unattainable total rules out this composition.
+3. Add the signed diagonal contributions and divide the summed limits by W. With only these constraints, the limits are sharp. Successes for different actions can overlap freely within each row. Equal limits settle the gain.
+
+**What if we have the weights but lost the assignments?** The same assignment to proposal rows must work for **all** columns. On a short list, try placing jobs in rows within their capacities. Discard assignments that fail any check above. Take the least and greatest over the survivors. If none survive, check the margins and assumptions. For J jobs there are at most `K^J` assignments. First try the outer bounds allowing weights to split if you have grounds that the reports are consistent. Where they leave the choice open, can you trace the proposal on a job that would distinguish the rival assignments?
+
+**Example.** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Ask which route the dispatcher proposed for that job.
+
+* Change just the weight of successes under B to 1. Only the lightest job can supply either success. Its proposal cannot be B or C since all ordinary outcomes were failures. It must be A. The extra margin settles the gain without asking the dispatcher.
+* Instead keep B at zero and let fixed C succeed on weight 3. Even knowing A contains the first two jobs leaves gains of both 3/10 and zero possible. The successes could be the first pair or the job weighing 3. Evidence of success or failure under C on any of those three would distinguish the accounts. A new trial supplies it only if its result transfers to that job.
+
+Return to the proposed change. Can the dispatcher obtain the original proposal in time to act on the rule?
 
 #### C.28:4.11 - Neighbor selection
 
@@ -73143,17 +72847,17 @@ The last evaluation needs the natural proposal and its relation to outcomes; a f
 
 | Case | Plain bounded result |
 | --- | --- |
-| association only | “The evidence supports an association report; it does not support an intervention-effect claim.” |
-| temporal change only | “The change in time is recorded; a causal-effect claim remains unsupported.” |
-| non-causal simulation | “The simulator produced these traces; no causal use is claimed.” |
-| simulation used causally | “The validated model supports this bounded model-based comparison; it does not supply realized or interventional evidence.” |
-| metric-only fairness | “The metric disparity is reported; causal fairness is not established.” |
-| logged policy | “The evaluation supports only the named behaviour/evaluation-policy regime and overlap limits; unqualified optimality is unsupported.” |
-| cross-rung benchmark | “The methods answer different causal questions; publish the bridge and its loss, report degraded parity, or abstain instead of naming one causal winner.” |
+| association only | “Association established. Effect open.” |
+| temporal change only | “Change recorded. Cause open.” |
+| non-causal simulation | “The simulator produced these traces.” |
+| simulation used causally | “The validated model supports this conditional comparison. We have no field or intervention evidence from it.” |
+| metric-only fairness | “Disparity measured. Causal fairness open.” |
+| logged policy | “Evaluation covers these policies and overlap. Optimality open.” |
+| cross-rung benchmark | “Questions differ. Publish the bridge and loss, qualify parity or abstain.” |
 
 #### C.28:4.14 - Payoff check
 
-Keep a causal-use record only when it changes the supported causal statement, blocks a concrete overclaim, changes evidence work, or supplies a basis to a downstream decision. Remove fields that do none of those things. Prefer triage when it preserves the same boundary.
+Keep only fields that change the supported statement, block an overclaim, change evidence work or inform a decision. Prefer triage where it preserves those limits.
 
 #### C.28:4.15 - Publication-unit boundary
 
@@ -73163,45 +72867,36 @@ When only wording inside one publication unit is unclear, use the publication an
 
 | Case | Result |
 | --- | --- |
-| “Users who received X improved, so X works.” | If comparable observations before and after show improvement among recipients, report that within-group change. A comparison by receipt of X requires a contrast in receipt. Attributing the improvement to X also requires grounds for the outcome under the relevant alternative. |
-| “We changed X once, so the policy works everywhere.” | A record of the change can establish its occurrence. An outcome record can establish what followed in that case. To credit the change, establish a warranted comparison with the alternative. To use an established effect elsewhere, identify the target conditions and what supports transfer. |
-| “The simulator shows what would have happened.” | With no causal reliance, exit to model reporting. With causal reliance, cite the simulation result, assumptions, validation, supported model use, and unsupported realized/interventional use. |
-| “The trial was randomized, therefore the estimate is valid.” | Run the common threats: interference, attrition, measurement, adherence, and analysis can still lower the result. |
-| “The observational estimand is identified.” | Cite the identifying expression/derivation for `identified`; a bound supports `bounded` wording, and a nonidentification witness supports `nonidentified` wording. The label alone is incomplete. |
-| “The fairness metric improved, therefore the intervention is fair.” | Report metric change. A counterfactual-fairness claim additionally needs its causal estimand, counterfactual-identifiability assumptions, estimate-consistency basis when used, and bounded C.28 support before D.5 audits it. |
-| “Logged replay says this policy is optimal.” | Cite behaviour/evaluation policies, overlap, confounding, transport, uncertainty, and bounded support; unqualified optimality is unsupported. |
-| “Method A beats Method B causally.” | Use G.9; different rungs, estimands, support components, endpoints, or windows require a bridge with stated loss, degraded parity, or abstention. |
+| “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
+| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
+| “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
+| “The trial was randomized, therefore the estimate is valid.” | Check interference, attrition, measurement, adherence and analysis. |
+| “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
+| “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
+| “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
+| “Method A beats Method B causally.” | Compare rungs, estimands, support components, endpoints and windows in G.9. Apply :4.13 to mismatches. |
 
 ### C.28:5 - Archetypal Grounding
 
-**System.** A team records higher completion among recipients of X than among other eligible users in the same period. This supports an observed group difference. If only recipients were observed, report their outcomes and any comparable within-group change. To decide whether X would improve the outcome under a proposed deployment, examine the assignment process, the comparison and the conditions of intended use.
+**System.** Higher completion among recipients of X than other eligible users in the same period gives a group difference. With recipients alone use :4.16. For deployment examine assignment, comparison and conditions of use.
 
-**Fairness.** A report claims counterfactual fairness after a policy change. C.28 identifies the rung and estimand, exposes the additional counterfactual-identifiability assumptions, and cites an estimate with its consistency result when the audit relies on that estimate. Missing identification or consistency lowers the support result even with more of the same data. D.5 carries the `BiasAuditReport@Context` and makes the audit conclusion.
+**Counterfactual fairness.** For this claim after a policy change, recover the rung, estimand and extra identification assumptions. If using an estimate, check consistency too. Missing grounds reduce support even with more data. D.5 makes the audit judgement in `BiasAuditReport@Context`.
 
-**Policy.** Logged behaviour data are used to evaluate a new policy. The result names both policies, horizon, confounding and overlap checks, transport endpoints when changed, estimate and uncertainty, supported regime, and unsupported unqualified optimality. C.11 or another policy pattern makes the choice.
+**Policy.** For a new rule evaluated on logs use :4.6 and :4.16. State the horizon, changed endpoints, estimate, uncertainty and limits on optimality. C.11 or the policy owner makes the choice.
 
-**Causal RL.** An online learner combines logged behaviour, interventions, and a counterfactual-data source. The sampling-realizability result explains whether that source can be produced; dated Work and the resulting data path show whether it was produced; a separate identification or estimate result says what follows from it. Replay reward does not become an optimal-action claim.
+**Causal RL.** An online learner combines logs, interventions and a proposed counterfactual source. Can it obtain samples? Did it? What do they establish? Replay reward alone cannot settle optimality.
 
-**Evidence Work.** A lab's `CounterfactualSamplingRealizabilityResult` cites its decision Method and positive construction. That result supports planning but claims no sample. The later WorkPlan remains prospective. After sampling, the lab cites independently admitted dated Work and the resulting data in an A.10 evidence path before using `realizedCounterfactualSamplingData`; it adds precise assignment-bound attribution only when the receiving support claim uses it. Identification from those data remains a separate result.
+**Evidence Work.** A lab's `CounterfactualSamplingRealizabilityResult` gives its Method and construction. The WorkPlan still looks ahead. Apply :4.8 to dated Work, resulting samples and any relied-on assignment before claiming `realizedCounterfactualSamplingData`. Identification remains separate.
 
-**Simulation.** A simulator supports rehearsal and sensitivity analysis under named assumptions and validation. The support result blocks realized-sample and intervention-effect wording. A pure simulator-output report exits C.28 earlier.
+**Simulation.** Assumptions and validation may support rehearsal or sensitivity analysis only. See :0 for pure output reports.
 
-**Transport.** The population is unchanged but the care environment and measurement mechanism differ. The transport result names source and target environments and data-generating regimes, then states the assumptions and formula. A population ref alone would miss the shift.
+**Transport.** Care environment and measurement can change for the same population. Give both environments and data-generating regimes, assumptions and transfer formula.
 
-**Benchmark.** G.9 compares an observational predictor, intervention optimizer, and counterfactual policy only after it checks rung, estimand, support components, window, and endpoints. The admissible result may be a selected set or abstention rather than a scalar winner.
+**Benchmark.** Comparing an observational predictor, intervention optimizer and counterfactual policy in G.9 may yield a set or abstention after :4.16.
 
 ### C.28:6 - Bias-Annotation
 
-Watch for these errors:
-
-- using causal terminology as a substitute for support;
-- presenting simulation as realized or interventional evidence;
-- using a metric proxy in place of assessing the causal claim;
-- treating a graph as sufficient support;
-- treating feasibility as performed work;
-- presenting data as the output of a particular sampling run without connecting them to that run;
-- substituting a support label for its basis;
-- reducing a causal benchmark to one score despite material differences in its comparisons.
+Watch for causal words, proxies, graphs or labels standing in for grounds. Check traces claimed as observations, feasibility claimed as execution, data attributed to a run without a link, or one score hiding differences between comparisons.
 
 Recover the question, support components, live threats, supported statement, unsupported statement, and reopen condition in the shortest form that remains replayable.
 
@@ -73215,12 +72910,12 @@ Recover the question, support components, live threats, supported statement, uns
 6. A causal estimate cites an identification or explicit design-based result. Method-family details appear only when that Method is selected.
 7. The common threat screen routes every live ordinary threat or lowers the result; it is not a mandatory dossier.
 8. Non-causal simulator reporting and simulation-supported causal use take different routes at first entry.
-9. A sampling-realizability result cites its decision Method, any derivation used, and the sampling construction or obstruction required by its status; `unclear` names the unresolved question. Counterfactual-quantity bounds remain in the separate identification result. A prospective result claims no Work or data.
-10. Performed counterfactual-sampling support cites independently admitted dated Work and resulting data or evidence; it cites exact assignment-bound attribution only when the receiving support claim uses it. A WorkPlan or `realizable` label cannot satisfy this branch.
-11. Before execution, evidence design cites a MethodDescription or WorkPlan only when used. When it cites performed Work, it establishes the dated occurrence under A.15.1. A claim attributing that Work to a particular performer establishes its A.13 basis. Performed counterfactual sampling used as evidence also cites the resulting data through A.10. F.6 is required only when that account uses exact assignment-bound attribution.
+9. A counterfactual sampling feasibility result gives its decision Method, any derivation, and the required construction or obstruction. For `unclear` state the gap. `realizable` alone claims no Work or data. Keep quantity bounds under identification.
+10. Using performed counterfactual sampling as evidence requires independently admitted dated Work and the resulting data through A.10. Losing the data can leave evidence that the run took place.
+11. Apply :4.8 to evidence design. Cite a MethodDescription or WorkPlan only if used. Check occurrence (A.15.1), any performer claim (A.13) and any relied-on exact assignment (F.6).
 12. Transport identifies every changed population/domain/environment/data-generating-regime endpoint separately from semantic schemes.
 13. A counterfactual-fairness escalation exposes its additional identification assumptions and, when an estimate is used, estimation consistency before D.5 consumes it.
-14. `CausalActionPolicyClass` identifies the specified rule or available family through :4.10's mechanism and information conditions; reductions, combinations and unresolved classifications stay explicit. Consumers use the same meaning and omit an unused field.
+14. For `CausalActionPolicyClass` preserve :4.10’s rule or family, reductions, mixtures and unknowns across uses. Omit unused fields. Check the information required to act separately from that required to evaluate.
 15. Every specialist field changes support, a downstream decision basis, evidence work, or a reopen condition.
 16. A target-trial mapping result identifies the observational source and every protocol-to-data mapping, gap, residual-confounding assessment, and sensitivity mapping needed for its bounded use.
 17. Every retained specialist result that can independently change support can enter `CausalSupportComponentRefs`; when it shapes further evidence, the evidence-design record can cite the same result without copying it.
@@ -73245,28 +72940,26 @@ Recover the question, support components, live threats, supported statement, uns
 
 ### C.28:9 - Consequences
 
-The pattern makes unsupported causal claims easier to lower while keeping ordinary triage cheap. Consequential claims become replayable across question, support components, threats, limits, and source window. The cost is additional specialist work only where a stronger causal statement or downstream decision depends on it.
+A quick review may close with one sentence. Stronger uses pay for recovering the question, components, threats, limits and source window.
 
 ### C.28:10 - Rationale
 
-Temporal change, a higher metric, a convincing graph, or a plausible simulator can all be useful without supporting a causal effect. Conversely, observational data can support a causal estimate when an explicit identification result closes the inferential gap. C.28 therefore separates the question from the components that support it and separates that evidential conclusion from downstream authority.
+Temporal change, a better metric, a persuasive graph or simulation may leave the effect open. Observations can suffice with a valid identification argument. Neither result decides who may act.
 
 
 ### C.28:11 - SoTA-Echoing
 
 **Which question does the available model answer?** In :4.4, the same observed alarm distribution gives `P(H=1 | S=0)=0.1`, while replacing the alarm mechanism gives `P(H=1 | do(S=0))=0.5` under the stipulated no-feedback model. Reusing the observational answer is cheaper but answers the wrong question when the user proposes to set the output. Mechanism replacement, as explained in [Pearl, Glymour and Jewell's corrected primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf), supplies the operation used in the second derivation.
 
-This comparison selects :0.3's question distinction and :4.4's requirement for an identifying expression or derivation. The added cost is stating the causal mechanism and assumptions needed for the requested intervention, instead of relying on the joint distribution alone. If the requested statement is observational, its existing answer suffices. If the alarm initiates cooling, the later-load question requires the changed mechanism and time order; reopen the earlier intervention result.
+Use the observation directly when it suffices. For intervention, give the mechanism and derivation. If the alarm starts cooling, reconsider the later load in time order.
 
 **What supports a counterfactual-fairness conclusion?** The analysis by [Ma, Melnychuk, Frauen and Feuerriegel, 2026](https://proceedings.mlr.press/v323/ma26a.html) identifies two failures in counterfactual-fairness baselines: missing counterfactual-identifiability assumptions and inconsistent counterfactual estimation. Their analysis uses identification up to a measure-preserving indeterminacy and a compatible consistency condition. More of the same data does not generally supply either missing condition.
 
-For a receiving fairness audit, an improved metric or a large dataset therefore leaves a different question from the counterfactual guarantee. Section :4.6 selects a separate identification result and, when the conclusion uses an estimate, its Method's consistency result before D.5 consumes the support. The additional work is justified by that stronger question; an associative disparity report can finish at its own rung. The source supplies this failure analysis and a method-specific remedy, so the consumed guarantee retains its assumptions and scope. Reopen the support when those assumptions, the estimator or the fairness question changes.
+For disparity alone, stop at association. For the stronger guarantee :4.6 requires identification and, if estimating, consistency before D.5. Preserve the remedy's assumptions and scope. Reopen on changes to premises, estimator or fairness question.
 
-**How much interface is useful?** A domain analyst's ordinary causal report can already state a question, assumptions, result and limitations. For the self-selected-team comparison in :0.4, that short report is sufficient: C.28's thin path returns the association and the live confounding question. Requiring the complete specialist profiles would add target, model and result declarations unused by that conclusion.
+**Can we use the ordinary choice?** [Stensrud, Laurendeau and Sarvet, Lemma 1](https://arxiv.org/pdf/2203.03020#page=9) recover a binary action mean within an ordinary choice group by removing the contribution of the other group. [Laurendeau, Sarvet and Stensrud](https://arxiv.org/abs/2404.11510) study what bounds on effects permit in choosing a regime. For the population contrast in :4.10.1 we sum before dividing, so even an empty group needs no conditional mean. For more actions :4.10.2 allocates the residual by the two rules' differences. This can spare collecting a full table, but does not supply missing intervention means or access to a proposal.
 
-When several receiving uses need the same conclusion, the alternative is repeatedly extracting its question and limits from a larger report. Sections :4.0–:4.2 instead provide references to the independently used results and one common support conclusion. This costs explicit identification of those results and their conditions. It can avoid copying an identification derivation, estimate or sampling construction into each receiver. Use that structure when the receiving work needs it; reuse an existing result directly when it already supplies the required information.
-
-These are bounded selections for the illustrated questions. They preserve cheap prose, expose a mathematical difference when it changes the answer, and require stronger support for a stronger fairness claim. Reopen the selected form if it hides a live causal distinction or requires information that the receiving use does not consume.
+**How much interface is useful?** In :0.4 a short report preserves the question, grounds and limits. For several recipients, identifying shared components (:4.0–:4.2) can save repeated extraction of a proof, estimate or sampling construction. Reuse an adequate existing result. Revisit the form if it obscures a distinction or demands unused information.
 
 ### C.28:12 - Relations
 
@@ -73299,13 +72992,11 @@ These are bounded selections for the illustrated questions. They preserve cheap 
 
 ### C.28.CM:1 - Problem frame
 
-Use this pattern when you need to explain an outcome and the mechanism is open, or when you have a proposed cause and need to work out its consequences. Begin with the outcome and the work or process that could have produced it. Trace the conditions, actions and connections that could account for the observed difference. Use subject knowledge and observations to develop a candidate mechanism or challenge one already proposed.
+Use this pattern when the mechanism behind an outcome is open or you need to challenge a proposed cause. Start with the contrast, observations and subject knowledge. Trace the work or process that could produce the difference. Where two credible accounts differ, derive a consequence that could distinguish them or name the missing premise. An annotated sketch and a conditional explanation may suffice.
 
-Begin with one outcome, the contrast that matters, and the relevant observations and subject knowledge. Express two materially different accounts when both remain plausible. Work out a consequence on which they differ, or identify the premise that prevents that comparison. An annotated sketch and a conditional explanation can be the first useful result.
+The object here is the causal model or family of models for this question. Separate the proposed mechanisms and conditions from what happened, what was observed and what warrants each relation. Neither a literature review nor a numerical model is always needed.
 
-The object is the causal model, or family of alternative causal models, being constructed for that question. This is the causal branch of broader modeling and explanation work. The model describes proposed mechanisms and the conditions of a consequence; it remains distinct from the situation, its observations and the evidence for those mechanisms.
-
-Use a sufficient existing model directly. A calculation under known physical relations can finish in B.5.FM or C.28.MR. A disagreement about whose objective should govern needs that practical or normative decision; constructing more causal arrows will not supply it. If a subject relation cannot be recovered, ask for that relation or retain the missing premise. Neither a literature review nor a numerical model is a universal prerequisite.
+Reuse a sufficient model directly. Known physical relations may take you straight to B.5.FM or C.28.MR. Comparing consequences for different objectives can inform the choice. Whose objective should govern remains a separate practical or normative question.
 
 ### C.28.CM:2 - Problem
 
@@ -73357,15 +73048,20 @@ For an equation-based model, write the relevant mechanisms in a form such as Y=f
 
 #### C.28.CM:4.4 - Inspect the whole relevant structure
 
-Follow possible paths between the proposed cause and outcome. Look for common causes, intermediate mechanisms, measurement processes and selection of cases. A common cause can coexist with a causal path. The role of a node is relative to a path and question, not a permanent label attached to the variable.
+For a **directed acyclic graph (DAG)**, trace paths between distinct endpoints, allowing travel either way along an edge and no repeated nodes. Include common causes, intermediate mechanisms, measurement and selection. A common cause can coexist with a causal path. Two arrowheads meeting at an internal node make it a collider on that path. Its role may differ on another path.
 
-For a **directed acyclic graph (DAG)**, the following path test makes that inspection precise. A path joins distinct nodes along edges, ignoring arrow direction when finding the path. At an internal node, two arrowheads meeting there make it a collider on that path; other internal nodes are noncolliders.
+Given a conditioning set W disjoint from the endpoints, a path is open if every internal noncollider is outside W and every collider is in W or has a descendant in W. With no open path the endpoints are d-separated. Under the graph's Markov property this implies conditional independence. An open path permits dependence. Inferring structure from independences needs adequate data and further assumptions, often faithfulness (no extra independences).
 
-Given a conditioning set W disjoint from the endpoints, a path is open when every noncollider on it is outside W and every collider is itself in W or has a descendant in W. Otherwise it is blocked. If every path between two variable sets is blocked, the sets are d-separated by W. For a distribution satisfying the graph's Markov property, d-separation implies the corresponding conditional independence. An open path permits dependence; it does not guarantee it for every parameter choice. Inferring graph structure from observed independences needs further assumptions, often faithfulness (no extra independences beyond those entailed by the graph), as well as adequate data.
+**Check the graph without listing paths.** Include selection in W, even if “reported” is absent from the regression but only reports enter the sample. Mark W and all its ancestors by following parent links. Start at each source as if arriving from a child. For each visit remember the node and the direction of arrival. Expand each such pair only once.
 
-Apply this rule to all relevant paths, including those opened by the way the sample was selected. Conditioning on an incident being reported can matter even when “reported” is absent from the regression.
+| Arrive from | Send the search to |
+| --- | --- |
+| A child | Outside W, to all parents and children. In W, stop this visit. |
+| A parent | To children if outside W. Also to parents whenever marked, including in W. |
 
-Consider the complete graph:
+Only turning from one incoming arrow to another needs the collider mark. All other passages require staying outside W. Reaching any target establishes an open connection. Exhausting the search without reaching one gives d-separation. With parent and child lists, marking and both visits together take work linear in nodes plus edges.
+
+For example, take the following DAG with no other edges:
 
 ~~~text
 Z → X → M → Y
@@ -73374,11 +73070,11 @@ X → S ← Y
 S → D
 ~~~
 
-There are three simple X-to-Y paths. X → M → Y carries the proposed causal mechanism; X ← Z → Y carries a common cause; X → S ← Y is blocked at S before conditioning. Conditioning on Z blocks the common-cause path and retains the causal path. Conditioning on M blocks that causal path. Conditioning on S, or its descendant D, opens the collider path. Inspecting only the fork would miss that selection effect.
+Condition on Z to block X ← Z → Y while retaining X → M → Y. Add M and both routes close. On X → S ← Y the visit from X cannot turn to Y until S is marked. Selecting on S or on its child D marks S and opens the third route.
 
-For a total effect in an appropriate causal DAG, the back-door criterion provides one sufficient adjustment rule: choose measured covariates that are not descendants of X and block every path entering X through an arrowhead. This leaves the directed causal paths available. The resulting identification relies on the model's causal interpretation, suitable data and support for the required comparisons. Failure of this sufficient criterion is not proof that the effect is unidentified. Use C.28 for the identification question rather than inventing an adjustment from one recognizable three-node shape.
+For a total effect, one sufficient back-door test uses measured W excluding descendants of X in the original causal DAG. Run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Failure leaves other identification methods open (C.28).
 
-The ordinary d-separation rule above applies to DAGs. If feedback matters, distinguish times: an outcome at t may affect workload at t+1. A finite time-unfolded model needs its initial conditions and omitted influences justified. An equilibrium with simultaneous causal feedback needs an appropriate cyclic model, its solution conditions and its separation rule. Do not erase feedback merely to obtain an acyclic picture.
+For feedback, separate times where justified. An outcome today can affect tomorrow's workload. Check initial conditions and omitted influences. Simultaneous feedback at equilibrium requires an appropriate cyclic model, solution conditions and separation rule.
 
 #### C.28.CM:4.5 - Derive a consequence that can distinguish the accounts
 
@@ -73469,23 +73165,25 @@ Return to the original two accounts, before either reset. Now suppose an automat
 
 #### C.28.CM:5.3 - Separate AI assistance from assignment and selection
 
-A team reports that AI-assisted tasks had a higher success rate. The question is the effect of using assistance A on success Y for the same eligible task population. Let D denote pre-existing task difficulty and H the worker's prior skill.
+A team reports more successes on tasks using AI assistance A. Would using A improve success Y for the same eligible tasks? Include prior difficulty D and skill H, each affecting both use and success. Compare the account with A → Y to the one without that arrow. Both can fit the report. Adjusting for D and H needs grounds that they block the common causes, comparable versions and adequate overlap. An unmeasured expectation of difficulty affecting use and predictive of success could defeat the adjustment.
 
-One model contains A → Y, D → A, D → Y, H → A and H → Y. The rival keeps the assignment and difficulty/skill relations but omits A → Y: the observed difference could arise through who used assistance and on which tasks. Success rates alone do not settle that difference.
+Selection for a showcase S by both use and success opens A → S ← Y. Recover the eligible population and inclusion process. Randomizing an offer while leaving use voluntary addresses the effect of the offer. If the offer itself teaches a technique, it can improve success even without use. That breaks the exclusion needed to use the offer as an instrument for A. More selected cases cannot fix either defect.
 
-The models permit different intervention consequences even when they fit the same aggregate report. Under the explicit assumption that D and H suffice to block common-cause paths, with comparable treatment versions and adequate overlap, adjustment might identify the chosen effect. Those conditions are additional premises, not results of drawing D and H. If workers choose assistance using an unmeasured expectation of difficulty, preserve that possible influence and return the identification gap.
+**Does asking for the first choice change it?** Look for a draft already produced in ordinary work before advice. Check whether the performer could still revise it, whether the draft governed ordinary action and whether anticipation of review changed its production. The analyst may have a trace that the adviser could never obtain in time. Where feasible, assign advice only after an ordinary choice is available, without advance clues to assignment. Check receipt, use and actual action separately (C.26.2:4.3.1). An on-time message can coincide with a scheduled action. To compare sending early and late, randomize dispatch time where feasible, keep other conditions comparable and follow all assigned tasks. Comparing only messages read in time selects on the response.
 
-Suppose inclusion in the showcase S depends on both use of assistance and success. A → S ← Y adds a selection path; conditioning on showcased tasks opens it. Reconstruct the eligible set and inclusion process before using the selected comparison for the population question.
+If you must ask, compare ordinary work with asking and carrying out the reported choice. To evaluate reversing the **reported** choice, use :4.10.1 of C.28 with that second mean and both fixed-action means under the same request. Hold the request fixed and settle the report before the routing rule can affect it. If routing itself affects performance beyond the action, compare the complete procedures.
 
-Now randomize an offer Z while leaving use A voluntary. The offer's effect is a different estimand from the effect of A. If the offer also teaches a technique used without the AI, Z has a route to Y outside A. Using the offer as an instrument to learn the effect of use would require it to affect success only through use, among other assumptions. The additional route violates that requirement. The model returns the identification question and keeps observed performance descriptive until the required result is available.
+For example, suppose there are two repair routes, each uniquely right for half the jobs. Asking prompts reconsideration. In each group the share choosing correctly rises from a quarter to three quarters. The route totals stay equal. Reversing the reported choice now succeeds on a quarter, even with unchanged fixed-action outcomes. Looking only at how often each route was chosen would miss the reversal of the recommendation.
 
-The useful return can be a revised comparison population, a retained unmeasured cause, or a direct-effect route that invalidates a proposed design. A larger benchmark or more detailed simulation does not resolve those missing premises by itself.
+**Which attempts reached the test?** In a search for better methods, work from the same starting tasks. For each rule distinguish “tested” from “tested and successful”. Dividing the second rate by the first, when the first is positive, describes success among those tested. An untried variant has no observed test result. A lost report may conceal an actual test. For a defined yes/no outcome, a known success share s and unresolved share u of all starts give limits s to s + u. For example, if timely advice yielded a recorded success share 0.6 with 0.2 unresolved, and later advice 0.5 with 0.3 unresolved, the difference could range from −0.2 to +0.3 given just those shares. Those are bounds for the assigned groups. A causal inference still needs its design and uncertainty assessment.
+
+Count rejection as zero only for a goal it really precludes, such as delivery through that test. A different generator may offer different variants. Return to the first changed choice and obtain the missing continuations (C.26.1:4.4.1, C.28.MR:4.3).
 
 ### C.28.CM:6 - Bias-Annotation
 
 The scope is construction for a bounded causal question. Epistemic discipline separates a mechanism proposal from its evidence; pragmatic discipline stops at a useful conditional result; ontological discipline separates variables, their values, observations and the subject being changed.
 
-Narrative closure favors the first fluent explanation. Diagram authority favors a tidy graph. Observed-variable bias omits causes that were not measured. Remedy these tendencies by constructing any materially plausible rival, explaining consequential omissions, and checking how observations and case selection were produced. Retaining every imaginable model can also prevent useful work; narrow the family by subject grounds and the receiving question.
+Test a fluent story or tidy diagram against credible rivals. Check omitted causes, including unmeasured ones, and how cases and observations were selected. Use subject grounds and the question to limit alternatives.
 
 ### C.28.CM:7 - Conformance Checklist
 
@@ -73519,9 +73217,7 @@ The cost is recovering mechanisms, meaningful variables and competing assumption
 
 ### C.28.CM:10 - Rationale
 
-Constructing a causal account and judging its support answer different questions. A coherent hypothetical model can expose a decisive experiment or invalidate an inference without establishing that the model describes the subject. Preserving both the constructive and evidential questions makes that intermediate result usable.
-
-A model family preserves a live disagreement when the available grounds do not select one account. Explicit measurement and selection processes prevent uncertainty about observing from disappearing into a confident story about the subject. Time distinctions make the same discipline usable when an initiating event and an ongoing mechanism differ.
+Even a hypothetical model can rule out an inference or expose a decisive experiment. Keep live alternatives and model selection and measurement explicitly. Distinguish what initiated a change from what sustains it. These moves can guide action while the empirical question remains open.
 
 ### C.28.CM:11 - SoTA-Echoing
 
@@ -73531,6 +73227,8 @@ The comparison concerns usable construction and criticism for a bounded causal q
 | --- | --- | --- |
 | How can a working account become explicit causal assumptions? **Adapt** extraction, translation and critical integration of subject claims. | Directly drawing the preferred story is cheaper but can hide missing or conflicting premises. :4.2–4.3 recover meanings and alternatives; a full evidence synthesis is reserved for questions that need it. | [Ferguson et al., 2020, Table 1 and Discussion](https://pdfs.semanticscholar.org/cb52/45fd90f7942f734911ebd1492c3d3e5a4e24.pdf) supplies a developed construction comparator. Its integration heuristics do not establish causal truth. Reopen when this extraction loses a subject mechanism or a simpler adequate construction is available. |
 | Which conditioning changes the causal question or opens a misleading path? **Adopt** whole-graph path inspection; **reject** deciding from a variable's name or one three-node picture. | Classifying a few familiar motifs is quicker but can miss another open path or conditioning through selection. :4.4 works the entire graph and :5.3 preserves assignment and selection. | [Geiger, Verma and Pearl, 1990](https://ftp.cs.ucla.edu/pub/stat_ser/r116.pdf) gives the formal separation basis; [Cinelli, Forney and Pearl, 2022](https://ftp.cs.ucla.edu/pub/stat_ser/r493-reprint.pdf) supplies a practice comparison for controls. These are conditional graphical results, not tests of omitted subject premises. Change the rule when the graph class or estimand changes. |
+| Must we enumerate paths? **Adapt** directional reachability in :4.4. | Tracing by hand explains a small DAG. Marking ancestors and recording directions bounds the work on larger ones. | [Shachter, Bayes-Ball](https://arxiv.org/pdf/1301.7412#page=4) and [van der Zander and Liśkiewicz, §5](https://proceedings.mlr.press/v115/van-der-zander20a/van-der-zander20a.pdf#page=6) inform the search. We test ordinary d-separation, without exploiting deterministic relations. |
+| Does a proposal precede assistance? **Adapt** prior commitment as an intervention. | Asking for an initial answer makes it recordable but can change the process we want to observe. In :5.3 retain an ordinary draft when possible. | [Buçinca, Malaya and Gajos](https://arxiv.org/pdf/2102.09692#page=7) study an explicit initial decision before advice. Its effect in another task or on another kind of agent requires separate evidence. |
 | How can a change reveal or erase evidence about the past? **Adapt** the distinction between identifying the initial state and identifying the state reached by an experiment. | A test of the final state can be enough for restoration. For the earlier state, §4.6.1 follows what can still be observed across the change. A surviving record outside the system can resolve a difference lost inside it. | [Kushik, El-Fakih, Yevtushenko and Cavalli, *On adaptive experiments for nondeterministic finite state machines*, §1](https://doi.org/10.1007/s10009-014-0357-7) distinguish the two experiments. Here we use that question about time. Neither a finite machine nor causal attribution follows from a list of observed states. |
 | What if the graph itself is uncertain? **Adapt** comparison of the causal query over admissible structures. | Selecting one convenient graph simplifies calculation but can suppress a result-changing rival. :4.5 retains the remaining family and states its shared or differing consequences. | [Padh et al., 2025, §§2 and 6](https://arxiv.org/html/2502.17030v2) supplies a computational line with explicit structural uncertainty; its procedure assumes no hidden confounding and has optimization limitations. [Peters et al., 2014](https://jmlr.org/papers/volume15/peters14a/peters14a.pdf) shows how additional model assumptions can identify structure. Neither licenses assumption-free discovery. Reopen when a qualified result excludes a live rival or reveals another. |
 | How should feedback affect construction? **Adopt** temporal distinction where it answers the query; otherwise request a suitable cyclic model. | Forcing an equilibrium loop into a DAG can delete the operative mechanism. :4.4 and :5.2 retain the horizon and the controller dependency. | [Bongers et al., 2021](https://staff.fnwi.uva.nl/j.m.mooij/articles/21-AOS2064.pdf) supplies existence and interpretation conditions for cyclic structural models. Its theory makes a cyclic alternative available under conditions, not automatically solvable. Reopen when the chosen temporal resolution or equilibrium premise changes. |
@@ -73555,21 +73253,15 @@ The comparison concerns usable construction and criticism for a bounded causal q
 
 ### C.28.MR:1 - Problem frame
 
-Use this pattern when a causal model is available and the working question asks what follows if a mechanism is replaced: a controller uses a different rule, a variable is held at a chosen value, or an action occurs at a specified event. The model may be small enough to calculate by hand.
-
-The subject is the intervention query in that model. The Method constructs the modified model and derives the requested value, distribution, contrast or bound under its assumptions. The practitioner needs the subject meaning of the variables and enough mathematical or computational help to solve the relevant equations.
+Use this pattern with a causal model to derive what would follow from replacing a mechanism. For example, a controller changes rules, a quantity is held fixed or an action occurs at a specified event. Recover what the variables mean, change the model and derive the requested value, distribution, contrast or bound under its assumptions. Use computational help if needed. A hand calculation may suffice.
 
 **First useful move.** Point to the equation that represents the proposed change. Replace that equation and re-evaluate the variables needed for the question. If a display merely reports voltage, changing its displayed number leaves the supply equation in place. Changing the supply command replaces an input to regulation. Recalculate the delivered voltage and the current through the load. Two commands can yield the same output when the supply is at its current limit.
 
-Use an adequate existing derivation directly. Observational reporting can finish without this transformation. If only an observed joint distribution is available, recover a causal-model assumption or an identification result through C.28 before claiming a particular intervention consequence. Identifying an effect from data is a separate task from deriving it in a supplied model.
+Reuse an adequate derivation. Observation alone needs no replacement. To infer the effect from an observed distribution recover causal assumptions or an identification result through C.28.
 
 ### C.28.MR:2 - Problem
 
-An observed value tells us something about how the existing mechanisms operated. An intervention changes a mechanism. Conditioning on the observed value can therefore answer a different question from imposing that value.
-
-A second difficulty appears when a mathematical or software operation has an unclear physical interpretation. Assigning a value to an indicator, replacing a controller and forcing a physical quantity can change different mechanisms. Reusing the same variable name hides that difference.
-
-Even a clearly specified replacement can change the solvability of a model or its subsequent dynamics. The useful result requires both the model transformation and a derivation for the question asked.
+Observing a value tells us about the mechanisms in operation. Imposing that value can change them. A software assignment to an indicator, replacement of a controller and forcing a physical quantity can share a variable name yet affect different mechanisms. Even a precise replacement can change solvability and later dynamics.
 
 ### C.28.MR:3 - Forces
 
@@ -73589,11 +73281,9 @@ These moves form a derivation. A few equations can carry the complete result.
 
 #### C.28.MR:4.1 - Specify what is changed and what is asked
 
-Name the modeled variable or mechanism, the proposed replacement and the result needed for use. Include the time or horizon when it changes the question. “Set the alarm to zero now” and “keep its output at zero for the next hour” describe different interventions in a model with later feedback.
+Identify the target and desired result. `do(X=x)` replaces X's equation by x. For a rule give its allowed inputs, such as readings available before the command (C.28:4.10). Specify the horizon. Setting an alarm to zero now differs from holding it there for an hour with feedback.
 
-For a constant intervention, use `do(X=x)` to mean replacing the equation for X by the constant x. For a changed rule, state that rule and the information it may use: for example, a controller's command as a function of the readings available before the command. C.28:4.10 distinguishes the relevant action-policy families when that choice matters.
-
-Specify a comparison only when one is wanted. A value under one intervention, a difference between two interventions and a difference from natural behavior have different required inputs. A question about the same historical case under another action also needs the factual observations and the resulting information about that case's underlying inputs. Infer those inputs using the factual mechanisms and observing procedure before replacing the mechanism. Carry the inferred distribution or compatible possibilities into the alternative calculation, preserving the dependence that makes it the same modeled case. C.28 governs what supports that counterfactual use; a population intervention average can answer a different question.
+Does the question need one value, a comparison with another intervention or a comparison with ordinary behavior? For the **same historical case** first infer its underlying inputs from factual observations using the original mechanisms and observation procedure. Carry the compatible inputs or their distribution, with dependencies intact, into the alternative calculation. C.28 governs support for that counterfactual. A population mean alone may leave it open.
 
 #### C.28.MR:4.2 - Recover the model that gives the replacement meaning
 
@@ -73607,13 +73297,13 @@ Recover only the mechanisms needed to determine the queried consequence and thei
 
 #### C.28.MR:4.3 - Construct the modified model
 
-Replace each targeted mechanism by its stated constant or function. Retain the other mechanism functions and the supplied input law. Then let their output values follow from the new inputs to those functions.
+Replace each targeted mechanism by the specified constant or function. Keep the other functions and joint input law. For randomization give the law and any dependence on existing inputs. Include changes of environment or population explicitly. State which updates or events trigger replacement (A.3.3.TR).
 
-For a randomized replacement, give its randomization law and its dependence on existing inputs. An independent randomizer is one possible specification. If the proposed change also alters the environment or population, include that change in the compared model instead of treating it as part of a constant intervention.
+**If the new rule acts on the proposal, keep the computation that makes it.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Check that an authorized participant can obtain N in time to change X. If eliciting N changes the mechanism, represent that change (C.28.CM:5.3).
 
-Keep a replacement's scope visible in time. In a discrete-time model, identify the affected update steps. In an event-driven model, identify the triggering condition and the state change it initiates. A.3.3.TR helps construct the relevant continuation rule from interactions, events and subject laws when that rule is missing.
+For example, after changing which prototypes go to trial, recompute the next recommendation from the results the revised search would receive. Reclassifying past results answers a historical question. You can also apply a new admission rule to the old queue if you retained its rejected proposals and required observations. But once an earlier admission changes how later proposals are generated, the old queue no longer supplies that continuation. Keep the old proposal only where its determining conditions still hold.
 
-For physical interpretation, ask whether the proposed action also changes another modeled mechanism. Changing a supply command and attaching a device that forces its output can have different consequences for current limits and other connections. Add the relevant effects before using the modified model to answer that physical question.
+For physical interventions recover all affected mechanisms. Changing a supply command and attaching a device that forces its output can have different effects on current limits and other connections.
 
 #### C.28.MR:4.4 - Solve what the intervention query requires
 
@@ -73631,17 +73321,15 @@ Let `Y_g(u)` be the queried output obtained with replacement g and input u. For 
 
 `E[Y_g] = sum_u p(u) Y_g(u).`
 
-Use the corresponding integral for a continuous input law when it exists. For a contrast between g and h in the same population, evaluate both under that population's law. A paired simulation can reuse each joint input u for both computations. Preserve the dependence of inputs within each computation.
-
-A symbolic expression, an inequality or a bound can be sufficient. Numerical precision should serve the receiving choice or explanation. If an estimate is required, distinguish its computational or sampling error from uncertainty about the causal model and its parameters.
+For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the choice. Separate computation or sampling error from uncertainty about model and parameters.
 
 #### C.28.MR:4.6 - Return the result and reopen only what changes it
 
-Return the consequence together with the replacement, model assumptions and comparison or horizon needed to interpret it. The equations and answer already produced may suffice. Use C.28's reusable support form only when another use needs a referenced conclusion.
+Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice. Use C.28 for a referenced conclusion.
 
-Keep the mathematical result conditional on the supplied causal account. When the receiving question concerns an actual device or organization, connect the proposed action to the modeled replacement and ask which unmodeled interaction could change this result. Obtain further evidence only when that unresolved question can change the use. B.5.MPC connects the physical account, mathematical construction, computation and observation when this passage needs work.
+For a device or organization, match action to replacement and check omitted interactions that could change the answer. B.5.MPC connects physical account, mathematics, computation and observations. Seek evidence where it could change the use.
 
-When a parameter, intervention scope or mechanism changes, revisit the dependent derivation. Preserve unaffected relations and calculations. A changed event time can require another continuation; a changed source of disturbance can require another joint input law. Stop when the requested result or a useful supported limit is available.
+Revisit only the affected derivation when parameters, scope or mechanisms change. A new event time may change the continuation, a different disturbance the joint input law. Stop at an answer or useful supported limit.
 
 ### C.28.MR:5 - Archetypal Grounding
 
@@ -73717,21 +73405,15 @@ The examples illustrate derivation under supplied assumptions. They do not estim
 
 ### C.28.MR:9 - Consequences
 
-The practitioner obtains a reproducible model-based consequence and can locate which proposed change produces it. This supports comparisons of control rules, experimental proposals and organizational mechanisms under their stated assumptions.
-
-The method also exposes useful partial results. A fixed intervention outcome may be available when a baseline contrast is not. A bound may already separate two choices. These results preserve progress without requiring a complete empirical programme.
-
-The main effort lies in recovering the mechanisms and conditions needed to answer the query. More elaborate equations can increase solving cost while leaving a decisive omitted interaction untouched. A small model is preferable when it already resolves the receiving question under adequate assumptions.
+The derivation locates the change that produced a difference between control rules, proposed experiments or organizational mechanisms. A fixed outcome may be known even with the baseline open. A bound may decide the choice. Recovering the relevant mechanisms takes work. Extra equations can increase solving cost while missing the decisive interaction. Prefer a sufficient small model.
 
 ### C.28.MR:10 - Architectural Rationale
 
-The construction works on mechanisms because the question concerns what would change if a different way of determining a variable operated. Statistical conditioning instead uses information about values generated by the current ways. Both operations are useful; :5.1 shows when they answer different questions.
+Conditioning uses information generated under the existing mechanisms (:5.1). Replacing one mechanism and recomputing values through the others propagates the modeled change. Keeping the joint inputs preserves the comparison population and common causes.
 
-Retaining functions while recomputing values carries the effects of a local replacement through the model. Keeping the input law retains the population and common causes against which those effects are compared. This makes the difference attributable to the specified modeled change rather than a change of background.
+Acyclic substitution is the simplest case. With coupled constraints and dynamic events check solutions of the changed system. They may agree on the quantity asked for despite other ambiguities.
 
-Acyclic evaluation is the simplest executable case. Coupled constraints and dynamic events require attention to the transformed system's solutions. Query-specific determinacy keeps that requirement proportionate: the relevant question can have one answer even when another part of the model is unresolved.
-
-Physical enactment, empirical identification and model-based derivation provide different needed results. A supplied model is enough for the conditional derivation. Applying that consequence to the world additionally needs a suitable connection between action, model and observations. This arrangement lets a theoretical construction contribute immediately while exposing the particular additional result its physical use needs.
+A supplied model permits a conditional derivation. To enact the change or identify an effect empirically, establish the relevant links between action, model and observations.
 
 ### C.28.MR:11 - SoTA-Echoing
 
@@ -74186,11 +73868,11 @@ State the declared lens use in `declaredLensUse` and its stopping or return boun
 
 ##### C.29:4.4.2 - From lens to local action
 
-Use the mathematical consequence at the point where the recipient needs it. For example, to explain a line’s throughput limit, follow the jobs to a station each must visit and derive the maximum rate at which that station can serve them. Attaining that rate also requires a compatible flow through the other stations. To construct a schedule for successive jobs in a given order, carry forward each station’s next available time and start a job when it has arrived and the station is free. For a question about actual deliveries, a complete dispatch record may directly establish the count. These uses concern the same line and draw on different grounds. Where a separate subject practice supplies a missing contribution, use the corresponding entry in :4.4.6 and bring its result back to the work.
+Use the mathematical consequence where the recipient needs it. For example, on a line where every job visits the same station, derive a throughput limit from that station’s maximum service rate. Attaining that rate requires compatible flow elsewhere. To schedule successive jobs in a given order on an unblocked line with no other constraints, carry forward each station’s next free time and start each job when both job and station are available. For actual deliveries, a complete record of arrivals may settle the count directly. Bring missing subject results back from :4.4.6.
 
-**Worked local bottleneck: dense-state storage.** A proposed dense pure-state representation for 50 qubits contains `2^50` complex amplitudes. At a stipulated 16 bytes per amplitude, its array alone requires `16 × 2^50 = 2^54` bytes, or `16,777,216 GiB`. A 64 GiB implementation cannot hold it. Counting the representation's elements and multiplying by storage per element identifies this bottleneck before implementation.
+**What if the next question comes later?** Take whole lots. A total can settle how much passed. To say how much of that could have come from one site, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To plan a delivery, [find the attainable quantities](https://fpf.tools/C.29.2:4.3.1) and [choose what to ship before the final order](https://fpf.tools/C.29.3:4.3.1). Regrouping the same lots by dispatch time can change the decision.
 
-Recover the requested observable or property, then reconsider which structure must be represented. A restricted case, another representation or a justified approximation may change the resource demand; estimating each candidate's storage and work can change the choice. When a particular representation change has been chosen, [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref] supplies the conversion and preserved/lost-content check. Until a suitable domain algorithm is supplied, the present result is rejection of the dense implementation and a specific representation question. Ordinary storage arithmetic alone needs no lens card.
+**Dense storage.** At 16 bytes each, `2^50` complex amplitudes for 50 qubits require `2^54` bytes, or 16,777,216 GiB. This rules out that dense array in 64 GiB. Ordinary storage arithmetic needs no lens card. What observable is required? [C.29.2:5.3](https://fpf.tools/C.29.2:5.3) derives a smaller representation under restricted operations. For another domain or approximation, obtain the algorithm, cost and accuracy. Check conversion and losses through [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref].
 
 ##### C.29:4.4.3 - No-lens entry: choosing a first candidate lens
 
@@ -74398,35 +74080,18 @@ For causal explanation through a learned representation, state which variables a
 
 #### C.29:4.5c - Reopen a used result
 
-C.29 output-change conditions:
+**What changed since the last use?** Follow each affected inference to its next use. Retain independent results.
 
-| New condition | Required result |
+| Change | What to reopen |
 |---|---|
-| validation slice fails, degrades, or no longer matches the stated regime | Change `LensUseBoundaryValue` to the updated boundary value, update the failure case, narrow the declared lens use, or block prediction-facing use. |
-| a principal rival lens changes the next lens-use action | Add `PrincipalRivalLens?` and `RivalLensRelation?`, or replace the lens for that use. |
-| the intended use or reliance changes | Reapply :4.4's single rule. Keep a conditional explanation small when its conditions and use are unchanged; use FullCard plus the relevant validation/receiving result for phenomenon-model or consequential reliance. |
-| source-use relation becomes outdated, contradicted, or demoted to background only | Change the `SourceUseRelation`, update the lens-use boundary value, or retire the lens from claim-bearing use. |
-| bridge, causal, measurement, scale, temporal, evidence, assurance, selector, or benchmark claim is being made | Name the governing neighboring pattern and keep C.29 to the declared lens-use part. |
-| abstraction, compression, coarse-graining, or latent representation drops a distinction now needed for the declared use | Add `SourceReturnCondition?`, narrow the use, or block the compressed-lens claim. |
+| Validation fails, weakens or leaves the intended regime | Update `LensUseBoundaryValue` and the failure case. Keep predictions within the revised limit. Narrow or stop use where the grounds no longer suffice. |
+| A rival changes the next action | Add `PrincipalRivalLens?` and `RivalLensRelation?` or replace the lens for that use. |
+| New purpose or reliance | Reapply :4.4. Keep unchanged conditional explanations small. For a phenomenon model or consequential reliance use FullCard with the relevant validation or receiving result. |
+| A source changes the choice of lens, limitation, validation or use | Under :4.5d mark superseded or contradicted uses. Update `SourceUseRelation`, `LensUseBoundaryValue` and `OutputChangeCondition?`. Replace, narrow, demote or retire claims that lost their basis. |
+| Compression loses a needed distinction or you can no longer recover what survived from the variables, cases, observations, mechanism or episteme | Block the unsupported use. Where possible recover the missing basis (`SourceReturnCondition?`) and restate `PreservedStructure` and `LostStructure`, or narrow the use or lower the output class. |
+| A new or changed claim or basis in measurement, time, causation, bridging, scale law, evidence, assurance, selection, benchmarking, decision, release or work | Name the governing subject pattern (:4.4.6) before giving any C.29 result. Apply it for that claim. Otherwise return just the mathematical prediction under its conditions, distinction, obstruction, diagnostic limit or stop. |
 
-Smallest source-return and output-change conditions:
-
-| Condition | Required result |
-|---|---|
-| source material or a source family changes the lens family, validation boundary, limitation, or stated use used by this C.29 output | Update `SourceUseRelation`, `LensUseBoundaryValue`, and `OutputChangeCondition?`; narrow, replace, or retire claim-bearing use when the new source-use row no longer fits the declared use. |
-| a later source supersedes or contradicts the source-use decision that bounded the lens use | Mark the source-use decision as superseded or contradicted for that use, then select a new source-use relation, lower the output class, or block claim-bearing use. |
-| a neighboring subject pattern changes the declared lens-use boundary for measurement, evidence, causal use, assurance, Bridge semantics, scale law, selector, benchmark, decision, or work | Keep C.29 only for the declared lens-use part and apply the changed subject pattern to the neighboring claim before the C.29 output is reused. |
-| the same lens family starts carrying validation, causal-use, evidence, assurance, selector, benchmark, release, or work claim | Add the subject-pattern application, or narrow the C.29 result to lens-bounded prediction, distinction, obstruction, diagnostic boundary, or stop condition only. |
-| preserved structure or lost structure can no longer be replayed from the source-domain variables, observations, cases, mechanism, or episteme | Add `SourceReturnCondition?`, restate `PreservedStructure` and `LostStructure`, lower the output class, or block the compressed-lens claim. |
-
-
-AI-assisted thin-echo result rule:
-
-| Thin echo or query shape | Required result |
-|---|---|
-| `field-like`, `quantum-like`, `category-like`, `manifold`, `entropy`, `RG`, `graph`, `embedding`, or another mathematical term appears alone | Do not answer from the family label. First name the use under repair or state that no C.29 use is being made. |
-| claim being made is causal, measurement, bridge, evidence, temporal, work, assurance, selector, or benchmark-facing | Name the governing FPF pattern before any C.29 output. |
-| C.29 still applies after the subject-pattern check | Return at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction`, and `StopCondition`, or downgrade to `LensCandidateNote` or `NoMathLensUseNeededNote`. |
+For AI-assisted work, apply the same subject boundary first, even for a full question. **Given only a term** such as *field-like*, *quantum-like*, *category-like*, *manifold*, *entropy*, *RG*, *graph* or *embedding*, first recover the intended use. If C.29 applies, give at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction` and `StopCondition`. For an initial suggestion use `LensCandidateNote`. Where no lens is needed, say so (`NoMathLensUseNeededNote`).
 
 C.29 edge-case boundary results:
 
@@ -74837,17 +74502,9 @@ The arrows show dependencies. An existing map or proof can supply several steps.
 
 #### C.29.1:4.1 - Recover the result and the direction in which it will be used
 
-Start with the receiving question. Say what is to be determined and what difference the answer makes: whether another reservation is allowed, the cost of a chosen route, the least possible route cost, or a temperature bound at a specified time. These questions can concern the same objects and require different retained information.
+What difference will the answer make? A route’s cost and the least possible cost concern the same network but can require different information. To reserve another item you may need only to know whether it is allowed. A temperature bound needs a time.
 
-Recover the source result together with the ingredients that produced it:
-
-- the allowed inputs and the meaning of their quantities;
-- the operations or relations used in the inference;
-- the premises and operation conditions on which the conclusion depends.
-
-Use an existing derivation when these ingredients are available. If an explanation gives only a final formula, recover the missing construction or argument through B.5:4.2 and B.5:4.3. The transfer comparison begins once the required source step is clear enough to reproduce.
-
-Then name the direction of use. There are several common possibilities.
+Recover the source result, allowed inputs, meaning of quantities, operations or relations, premises and conditions of use. Can you reproduce the relevant step? Use the existing derivation or recover what a final formula omits (B.5:4.2–4.3). Choose the direction of transfer.
 
 | Intended use | Correspondence to establish |
 |---|---|
@@ -74856,21 +74513,19 @@ Then name the direction of use. There are several common possibilities.
 | Choose a receiving solution and carry it back as an action | The selected receiving solution has an allowed source counterpart, and the returned counterpart has the claimed properties. |
 | Transfer a theorem to an entire receiving domain | The theorem's premises and inference steps survive, and the domain claimed in the conclusion is covered. |
 
-The last two uses are stronger than mapping source cases forward. Keeping the direction explicit prevents an answer about a relaxed problem from becoming an unsupported action recommendation.
+The last two uses require more than mapping source cases forward. A relaxation can give a bound even when its solution cannot be carried back (§4.5).
 
 #### C.29.1:4.2 - Construct the correspondence from the required distinctions
 
-Choose a source domain X and a receiving domain Y. Construct a map F from the allowed source cases to their receiving representations. Explain its action in the working terms before relying on its notation: F(n,r) = n − r retains available stock and forgets the separate totals; a route endpoint summary forgets which route was taken.
+What variable, relation or operation might carry the answer? Map allowed source cases X into receiving representations Y. Explain the map F in working terms. For example, F(n,r) = n − r retains available stock and forgets the separate totals. A route endpoint can hide which route was taken.
 
-A correspondence can use several maps. An operation may take one kind of input and return another, so its input map and output map can differ. For an operation with several inputs, establish which tuples are allowed in the source. If inputs describe constituents of one whole, ask what makes them parts of the same admissible arrangement. Map those combinations into the receiving account. Taking all combinations of the separate summaries can introduce arrangements with no source counterpart. A guarantee proved on this larger set holds on the represented subset when the property carries back. To return a feasible arrangement, recover one compatible source combination with the required properties. Where the intended account relates one case to several possible representations, use that relation explicitly. Selecting one representation for each source case defines another construction; establish that the selection supports the intended conclusion.
+Calculate F on source cases. Which ones merge? Try expressing the receiving operation with what remains. Does an omitted quantity cancel? Would a comparison or difference suffice? When changing the quantity changes the answer under the same summary, use §4.4.
 
-Construct the correspondence by asking what the receiving question needs. Identify a candidate variable, relation or operation that carries that information. Compute its value on source cases. Determine which cases it combines. Try to express the receiving operation using only what remains. If an omitted quantity still appears in the expression, see whether it cancels. If changing it can change the result while the summary stays the same, find which cases you need to distinguish (§4.4). You may be able to retain a comparison or a difference in place of the quantity itself.
+* **Several inputs.** Map combinations that can occur together. Separate summaries can admit incompatible parts of a whole. A guarantee on that larger set covers the represented subset if the property carries back. For a feasible arrangement recover one compatible source combination with the required properties.
+* **Several representations per case.** Use the relation explicitly. Selecting one per case needs its own justification. For a coordinate change, construct the inverse if the receiver needs the complete source state.
+* **Where the map applies.** Check for a zero divisor, a sign choice at a square root or a route requiring a particular history. A receiving value outside F(X) needs further grounds before you treat it as possible in the source.
 
-For a change of coordinates, construct the inverse when the receiver needs the complete source state. For a summary, identify the source cases compatible with each receiving value. It can give the exact answer to one question while leaving other properties open. Moving from a part to its whole changes what the account describes. To compare levels of abstraction of models, fix the question and interpretation and compare the possibilities each model admits for it (B.5.MR). For the transfer of a particular conclusion, establish the direction and the property it uses.
-
-Keep the domain visible. A division requires a nonzero denominator; a square-root substitution may impose a sign choice; a route may exist only for certain endpoints or histories. A map justified on one part of X supports conclusions on that part. A receiving value outside F(X), the set of represented source cases, needs a further argument before it is used as a source possibility.
-
-The first result of this step is a usable correspondence with an explained meaning. It may be a formula, a small table, a diagram, or an already defined mathematical map. Its form follows the work.
+Moving from a part to its whole changes the subject. To compare levels of model abstraction, fix the question and interpretation and compare the possibilities each model admits (B.5.MR). For a conclusion, preserve the property it uses in the required direction. Give the correspondence as a formula, table, diagram or familiar map.
 
 #### C.29.1:4.3 - Compare performing and representing in both orders
 
@@ -74885,17 +74540,15 @@ With input map F and output map G, the exact comparison is:
 G(U(x)) = V(F(x)).
 ~~~
 
-Read this as an equality of the outcomes relevant to the question. The letters can denote numbers, states, paths or other mathematical objects. For a state update with the same representation before and after, G is F. Use different maps when input and output representations differ.
+Compare the outcomes the question uses, whether numbers, states or paths. When the same representation serves before and after a state update, G is F. Inputs and outputs of different kinds can need different maps.
 
-Derive the equality from the definitions or use an applicable preservation theorem. Numerical examples can discover an error or make the relation understandable. For a general claim, establish the comparison throughout its declared domain. Exhaustive enumeration can establish a claim about a specified finite domain when every permitted case has been included.
+Derive the equality from definitions or a preservation theorem over the claimed domain. Examples can expose an error. Exhaustion can prove the finite case if every permitted input is covered.
 
-Also compare where each operation is available. For a forward representation of a source operation, every source step used by the claim has a defined receiving counterpart. If the receiving account is to decide whether a source step is allowed, its answer agrees with the source condition for the represented case. If a receiving action is to be returned to the source, construct an allowed source action with the required outcome.
+**Where is each operation available?** Even perfect agreement wherever both run can miss a forbidden reservation or route. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
 
-An equality on inputs where both sides happen to be defined leaves those availability questions open. This matters in reservations and in routes with restricted continuations.
+For a sequence, compose the equalities. Check that each intermediate result is allowed at the next step. Look for the first step needing information discarded earlier.
 
-For a sequence of operations, follow the intermediate representations. If each step has the required correspondence and passes an allowed intermediate result to the next, composing the equalities transfers the sequence. If a later operation depends on a distinction discarded earlier, the stepwise construction exposes where the summary has become insufficient.
-
-An invertible coordinate change offers a constructive route. Given F and its inverse, define the receiving update by V = F ∘ U ∘ F⁻¹ on the represented domain. This definition yields the commuting comparison there. If V was proposed independently, compare it with this expression. A bijection between states alone does not determine whether that proposed update agrees.
+With an invertible coordinate change construct V = F ∘ U ∘ F⁻¹ on the represented domain. Check any independently proposed update against this expression. A bijection alone leaves that check open.
 
 The same comparison can relate transformed inputs and outputs within one model. Set V = U, choose F for the input transformation and G for the output transformation: G(U(x)) = U(F(x)) means that transforming a result agrees with applying the operation to transformed inputs. This is equivariance. Invariance of a quantity q under F means q(F(x)) = q(x). To obtain another solution of the original fixed problem by such a transformation, establish that its defining data and conditions are preserved. When the data change, carry that change into the receiving problem.
 
@@ -75083,7 +74736,7 @@ The last column shows the answer sought. The service reports only the three coun
 
 Both checks assume you know which cases the report must cover. F.12 §6.1 shows how to investigate a change in what you can observe. When eligibility is uncertain, follow each unresolved fact into both the count of successes and the population size (F.12 §6.2).
 
-If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts.
+If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts. For [lots that pass as a whole](https://fpf.tools/C.29.1:4.4.1.2), the weight of a lot can change which totals are possible.
 
 **I have the totals. What will it cost to settle the new question?** Suppose the old groups partition the cases. The target now cuts across those groups. Keep the same cases and outcomes. Every assignment of successes consistent with the totals is possible. You may read any individual result at a known nonnegative cost. Costs add. How much must you allow to guarantee a decision?
 
@@ -75140,6 +74793,30 @@ A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take an
 * **How many in my group passed?** Minimize flow cost with link costs equal to the marks. Repeat with costs `1 − mark` and subtract this minimum from the remaining passes to obtain the maximum. Add known target passes to both bounds. A threshold remains open exactly when the lower bound falls short and the upper reaches it.
 
 An integer minimum-cost flow solver accepts this graph. For a small graph, flip directed cycles of negative cost, counting reversed links with opposite cost. Each improvement saves at least one, so at most `m` suffice. Without such a cycle no alternative can save anything. Allow up to `m` path searches and `m + 1` cycle tests per bound. For the latter use Bellman–Ford from an extra point with zero-cost links to every point, at most `v + 1` scans of the enlarged link list per test. For further restrictions on which cases can pass together, bounds still enclose the answer. Check attainability under the actual restrictions (§4.4.1).
+
+###### C.29.1:4.4.1.2 - What can I still decide from a total for whole lots?
+
+*What passed or failed together? Which lots might the next question distinguish? What could each group contribute? Which contributions fit the same total? Can I identify what happened, choose a new allocation or only bound its effect?*
+
+**Before handing over the records**, split groups wherever a later rule might treat lots differently (§4.4.1). Consider disjoint groups covering all the lots. Each lot passes or fails as a whole and has a known positive weight in a common unit. Report the weight that passed in each group if you know it. The recipient can add those figures for any union of groups. A rule cutting through a group may require finer records.
+
+**Suppose only the grand total R of passing weight is known.** Any choice of passing lots consistent with R is possible. Keep the attainable subtotals for each group, including zero, or a way to recover them ([C.29.2:4.3.1](https://fpf.tools/C.29.2:4.3.1)). Join groups by adding each possible contribution from one to each from the other. Each choice uses separate lots. Further links between outcomes need their own check.
+
+For a new selection of groups, find the attainable sums A inside and B outside. An empty collection contributes zero. Keep exactly
+
+`{x in A such that R − x is in B}`.
+
+Each retained weight has a witness on both sides. Together they give a possible history. If none fit, check the report and assumptions. For a threshold h, pass if the least reaches h, fail if the greatest falls short. Otherwise both verdicts are possible. Membership settles whether a particular weight is possible. Only a singleton identifies the actual weight.
+
+For example, among n individual units, s passed. Of the m selected units, any number from zero to m could pass before we impose the total. The rest can supply between zero and n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With whole lots the same bounds may admit impossible answers.
+
+**What can I discard?** With R fixed, apply this test to each group against the rest. Keep just its surviving values. Any tuple of those values summing to R still works, since each group can supply its part independently. If later questions include “Could this group have supplied exactly this amount?” for every group and amount, every difference between these sets matters. For one threshold the two extremes may suffice. Reconsider pruning if the total can change. Compare the cost of combining these sets with keeping the lot weights and computing just the requested answer.
+
+**Example.** Three units came from two sites. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same site totals. Learning to read them cannot recover the lot boundary. Ask X which packing was used. If its units were tested separately, the old result for Y settles which site to credit.
+
+**When the groups change**, ask what the new rule groups. For historical trials, a displaced parent’s features can still determine where to count the attempt. [C.40:4.12.1](https://fpf.tools/C.40:4.12.1) shows what to keep for that count, for a new admission test on the old proposals and for a search that generates proposals from the revised results.
+
+For a new allocation of lots, recover who can commit **which lots** and when ([C.29.3:4.3.1](https://fpf.tools/C.29.3:4.3.1)).
 
 ##### C.29.1:4.4.2 - How far should I count if results can be withdrawn?
 
@@ -75636,45 +75313,58 @@ Establish how the computation obtains the requested result and why that result h
 
 #### C.29.2:4.1 - Specify the answer before selecting its representation
 
-State the admitted inputs and the answer the receiver needs. Say whether the result is a value, a witness satisfying a condition, a bound, an approximation or a continuing response to inputs. These are illustrative result forms; choose the one used by the task.
+Which inputs are allowed? What answer does the receiver need? Distinguish the condition on the answer from the calculation that obtains it.
 
-Distinguish the answer condition from the proposed calculation. For a value, ask how it will be obtained. For a witness, ask how candidates will be constructed and tested. For a negative answer, ask what establishes that no admitted witness was missed. A search that eventually finds a witness need not decide the cases in which none exists.
+* **Value, bound or witness.** How will you calculate the value or construct and test a witness? What excludes every candidate if none works? A search can find a witness whenever one exists yet run forever when none does.
+* **Approximation.** Bound the error in the requested quantity. For absolute error use `|y_hat - y| <= epsilon`. Relative error needs care near zero. A small residual in another equation or a favorable average can leave this error open.
+* **Distribution, samples or statistic.** Specify the random quantities and event behind a probability guarantee. For distributional accuracy, name the events, statistics or distance. Obtain a sampler for draws. To infer a population quantity from a sample average, justify the connection. Price the construction actually needed.
+* **Continuing response.** What will the performer know at each step? What could a later input require?
 
-Make an approximation requirement operational. `|y_hat - y| <= epsilon` means an absolute error bound on the requested quantity; relative error uses a different comparison and needs care near zero. A probability guarantee must state what is random and the event whose probability is bounded. Neither a small residual in a different equation nor a favorable average automatically supplies the required result.
-
-For stochastic computation, distinguish a requested distribution, samples from it and an estimated statistic. Those outputs require different constructions and resources. For an approximate distribution, name the events, statistics or distance over which accuracy is required. A distribution's definition does not by itself supply a sampler; a sample average needs an argument connecting it with the requested population quantity.
-
-Derive the input distinctions from the operations the recipient needs. A representation for an exact value must distinguish inputs with different required values. If the order allows any satisfactory witness, a witness common to all inputs with the same representation can suffice. For an ongoing response, determine what its performer will know at each step and what subsequent inputs may require. Establish that the resulting computation can obtain an acceptable answer for the admitted inputs. Restore missing information, use an adequate alternative, or agree a change in scope when the present representation precludes the requested work. C.29.1 develops the preservation argument.
+Inputs sharing one representation must agree on any exact answer required. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
 
 #### C.29.2:4.2 - Choose represented state and operations together
 
-Choose data in which the next operation can be expressed. Explain what each stored value means, how an input initializes it, and how a returned value will be interpreted. The same mathematical quantity may be represented by an integer, an interval, a symbolic expression or another subject-appropriate object; the operations must match that choice.
+Choose data that support the next operation. How will you initialize and interpret each value? An integer, interval and symbolic expression for the same quantity support different operations.
 
-Construct the state from what the continuation needs. In a sequential procedure this often includes a control position and intermediate values. For each proposed next step, ask what it reads, changes and preserves. If two histories reach the same stored state but require different continuations, recover the omitted condition or summary. Use A.3.3 for the underlying state-and-continuation construction; keeping every past observation is only one possible repair.
+* **State.** For each step, what does it read, change and preserve? Keep the control position and intermediate values that matter. When two histories reaching the same state demand different continuations, recover the missing distinction (A.3.3).
+* **Operations.** State what each elementary operation means. For example, does addition give the exact sum or wrap at the word limit? Are we comparing exact rational numbers or rounded readings? Include the conditions and cost of any procedure implementing the operation when these matter.
+* **Equations and constraints.** Identify givens, boundary conditions, admitted solutions and requested outputs. Connect them by a solver or modeled process. Evaluation order can remain open. Preserve required solutions under restructuring and retain expressions for eliminated outputs. Equations alone can leave the construction in :4.3 open.
 
-Specify the meaning of an elementary operation at the level used by the argument. An exact integer addition is different from modular word addition. A comparison of exact rational numbers is different from comparing rounded observations. If an operation is available only through another procedure, expose that dependency when its conditions or cost can change this computation.
-
-A formulation can specify equations or constraints without choosing an evaluation order. Identify the supplied quantities or boundary conditions, admissible solutions and the output the receiver needs. An applicable solver or modeled computational process must connect those relations to obtaining a result; its execution order may remain an implementation choice. When restructuring the equations, preserve the required solutions under the stated conditions and retain expressions that recover requested quantities removed from the computational state. If no such construction is available, the equations still characterize answers and the missing way remains a task under :4.3.
-
-The available operations can also be the starting contribution. A collaborator working under C.29.3 may supply preparable inputs, controllable changes, readable outputs and their limits for a candidate system. Use those capabilities to propose computational states and operations that can answer a useful question; do not force them into an unsuitable instruction set. Keep the physical model and the experimental or conditional basis of that contribution visible. A new computational model or language needs meanings for its expressions as well as formation rules. A.6.3.RT helps construct expressions under available notation rules; designing missing rules is separate notation or language-design work.
+You can also start from the device (C.29.3). Which inputs can you prepare? Which changes can you control and which outputs can you read? Use these capabilities and limits to choose a useful computation. State the physical model and what was assumed or observed. A new language needs both formation rules and meanings. Use A.6.3.RT for expression under available rules. Designing missing rules is a separate task.
 
 #### C.29.2:4.3 - Obtain the computational construction
 
-If a known construction answers the question, recover its inputs, operative rules or steps and assumptions from its explanation and use it. B.5 supports that recovery. Check that the available operations can perform those steps and that their result has the required interpretation. A library or solver can supply the construction, but its accepted input class, result guarantee and failure behavior must fit the present use.
+Recover the steps, inputs and assumptions of a known construction (B.5). Check that you can perform the steps and interpret the result. For a library or solver check accepted inputs, guarantee and failure behavior.
 
-When the connection is missing, work back from the required output to an operation that could produce it. Which inputs would that operation need, and how could they be obtained from the data or state already available? A direct substitution can complete the construction. To build a procedure from smaller operations, determine what remains after an available step, retain the information needed by the next step and show how the joined results satisfy the original condition. A calculation on a small instance can reveal an intermediate value or dependency to carry into that argument. Recurrence construction, search, optimization, numerical discretization and other techniques have their own subject methods. Use C.39 to find or develop a missing way; use C.40 when a workable change-and-test operation is already available and branching search is the live difficulty.
+Otherwise work back from the output. Which operation could give it? How could you obtain the inputs? A substitution may suffice. For a longer procedure, what remains after one step? Keep what the next step needs and show how the results combine. A small case can expose a hidden dependency.
 
-For a still-missing contribution, return a substantive task: the available inputs and operations, the result or intermediate relation needed, the conditions it must preserve, and what would count as a useful solution. “Find a better algorithm” is usually too weak. After a dense-state rejection, for example: “Given this circuit family and this requested observable, provide a representation and update/readout procedure with a justified error bound and a peak-memory estimate below the stated budget; do not materialize the full amplitude array in a hidden conversion.”
+Use the relevant method for recurrences, search, optimization or discretization. Use C.39 to develop a missing method, C.40 for branching search once a change and test are available. Specify any missing contribution by inputs, available operations, needed result and constraints. For example, after §5.3 ask for a representation, update and readout for the given circuit family and observable with justified error and peak memory below budget, including conversions.
+
+##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
+
+You may take or leave each lot once. Weights are positive integers in one exact unit. Start with zero. Adding a lot of weight w leaves every old sum available and adds a copy of the old sums shifted by w. These are all the choices, since a selection either uses this lot or leaves it out.
+
+**Try one interval first.** Sort the weights in increasing order, keeping ties. Initially P = 0. Before each step we have reached every integer from 0 through P, the sum so far. If `w ≤ P + 1`, the shifted interval starts at or before the next integer. Increase P by w. At the first failure, P + 1 is impossible. The preceding lots fall short and every remaining lot weighs more. Thus passing every step justifies keeping capacity alone for possible totals. To fill any such order from the list, work backwards through the sorted lots. Take the last lot if the order exceeds the capacity before that lot. Subtract what you took and repeat. The interval argument ensures the remainder fits at each step.
+
+**If there are gaps**, a failed scan can still settle a small order. For requests up to a nonnegative integer T, start with just entry 0 marked in a table from 0 to T. For each lot visit t from T down to w. Mark t if `t − w` is marked. Keep existing marks. Going down reads the old table, so a lot cannot be used twice. To name a selection, record the lot when each sum is first reached and follow the subtractions back to zero. The recorded lots then come from successively earlier steps.
+
+**If the value of a selection matters**, give each lot weight w and score v. For additive scores keep the best score D(t) at each attainable weight. Initially only D(0) = 0 is available. In the same descending order take the better of
+
+`D(t)   and   D(t − w) + v`
+
+among available candidates. The two cases again exhaust the choices. Earlier choices with the same weight can use the same remaining lots, so only the better score matters. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To name the lots, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
+
+**Price the alternatives.** The scan takes linear work after sorting. Allow T + 1 entries and at most n(T + 1) updates for n lots. When processing whole groups, allow two such tables and up to T + 1 visits per listed group value. Allow space for the input and any reconstruction. Count the bits for indices and signed scores. The table grows with the amount, which can be enormous even for a short list. An index of possible totals can cost more than the lot list. For repeated use compare preparing it once with recomputing from that list. Try the capacity bound first if it can settle the decision (C.29.1:4.5).
 
 #### C.29.2:4.4 - Explain the result and progress
 
-Follow the construction from its inputs to the result the recipient will interpret. A derivation from the operation rules can establish the result for their whole input class. Work through a particular input when the order calls for its result or a trace can resolve uncertainty about state, instruction order or output meaning.
+Trace a particular input when its result is wanted or the state, order or output meaning is unclear. For a whole class derive the result from the operations.
 
-Supply the argument appropriate to the claimed range. For a loop, find a statement relating the current state to the work already completed and the answer still sought. Show that initialization establishes it, each iteration preserves it, and the stopping condition makes the desired conclusion follow. This statement is the loop invariant. Separately explain why the loop reaches that condition, for example through a nonnegative integer that decreases at every iteration. For a recursive construction, explain its initial cases, the smaller calls and how their results give the caller's answer.
+* For a loop relate the state to the work done and the answer sought. Establish this invariant initially and after each iteration. Derive the answer at exit. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
+* For a finite composition substitution may suffice. For randomization give the probability argument. Relate sampling assumptions and sample count to the error claimed.
+* For continuing interaction establish the required response or preserved property and the conditions for progress.
 
-The proof form depends on the computation. A direct finite composition may need only substitution through its operations. A randomized procedure needs its probability argument. For an estimated statistic, state the sampling assumptions and connect the claimed error or uncertainty to the sample count. For a continuing interaction, state the preservation or response property required and the assumptions under which progress is claimed; global termination may be the wrong requirement.
-
-Limit the claim to what the argument or observation supports. A trace establishes that traced case. A proof using exact arithmetic establishes the stated abstract procedure under exact arithmetic. A finite precision implementation or an executing device requires the additional comparison. Tests can expose failures and support selected empirical claims; a few passing tests do not prove an unrestricted input claim.
+A trace covers that case. Tests can expose failures or support empirical findings. For a device or finite precision arithmetic, check how far the exact argument carries (§4.5 and C.29.3).
 
 #### C.29.2:4.5 - Resolve accuracy and computational limits that affect the use
 
@@ -75696,21 +75386,17 @@ Begin with the resource that can decide the choice. For a stored array, derive h
 
 `payload storage = element count × bytes per element`.
 
-Identify which storage must coexist and which arrays share it. Two views of the same 40 GiB allocation can each expose the entire array while using that payload once. Two independent 40 GiB copies require 80 GiB while both are live. Include the original allocation if it is live at the same time. For a design allowed to choose the execution order, one enforceable order can establish a fit. For a guarantee over all permitted orders, bound the peak in each or establish one bound covering them all. Count each live allocation once, including workspace, indices and temporary copies that can affect the peak. A payload lower bound can reject a design. To establish that it fits, give a sufficient upper bound for the required execution.
+Count each live allocation once. Two views of a 40 GiB array share its payload. Two simultaneous copies take 80 GiB, plus the original if still live. Include indices, workspace and temporary copies at the peak. A lower bound can rule out a fit. To establish a fit, bound the peak from above for one enforceable order or, if required, for all allowed orders.
 
-In a model of discrete operations, count how often each operation is performed and what each performance costs. State the size parameters. An instruction count with one unit per arithmetic operation answers a different question from bit operations on growing integers, memory transfers or elapsed time on a machine. Explain the dominant term before using asymptotic notation. A bound for one representation is not a lower bound for every algorithm solving the mathematical problem.
+Count operations and cost each one. Name the size parameters and derive the dominant term. Arithmetic steps, bit operations on growing integers, memory transfers and elapsed time give different estimates. For continuous dynamics obtain the duration and accuracy relation with C.29.3.
 
-A computation described by continuous dynamics may need a cost relation for duration and accuracy rather than an instruction count; obtain the estimate with C.29.3.
-
-Include input conversion, preparation computation and output production when they can dominate the result. Precomputation can be worthwhile across many uses, but say how many uses amortize it. A compact internal state does not make an explicitly requested exponential-size output cheap to enumerate.
-
-When resources fail, change one of the causes: represented structure, stored precision, retained data, procedure, admitted problem class, requested answer or proposed execution resources. Recompute for the chosen alternative. An exact structural reduction, a lossy approximation and a different cost model are different changes. C.29.1 supplies a needed consequence-transfer argument; C.29.3 assesses whether the resulting execution arrangement supports the selected computation.
+Include conversion, preparation and output. How many uses repay precomputation? An exponential output can dominate even with a small state. If over budget, change the procedure, representation, precision, retained data, resources, admitted inputs or required answer. Recalculate. A limit for one representation can leave others open. Justify any exact reduction or approximation (C.29.1) and check its execution (C.29.3).
 
 #### C.29.2:4.7 - Return the sufficient result and its next use
 
-Return what the recipient asked you to obtain. To deliver the procedure, supply its operations, the meaning of their inputs and outputs, and the conditions under which its result and cost meet the requirement. For a result on supplied inputs, carry out the computation or use an existing result whose grounds apply. If a fresh execution is part of the order, that execution remains to be performed. For a continuing response, provide the state, operations and progress conditions needed at successive inputs. A short derivation can supply these connections.
+For a procedure give the operations, input and output meanings, conditions, result and cost. For an answer use an applicable result or compute it. Perform any required fresh run. For continuing service include state and progress conditions at successive inputs.
 
-If a contribution is absent, identify it at the failing connection. A missing state distinction returns to formulation; an unavailable algorithm returns to its construction; an unsupported numerical bound returns to the numerical method; an execution mismatch returns to C.29.3, which may in turn supply a reason to revise this formulation. The iteration can change both model and executing arrangement.
+Return missing distinctions to formulation, missing algorithms to construction, numerical bounds to the numerical method and execution mismatches to C.29.3. Revising the apparatus may suggest a different computation.
 
 A conditional procedure, a restricted result or an obstruction can be sufficient. Keep “no procedure obtained”, “this representation exceeds the budget”, “no algorithm exists in the stated model”, and “the implementation failed on this case” as different conclusions, each with its own basis.
 
@@ -75947,6 +75633,8 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 [Qiskit Aer's simulator documentation](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html) supplies a comparator: dense state-vector storage, alternative simulation representations, and controls that discard matrix-product-state coefficients. **Adopt** representation-sensitive counting in :4.6 and **reject** treating a truncation setting as an accuracy guarantee for an arbitrary observable. The :5.3 payload arithmetic and restricted product-state construction expose the gain. The suitable general simulator remains unselected until the state family, operations, output and error are known. Reopen the calculation when those conditions or the algorithm change.
 
+For whole lots (§4.3.1), **adapt** [Brown’s completeness criterion](https://archive.lib.msu.edu/crcmath/math/math/b/b416.htm) to a finite stock. If the interval breaks, [Demaine, Ku and Solomon, Lecture 18, pp. 4–6](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/f62798df9d8020e1c92130bd76a26f20_MIT6_006S20_lec18.pdf#page=4) give the subset sum recurrence and its dependence on the numeric target. We use the same choice of taking or skipping a lot to derive score limits. A test of existence alone leaves the best score open.
+
 #### C.29.2:11.4 - Let executing capabilities change the formulation
 
 [Kalita, Butler, Stepney and Kendon, *Novel models of computation from novel physical substrates: a bosonic example*, v1 (2026), §§1, 3–4](https://arxiv.org/html/2603.24531v1), develop computational concepts, a language and reference implementation from a physical-model contribution. Their bosonic example includes probability distributions in the computational meaning. **Adapt** the reverse entry in :4.2 and the return in :4.7 instead of requiring every device to implement a preselected model. This is a research Method candidate with a bosonic illustration. Section 4.7.1 explicitly leaves physical implementation for later work; its simulation does not establish device execution.
@@ -76033,63 +75721,56 @@ Enter at an available contribution. A known device behavior can guide a revised 
 
 #### C.29.3:4.1 - Determine what the receiving work needs
 
-State the inputs and the consequence to be supplied. For a terminating computation, identify the output and its meaning. For continued interaction, identify the property that must hold across the relevant histories: for example, whether another admission is permitted without exceeding capacity.
+Which inputs are admitted? What must the receiver obtain from them?
 
-Choose the comparison accordingly. An integer command can require equality of counts. A physical readout can support an interval containing the computed value. A concurrent procedure can need a bound that holds during every permitted intermediate state.
+* An integer command may require the exact count, a physical reading an interval containing the computed value. In §5.1 the controller must deliver the count. Interpreting it as travel also requires the actuator’s motion model.
+* For continued interaction, which property must hold across histories? Concurrent admission can require a capacity bound at every intermediate state.
+* For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
 
-For a sampling computation, identify the requested distribution or statistic and the discrepancy that the receiving use can tolerate. Individual draws from two adequate samplers can differ. If the computation supplies an estimate to a larger learning or control method, determine what accuracy that method needs from the estimate.
-
-Keep the computational result and its later physical use distinguishable. A controller can calculate a command, and an actuator can then change a physical system. The calculation and the resulting movement consume different premises. In the robot example below, the interface must realize the intended count; interpreting that count as travel additionally uses the motion model.
-
-Use the available premises for a conditional design. An assertion about a performed execution uses the observations and operating circumstances needed to establish that assertion. Additional testing is selected for what it could change in the receiving decision, through C.11.DUA.
+Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Choose additional tests by what they could change (C.11.DUA).
 
 #### C.29.3:4.2 - Construct input preparation
 
-Explain how a required input is set in the system. Identify the state of the executing arrangement that represents it: a stored value, an applied signal, an arranged material stock or another prepared condition.
+Set the required input. Check what represents it. A signed field has a range, a voltage has units and a reference, a single stock of three exclusive cards differs from two such stocks. Recover the initial state for relative inputs.
 
-Determine the admitted range and the relevant distinctions. A signed field has a finite range. A voltage input has units and a reference. A stock of three exclusive cards differs from two independent stocks of three. Recover initial state when the input is interpreted relative to it.
-
-Apply the preparation to the required input. If it cannot be represented, choose among changing the encoding, changing the arrangement, restricting the input set or revising the computation. A large integer can sometimes be represented by several smaller values, but their execution must preserve the intended composition.
-
-State rounding or other preparation loss in the same quantity that the receiving comparison uses. Retain a sufficient bound when it answers the question. Locate a lost distinction before deciding that a more precise number will restore it.
+If the input cannot be set, change the encoding, apparatus, admitted inputs or computation. Splitting a large integer works only if execution preserves the composition. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
 
 #### C.29.3:4.3 - Construct the actions that execute the operations
 
-For each operation whose realization is unresolved, identify what the system does and how its state changes. Connect sequences through the state they leave for the next operation.
+Follow the state that each operation leaves for the next (A.3.3, A.6.1:4.6). Establish the circuit, interaction or operating procedure that realizes it.
 
-When one logical operation spans several physical actions, examine the intervening states. Reserving a card, crossing a room boundary and returning the card are separate events. A visitor can be outside while the card is unavailable. Either show that the intervening behavior preserves the needed result, or change the model or the arrangement.
+* **Several actions.** A visitor can be outside with the card already reserved or awaiting return. Model the intervening states or establish that they preserve the result.
+* **Shared state.** What prevents two overlapping admissions from obtaining the same card? Show how one common stock or disjoint allocations secure exclusive use.
+* **Repetition.** Check completion, reset and ordering. Completed relative increments can add. Repeating an absolute target ordinarily asks for that target again.
+* **Physical evolution.** Choose the preparation, controls, interval and readout. A continuing process may require a temporal model. A sampler may need stationarity while an estimator uses a transient.
 
-For shared operation, determine how the same resource or state is accessed. Exclusive possession means that each card can be held by only one participant at a time. One shared stock or disjoint allocations of a limited stock can secure exclusive use. Establish why two overlapping admissions cannot obtain the same card. The engineering or administrative method supplies that mechanism.
+**Can we start before the entire input is known?** Work back from completion. Which states admit a successful continuation? Group possibilities by what the performer can distinguish at each choice, including observations still accessible then. Require one command per group whose every possible outcome leaves a successful continuation within the limits. At the next choice require a common action again for each group then distinguishable (C.43 §4.3). One command can leave devices in different states. Separate successful programs can depend on information unavailable at the first choice.
 
-For repeated or timed operation, include completion, reset and ordering where they affect the result. Two relative increments add only when both are executed under the intended rule. Repeating an absolute target ordinarily asks for the same target again. An ongoing physical process can require a temporal model rather than a sequence of instantaneous assignments.
+##### C.29.3:4.3.1 - Which lots can I commit before I know the order?
 
-**Can execution start before the entire input is known?** Work back from the last operation. For a guarantee, take each possible input and identify the intermediate states from which the remaining operations can still deliver the required result in time. Keep a first command only if every outcome it can produce under the stated assumptions leaves a state from which the task can still be completed. Among inputs that the performer cannot yet tell apart, look for a command that works for all of them. The same command can leave different devices in different states. At the next choice, group the possibilities again by what the performer can distinguish at that point, including observations they still remember or can retrieve in time. For each group, can the performer choose a common next action and still finish in time in every case? Repeat through completion (C.43 §4.3). A separate successful program for each input may require information the performer lacks when execution must start.
+Suppose you cannot revise your first dispatch. Then you learn the exact total required and can make one more dispatch from separate stock. Either shipment may be empty. Each lot travels whole. Find the attainable amounts A now and B later (C.29.2:4.3.1). Assume every combination works and the requirement can be any r in a known nonempty finite set R, whatever you send first.
 
-A physical evolution can itself perform the computation. Determine which initial preparation, controls and interval make its readout useful. A sampler may use a stationary law; a finite-time estimator may use a transient. Choose the evolution and reading rule for the requested result.
+Keep an amount x in A exactly when **every** `r − x` belongs to B. One failed lookup identifies the order you could miss. If no x survives, no first dispatch works for every order. Otherwise send any surviving amount and, on learning r, send the remainder. With indexed membership in B this takes at most one lookup per pair of first amount and order. For integral amounts, if B contains every integer from L through U and no others, intersect A with `[max(R) − U, min(R) − L]`. Those endpoints enforce the largest and smallest orders, respectively (§5.1).
 
-A.3.3 supplies the construction of state and permitted continuations. A.6.1:4.6 supplies the realization relation when a reusable operation declaration needs it. Their contributions leave the circuit, physical interaction or operating procedure to its subject method.
+**Example.** A customer will need one unit or three. With a lot of one available now and a lot of two later, send one. Reverse their availability. Sending two rules out one. Sending nothing rules out three. The same combined stock can still fill either order if you learn it before committing. Ask for that distinction earlier or change which lot must leave first.
+
+Who holds the packing list and can reserve the lots? If the dispatcher sees only amounts, the warehouse can choose the lots from its list. For a plan check availability and authority. To credit a dispatch, trace the request to the lots actually shipped. If choosing a particular lot changes later availability, check the remainder against the stock left by **that choice**. If the dispatcher must name the lots now, two plausible lists can support the same amount yet require different commands.
 
 #### C.29.3:4.4 - Construct result interpretation
 
-Identify the state or indication that the receiver can obtain, and explain how it yields the computational result. Give its scale, reference, timing and aggregation rule wherever those change the answer. When several observations yield an estimate, include their dependence in the sampling argument; the number of readings alone does not determine the estimate's uncertainty.
+Which indication is available? Derive its scale, reference, timing and aggregation from the execution. In §5.2 one volt means ten units at input and twenty at output. For an estimate from several readings include their dependence.
 
-Derive this interpretation from the executing relation. An input scale need not be the output scale. In the analog example below, each input uses one volt for ten units, while the output uses one volt for twenty units.
-
-Check whether different possible outcomes have become indistinguishable to the readout. Counting unavailable cards can bound occupancy without determining it. A command acknowledgment can establish receipt without establishing completed motion. In each case, return the consequence the indication supports.
-
-Use C.16 when reading the result requires a measurement model. Instrument loading, calibration, finite resolution or disturbances enter that model when they change the inference. A bound or another suitable indication can answer the question without reconstructing an inaccessible exact value.
+Which outcomes still look alike? Unavailable cards bound occupancy. Acknowledgment can establish command receipt while leaving completion open. Use a bound when it settles the question. For measurement (C.16), account for consequential loading, calibration, resolution and disturbance.
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
-Follow the inputs or histories covered by the claim through preparation, execution and interpretation. Establish the required relation from the operating rules, relevant evidence or both. A worked input can resolve an uncertain correspondence. A claim about one particular execution needs grounds about that execution, such as its recorded output under the agreed interpretation.
+Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For an invariant check the initial state and preservation at every step. Propagate approximation errors into the receiving quantity.
 
-For a finite case, a complete case analysis can suffice. For an invariant, show it in the initial state and show how every permitted operation preserves it. For an approximate result, propagate the losses to the quantity used by the receiver. For a sampler or statistical estimator, compare the distributions or estimation properties. Use the mathematical, numerical or empirical method appropriate to that claim.
+For a binary sampler targeting probability 0.5, suppose under the intended preparation the probability lies between 0.49 and 0.51. Then the discrepancy is at most 0.01, within tolerance 0.02. Estimating it from draws needs sampling assumptions and an uncertainty calculation.
 
-For example, a required binary sampler gives output 1 with probability 0.5. Suppose the device model gives probability p between 0.49 and 0.51 under the intended preparation. The absolute discrepancy in that probability is at most 0.01, so it meets a tolerance of 0.02. Comparing two individual draws cannot establish or refute that distributional result. Estimating p from a finite run requires the sampling assumptions and uncertainty calculation appropriate to those observations.
+**Check joint behavior.** For two independent fair bits, unequal outputs have probability 1/2. Returning one fair bit twice gives zero, despite each output being fair. Two independent fair draws restore probability 1/4 for each pair. Check that the device supplies that relationship.
 
-When the requested result contains several random components, compare their joint behavior. Suppose the target is a pair of independent fair bits. Preparing one fair bit B and returning (B,B) gives the right distribution at each output separately. But the target assigns probability 1/2 to unequal outputs; this system assigns probability 0. Using two independent draws gives each of the four pairs probability 1/4 and restores the requested result. The realization must provide that joint sampling behavior. When its observations are dependent, use the joint law or change how the second component is obtained.
-
-When a case can distinguish competing accounts of the realization, choose it from features that matter to the requested result, such as an endpoint of the command range, a different initial state, overlapping actions or indication error. A permitted input with a confirmed output outside tolerance refutes a claim that every execution meets it. Establish the input, output reading and operating conditions needed for that comparison. A pair of different draws can be entirely consistent with a probabilistic guarantee. Use the sampled outcomes and their probability law for the distributional question.
+Choose a distinguishing case where competing accounts differ, such as a range endpoint, initial state, overlap or readout error. One permitted execution confirmed outside tolerance refutes a universal guarantee. For a distributional guarantee use the probability law. Two differing draws alone settle neither fit nor failure.
 
 Separate three possible outcomes:
 
@@ -76099,13 +75780,11 @@ Separate three possible outcomes:
 
 #### C.29.3:4.6 - Repair the connection and its dependents
 
-Return to the part that changes the answer. Repair input preparation when a value cannot be represented. Repair the execution when permitted actions violate the intended operation. Repair readout when the available indication has been given the wrong meaning. Revise the physical or computational model when its retained state cannot express the relevant behavior.
+Repair preparation for an unrepresentable input, execution for a violated operation or interpretation for a misread output. If the state omits a relevant distinction, revise the model.
 
-Compare repairs by the result the work needs. Restricting a command range may be sufficient for one device. Splitting commands may preserve a larger range at the cost of extra execution time. Include the preparation, conversion, repeated execution and readout consumed by the proposed repair when comparing its cost with the available alternatives. A stronger sensor may be unnecessary when a conservative bound already settles the action.
+Compare repairs including preparation, conversion, repeated operation and readout. Restricting the range may suffice. Splitting commands can extend it at a cost in time. If a bound settles the action, the existing sensor may suffice.
 
-Revisit contributions that consume the changed value, meaning or condition. Retain independent results whose assumptions still hold. B.5.MPC connects this local repair to the wider physical, mathematical and computational question.
-
-When adapting the formulation and the apparatus together could improve the result, compare both directions. Ask which physical operations are available, how they can be interpreted computationally, and which change to the arrangement would make the useful operation easier or more reliable. C.29.2 develops the resulting formulation. Designing a new computational model or notation can require a substantial further method; name that task when the present construction reaches it.
+Recheck dependent uses of the changed quantity, meaning or condition. Retain results whose premises hold. When changing both model and apparatus, ask which computation the available operations support (C.29.2) and which physical change would ease execution or improve reliability (B.5.MPC). Identify any further model or notation design needed.
 
 #### C.29.3:4.7 - Return the result at the strength obtained
 
@@ -76313,6 +75992,7 @@ The selected answer combines a physical-realization comparison with scope-sensit
 | Should the device or the computational model change? | **Adapt** Stepney's 2019 co-design proposal and Kalita et al.'s 2026 substrate-to-model construction as the two-way return in :4.6. | A fixed-model implementation remains preferable when it meets the use at lower cost. The bosonic example demonstrates a methodology; it establishes no general performance advantage for every substrate. |
 | How is a stochastic program realized? | **Adapt** the distinction between a target stochastic program, its compiled kernels and its interpreted readout from [Amico et al. (2026), III and V](https://arxiv.org/html/2608.01615v1), in :4.1 and :4.5. | Comparing local operations, composed output laws and receiving-task results can reveal different failures. The preprint's compilation demonstrations do not establish a general hardware energy advantage. |
 | Must physical evolution reach equilibrium? | **Adapt** the finite-time approximation choice from [Thermodynamic natural gradient descent (2026), Results](https://www.nature.com/articles/s44335-025-00049-x), in :4.3. | A useful inner estimate can support the learning update before equilibrium. The reported thermodynamic timing is estimated; select the interval by the receiving computation's requirements. |
+| What must be fixed before a report? | **Adapt** the distinction between early and adjustable choices in [Ben-Tal et al. (2004), §1](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf). | §4.3.1 derives the test directly for whole lots. An allocation selected with advance knowledge can be unavailable at dispatch. |
 | How much additional checking is useful? | **Use** C.11.DUA to compare what a further observation, proof or trial could change. | A conditional design can be sufficient. An actual-performance or wider-range claim needs the grounds that its receiving use consumes. |
 
 Reconsider the realization when a required input, observation relation, execution condition or receiving tolerance changes. A new substrate or computational model can also change which preparation, operations and interpretation are worth developing.
@@ -90750,7 +90430,9 @@ For a claim that an agent can carry out that method, establish what the agent ca
 
 **Example of using two ontics to decide what carries over.** A control engineer wants to reuse a tracking guarantee. Recover the claim using the episteme ontic. Fix the reference trajectory, error measure, units and interval. A low time average of absolute error permits brief large excursions. A limit on the peak over the run bounds every excursion. What if we have only samples? For `n` exact readings of absolute error, the mean `m` and peak `M` satisfy `m ≤ M ≤ n m`. One reading could account for the whole sum `n m`. Even zero at every sample leaves the peak between samples open.
 
-**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. If the nearest sample is always within `δ` seconds, the error never exceeds `M + Lδ`. Sample both ends of the interval. Inside each gap the nearest sample is at most half that gap away. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice. To plan ahead, substitute a justified upper bound on the sampled peak. A jump in the reference can invalidate the rate bound. Apply it separately where it holds, checking both sides of the jump.
+**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. A sample at most `δ` seconds away gives a bound of `M + Lδ`. Sample both ends. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice because the nearest sample is at most half a gap away. To plan ahead justify the bound on the sampled peak. Check both sides of any jump in the reference that breaks the rate bound.
+
+**Change the use.** [How far does each reading reach](https://fpf.tools/C.27:3.5)? Keep the individual margins to recover a guarantee lost by substituting the single peak. Now require the operator to act *during* the run. The right-hand sample may still be in the future. Recover the interval for a choice from the same margin, the report's availability and the time to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Which part would have to change to let the operator wait longer?
 
 **Which controllers inherit the guarantee?** Suppose it holds for every controller of the original kind under the stated conditions. For the proposed subkind, show that its membership criterion entails the original one under the same interpretation (E.24.UK:4.2.3, C.3.1:4.1). On a closed finite domain you can instead check every member. Reopen that argument before adding a controller outside it. Check the load, sensing and rate assumptions separately. A faster controller of the original kind may violate the rate bound. A change of error measure calls for a fresh look at the claim.
 
@@ -90812,7 +90494,13 @@ A finite rulebook can still generate a new object at each application. For posit
 
 **What does the choice of language cost?** For example, give a reviewer `n` disjoint pairs of sources, one pair per point to check. Any selection of sources can arrive. A submission qualifies exactly when it contains at least one source from each pair. Suppose the reviewer accepts exactly when the submission includes every source on some list in a manual. The manual needs at least `2ⁿ` lists. Choose one source per point. Each such submission is minimal, so only its own list can qualify it.
 
-A reader who can combine alternatives within requirements can use a single instruction. *For each point, find at least one of its two sources.* Supply the pairs. If a rule language allows only joint premises but lets us name intermediate results, use two rules per point to establish that point and one rule requiring them all. That takes `2n + 1` rules. If one source loses standing, withdraw one rule. Half the minimal lists would need removal.
+A reader who can combine alternatives within requirements can use a single instruction. *For each point, find at least one of its two sources.* Supply the pairs. If a rule language allows only joint premises but lets us name intermediate results, use two rules per point to establish that point and one rule requiring them all. That takes `2n + 1` rules.
+
+**Can we restore a choice while the old argument still works?** Suppose one source temporarily loses standing. Disable one rule instead of removing half the lists. When it regains standing, restore the rule. Now prepare a submission. Start with one minimal selection that worked in the meantime. Substitute the restored source for its partner. The other `n−1` choices are independent, so the change restores `2ⁿ⁻¹` minimal selections. We need only the pairs and the rule to construct whichever one we want.
+
+An editor might also have removed the source from the procedure for finding evidence. Restoring the rule alone then leaves the source out of reach. While both can still be changed, trace the premise to both operations. Can the successor find the source and use it? One shared change can suffice for several applications if they all take their choices from that rule. Each local exclusion still needs its own review.
+
+The same substitution test works for ways of constructing a method when more permissions preserve every earlier construction. Can the successor obtain just the permissions needed for the old way? If so, test the replacement there. If permissions come in bundles, check each minimal allowed combination enabling the old way in the finite set of possibilities. Can the successor make the promised choice in each case? [C.40:4.12.2](https://fpf.tools/C.40:4.12.2) derives what to retain when methods compete for further development. One working substitute can preserve a conclusion while losing a choice of explanation.
 
 **Back to the synthesis.** Which operation has the reader learned, and which conclusion still needs its own grounds? A shorter expression may encode exactly the old knowledge. Compare a familiar form with teaching the operation. If the task is revealed later, which alternatives could one preparation still support (E.23.CDI:4.2.1)? On a changed task leave the choice to the practitioner.
 
@@ -93518,7 +93206,9 @@ What could losing access to some methods cost? For costs that vary linearly with
 
 A rejection can also tell you how to generate a different family. Which decisions had to agree in every design you could generate? Could you vary them separately while retaining every requirement? Use B.5.QD.CF:4.3 when several conflicts involve the same decisions. Conversely, which changes have to go together? If a refusal identifies an incompatible pair, use it to generate the next child (§4.11.1). Check whether the record that proves the rejection still lets you work out where a change could help (C.39.RO:4.6). Trace the first new proposal back to what its developer received. Did the earlier work supply the new rule, an answer for one case or the observations from which to devise the rule? See C.39:5.3 for an example.
 
-**Could two independent obstacles hide each other?** When you have a candidate known to meet the revised requirement, try it on the examiner directly. Separately, check whether the search could produce it before examination. Test both contributions even if one fails. A supplied candidate bypasses generation. A rejected output may never be shown to the developer. Use section 4.11 to distinguish impossibility from an unsuccessful sample. If you lack such a candidate, begin with the former reason for rejection and try to construct a case that the new requirement admits and the old one excludes.
+**Before designing a trial**, decide whether the successor needs any satisfactory answer, a particular alternative or a choice among ways to continue. An old answer may still work when the new choice is missing (C.22.1:9). Trace a proposal back to its construction. Which operation used the restriction? If a filter alone withheld the proposal, can you still obtain it? If a shared parameter or production rule prevents a variation the successor needs, change that operation (§4.11) or secure another way to produce the variant while the source is still available.
+
+**Could two obstacles hide each other?** Take a candidate known to meet the revised requirement. Try it on the examiner directly. Separately, can the search produce it before examination? Try both even if one fails. A supplied candidate bypasses generation. The developer may never see a rejected output. Without such a candidate, start from the old reason for rejection. Try to construct what it excluded and the new rule admits. An unsuccessful sample leaves the question open. What holds for every proposal the generator can make (§4.11)?
 
 For example, a shop must cover a two-metre opening. It can either use a continuous sheet or join two panels. In stock it has only one-metre panels. The revised specification permits an approved joint. Two such panels with that joint cover the opening and pass the load test.
 
@@ -94332,7 +94022,7 @@ Compare the complete cycle by the useful results and total effort obtained, incl
 
 When observations, descriptors or learned representations change, recompute affected characterizations. Can you still recover the needed observation? If necessary, examine the candidate again or leave the result open. Remove obsolete memberships, place each candidate under the current rule and resolve collisions. Keep useful old observations as history. Temporary alternatives can stand in for failed winners at the cost of upkeep and rechecking. Changing only the threshold for new entries leaves old comparisons in force.
 
-A redrawn map alone establishes no gain in behavior or coverage. Keep a way to explore beyond what the descriptor or generator learned. Which earlier rejections could change? Revisit those (§4.2). Even reinstating the old losers may leave a new line of development unexplored (§4.12.1).
+A new map alone establishes no gain in behavior or coverage. Which losers would win in the new groups (§4.12.2)? Revisit rejections whose grounds could change (§4.2) and keep a way to explore beyond what the descriptor or generator learned. Even reinstating the old losers can miss a new line of development (§4.12.1).
 
 Before discarding evidence try the proposed handover (C.18 §4.1). Can the next developer judge the earlier trial? If a repair is needed, can they also choose and make it? Two variants can fail alike yet need different repairs. If another trial is possible, group its outcomes by what the developer can tell apart in time. For a guarantee, find one feasible action per group that still secures completion in every case. Repeat at each choice with the means and time left (C.43 §4.3). If failure is allowed, compare risks and gains with and without the trial, including displaced work (C.43 §4.4).
 
@@ -94373,7 +94063,9 @@ This comparison preserves selectable alternatives. Sampling a child, matching th
 
 **Which parent should I try after moving group boundaries?** Return to the trials in §4.12. Suppose every attempt changes one parent and the selection rule uses past admissions. Assign each attempt to the **new group of the parent actually tried**, even for a parent long since displaced. Recover its features at selection, before the edit. Count success by whether its child entered the collection **at that attempt**. If the same parent feature determines all new intervals along one axis, keep attempts and successes at each distinct parent value. Sum within the new intervals. Moving a boundary past just one value recovers its two numbers by subtraction, so exact answers at every such boundary require those distinctions.
 
-Suppose the rule now prefers the larger historical success fraction between two groups that both have an available parent and partition the attempts, with at least one attempt in each. Out of `n` attempts, `s` succeeded. The first group has `a` attempts with `x` successes. It wins outright exactly when `x/a > (s−x)/(n−a)`, or `nx > as`. Give ties to the second. Test just the threshold `⌊as/n⌋ + 1` for `x`. If it exceeds `a`, the first group cannot win. With two earlier breakdowns of the same attempts, [C.29.1 §4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) can settle this comparison even if individual outcomes are missing. Check that the competing histories really could arise under the old selection rule before declaring a loss.
+Suppose the rule now prefers the larger historical success fraction between two groups that both have an available parent and partition the attempts, with at least one attempt in each. Out of `n` attempts, `s` succeeded. The first group has `a` attempts with `x` successes. It wins outright exactly when `x/a > (s−x)/(n−a)`, or `nx > as`. Give ties to the second. Test just the threshold `⌊as/n⌋ + 1` for `x`. If it exceeds `a`, the first group cannot win. With two earlier breakdowns of the same attempts and each attempt’s old and new group memberships, [C.29.1 §4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) can settle this comparison even if individual outcomes are missing. Check that the competing histories really could arise under the old selection rule before declaring a loss.
+
+**How long will that choice stand?** Keep the groups fixed. Suppose only failures of the second group follow and we want the first switch. After `r` failures test `(n+r)x > as`. While the second wins, keep a countdown of `⌊as/x⌋ + 1 − n` failures if `x > 0`. At zero successes in the first group it never overtakes. For example, give each group four trials in advance. Success counts (1,3) and (2,2) both give four successes and select the second. With (1,3) it takes nine more failures there to switch. With (2,2) it takes just one. If a success or a new grouping is possible, return to the distinctions it needs (C.29.1:4.4).
 
 **What if admission itself changes?** Suppose the archive keeps the method with the lower worst time across test sources. Use the timings in C.18 §4.4.5. Start with C, try B, then try A. Now withdraw X from scoring alone. Keep development resources and the other timings fixed. Which attempts succeeded?
 
@@ -94382,6 +94074,34 @@ Suppose the rule now prefers the larger historical success fraction between two 
 * **Let admission steer generation.** Suppose we always edit the incumbent. The same first edit still produces B from C. The recorded A came from B. After B fails to enter the archive, we would instead make a second edit to C. What can that edit produce? Recover the permitted edit, starting material and observations that still apply (§4.8.1). For example, if that edit uniquely gives D and ties favor the incumbent, we need only establish whether D finishes every remaining test in under 60 seconds to decide its admission. A previous trial under the same conditions might suffice. If none settles it, seek the missing result only if it matters (§4.8.2).
 
 Return to your search at the **first choice or change of state that could differ** (§4.8.3). Regrouping past successes can change the next parent while the archive still holds the same candidates. Conversely, an admission can change the archive even if the next parent stays the same. Carry the revised state forward. If a response is missing, what can you still conclude across possible continuations (§4.8.2)?
+
+##### C.40:4.12.2 - Which losing variants might the next developer need?
+
+*What could become possible if a restriction went away? What could win if we compared different groups? Can I still build it and make the next change?*
+
+Start with a finite collection of ways to construct candidates. Include ways you can recover even though the present generator skips them (§4.2). The successor learns which restrictions have been lifted before choosing a way. For each way x find the restrictions R(x) you must lift to use it. Suppose it works exactly when all those restrictions have been lifted. Others can be lifted without spoiling it. Check that lifting just R(x) is allowed. Keep the constructions and their results fixed. Check that the successor can actually perform them.
+
+**Which ways could we replace?** Try each under just its own permissions. Can the successor obtain the required result there with what you propose to keep? If so, the same construction works under every further relaxation. If no retained construction can do it there, that request defeats the handover. This is the same argument as testing a proposed derivation on the premises of the old rule (C.39.SMS:4.4).
+
+For one result with interchangeable constructions, keep one for each inclusion-minimal set of permissions. A larger set contains a minimal one. At a minimal set only a recipe requiring that set can work. This concerns the given constructions. A new generator can encode many of them together. If the successor must be free to choose a particular method or edit, include that choice in the result.
+
+**Which could win?** Suppose each group keeps one parent under a fixed strict total order after breaking ties. At the first opportunity for x, look for a better rival y in its group with
+
+`R(y) ⊆ R(x)`.
+
+That rival will still qualify whenever x does. Otherwise x wins when just R(x) is lifted. Keep or reconstruct the possible winners. Each excluded rival in turn loses to a better one until a retained winner is reached. For n constructions, at most `n(n−1)` pair checks suffice. Include the work of obtaining them and checking their requirements. If even the list is too large, use a shared construction where possible (C.39.SMS:4.4). A partial list establishes no absence of rivals outside it.
+
+**What if the developer can move a boundary?** Suppose the values of one characteristic form a partial order. Allow any split into a lower group and its complement, independently of permissions. A lower group containing a value must include everything below it. Keep equal values together and allow either group to be empty.
+
+Try x under just its own permissions. Its smallest possible lower group contains exactly the values at or below its own. Its smallest upper group contains exactly those at or above. Both splits are allowed. Keep x if it wins either comparison. If it loses both, every larger group on the corresponding side includes a rival that still beats it. Before discarding observations, check whether the rule for setting the boundary itself needs them.
+
+With common permissions, keep the best at each value for the calculation. If the values form a chain, scan from each end and keep each new leader. **Incomparable values need separate comparisons.** For example, suppose the only three values present are pairwise incomparable. Each can form a lower group on its own. Putting the worst between the others on a line would lose it in both scans.
+
+Use the diagram of immediate predecessors **among the distinct values present**. Two of these may be neighbours even if the full scale has intermediate values. Start each value with its own winner. Once all its immediate predecessors have contributed, pass the best so far to each immediate successor. This gives the best at or below each value, since every strictly lower value reaches it by such steps. Reverse the arrows and start afresh to find the best at or above. Each pass uses each arrow once.
+
+For example, methods A, B, C and D use successively more memory. From fastest to slowest they rank B, D, A, C. With equal permissions the scan from A keeps A and B. The scan from D keeps D and B. At a cut just after B the winners are B and D. Moving it to just after A brings back A. No single cut brings back C. With two cuts we can isolate C, so now we need all four. Now suppose D alone needs an extra permission. Without it C wins the upper group at the original cut. If the original groups can only merge and eligibility stays fixed, comparing their winners suffices.
+
+**Can we resume from the winner?** Recover the material, permission to change it and the means to perform the edit. A winner's name may settle a comparison. A parent that never wins might be the only way to produce a required child. For instance, C might be the only implementation with an editable parser. To add a new input format, retain C or a way to reproduce that parser. Try the edit (§4.12.1). If a new winner changes which candidates get generated, stop using the fixed collection at the first such change. Rebuild from there.
 
 ### C.40:5 - Archetypal Grounding
 
@@ -94818,6 +94538,8 @@ The newer line can develop the generator and its changes as well as its outputs.
 For useful retained diversity in :4.12, **adapt** the production, local comparison and archive-reuse connection in [MAP-Elites (2015), §3](https://arxiv.org/pdf/1504.04909) and [Cully and Demiris's modular QD account (2017), §III](https://arxiv.org/pdf/1708.09251). The latter separates collection organization from parent selection and repairs an archive replacement that can erode the retained range. These historical algorithms supply constructions, not a universal requirement for grids or behavioral distance. [AURORA, §IV](https://arxiv.org/html/2106.05648), extends the line to learned descriptors and rebuilding the affected collection. [Extract-QD (2025), §§2–3](https://arxiv.org/html/2502.06585), adds budgeted reexamination, removal and reinsertion under uncertain quality and descriptors. **Adapt** those returns; the numerical parameters remain implementation choices. [Lin et al. (2026), §§2–3 and 5](https://arxiv.org/html/2602.00478v1) supplies a different set-optimization construction when differentiable quality and descriptors are available. A finite direct construction, or one conditioned way with its needed planner as in [Batra et al. (2024), §§2 and 4](https://arxiv.org/html/2407.17515v1), remains a cheaper alternative. The controller's storage bound does not establish the whole planner's cost. Reopen when changed descriptors, noise, lost intermediates or complete cost changes which collection and continuing operation are useful.
 
 Section 4.12.1 **adapts** [partition refinement for strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) to the developer's choice of edit. A [symmetry of the search problem](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can establish correspondence without listing all the states. For choosing parents, compare [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4). We derive what to keep when regrouping old attempts. The comparison by fractions uses no exploration bonus.
+
+Section 4.12.2 uses the inclusion test for [minimal supporting assumptions](https://dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf#page=18) with permissions that enable constructions. We derive the rival and boundary tests for a fixed population. The [sliding boundaries](https://arxiv.org/pdf/1904.10656#page=4) can depend on the observed distribution. The [pyribs implementation](https://docs.pyribs.org/en/latest/_modules/ribs/archives/_sliding_boundaries_archive.html) remaps the current archive and its buffer. Keeping possible winners alone need not preserve the data to set a boundary.
 
 For use of a population, **adapt** [Pardoe, Ryoo and Miikkulainen (2005), §§2–3 and 6](https://gpbib.cs.ucl.ac.uk/gecco2005/docs/p1379.pdf)'s ensemble construction, its state/history limit and the proposed development of components by outcomes of their combinations. **Adapt** [Tansey, Feasley and Miikkulainen (2012), §§2–3, 5.2 and 6](https://wesleytansey.com/tansey.gecco12.pdf)'s learning from locally useful examples with an explicit acceptability rule, learning groups and choice of whether acquired weight changes are inherited. Its foraging result does not rank inheritance arrangements for every changing environment. These historical neural implementations establish neither universal ensemble benefit nor transfer of a person's capability. Sections 4.7, 4.8 and 4.10 provide the relevant state, expert and human contribution conditions; :4.12 connects retained differences to the operation that uses them. Reopen when selector inputs arrive too late, component state no longer follows actual actions, teaching suppresses useful variation, or one sufficient way makes the combined arrangement unnecessary.
 
@@ -100448,9 +100170,15 @@ Distinguish the change, the check, arrival of evidence, recognition, effect of t
 
 - **At regular intervals**, keep the frequency and shift the checks within the cycle. Could a change appear and disappear between them? Could the chance to act expire first? Trace which messages are combined, delayed, dropped or repeated. A terminal might show one notice on reopening whether one or five checks found the change. Faster checks can then cost more without advancing contact. Equal counts can also reach different decisions. If announcing the schedule affects preparation, vary the announcement separately.
 - **On an event**, identify who detects it and the capacity to handle several arrivals. A change in another job can prompt contact without telling you how the current job is going.
-- **When choosing the next check**, ask how long you can safely proceed on present evidence and which unexpected change would justify interrupting sooner. Establish how that change could be noticed between checks.
+- **When choosing the next check**, how long can you proceed on present evidence? Which unexpected changes would call for earlier contact? Who could detect them between checks, and how?
 
-**Can a retry make you miss the next occasion?** Take consecutive actual reads of one source at times a and b. One change can start at any instant t in `(a, b]` and stays visible for P time units, including the endpoint. Only a read can reveal it. Each read detects the change if then visible, including one starting at that instant. Until detection the change cannot affect the schedule. The first detection starts the response. For detection at b the effect always occurs at f, allowing for delivery and execution. The work requires that effect within W of onset.
+**Must you act before a limit could be crossed?** In [C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1) each report supports decisions in one interval. Say the observation covers the next `R` seconds. It takes `d` seconds to make it usable and `a` more for an action to take effect. The interval starts `d` seconds after the observation and ends `a` seconds before the cover expires. With the same reach and fixed delays, suppose both endpoints permit action. Successive intervals touch or overlap exactly when the time `h` between observations satisfies
+
+`h + d + a ≤ R.`
+
+This tests continuous availability of that justification between reports. At equality, could the new report change a command due on that very tick? Check the first and last opportunities separately. With varying reach, follow the furthest expiry among usable reports. Allow for the attention the checks themselves take. If a new report can give less cover or never arrive, arrange to recover the intention and act under the old bound while you still can. Faster checks alone cannot close a gap when `d + a ≥ R` and `h > 0`.
+
+**Can a retry make you miss the next occasion?** Now the change has to occur before you can detect it. Measure times afresh. Take consecutive actual reads of one source at times a and b. One change can start at any instant t in `(a, b]` and stays visible for P time units, including the endpoint. Only a read can reveal it. Each read detects the change if then visible, including one starting at that instant. Until detection the change cannot affect the schedule. The first detection starts the response. For detection at b the effect always occurs at f, allowing for delivery and execution. The work requires that effect within W of onset.
 
 The read at b detects a change exactly when `b − t ≤ P`. As t approaches a from above, `b − t` approaches `b − a`. Thus detection is guaranteed for every onset exactly when `b − a ≤ P`. With that guarantee the wait for the effect is `f − t`, which can likewise approach `f − a`. Every onset therefore gets a timely response if and only if `f − a ≤ W`. Apply both bounds to every possible gap, including a check postponed or lost to a retry. If checks stop while a change can still occur, this route loses the guarantee. Who else could detect it?
 
