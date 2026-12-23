@@ -1377,6 +1377,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.39.SMS"
     },
     {
+      "id": "C.39.SQ",
+      "title": "Evaluate and Improve a Synthesis",
+      "staticPath": "/generated/patterns/C.39.SQ"
+    },
+    {
       "id": "C.39.WA",
       "title": "Develop an Account of the Whole Subject",
       "staticPath": "/generated/patterns/C.39.WA"
@@ -1715,6 +1720,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "E.11.DSG",
       "title": "Architectural Reference",
       "staticPath": "/generated/patterns/E.11.DSG"
+    },
+    {
+      "id": "E.11.FIND",
+      "title": "Find a Pattern for Your Work",
+      "staticPath": "/generated/patterns/E.11.FIND"
     },
     {
       "id": "E.11.PFP",
