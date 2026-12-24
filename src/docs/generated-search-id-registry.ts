@@ -1512,6 +1512,16 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.44"
     },
     {
+      "id": "C.45",
+      "title": "Design How Signs Guide Thought and Action",
+      "staticPath": "/generated/patterns/C.45"
+    },
+    {
+      "id": "C.46",
+      "title": "Choose and Revise Help by What It Makes Possible",
+      "staticPath": "/generated/patterns/C.46"
+    },
+    {
       "id": "D.1",
       "title": "Clarify an Ethical Claim's Value Basis (Value Plurality)",
       "staticPath": "/generated/patterns/D.1"
@@ -1535,6 +1545,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "D.5",
       "title": "Bias Audit and Ethical Assurance",
       "staticPath": "/generated/patterns/D.5"
+    },
+    {
+      "id": "D.6",
+      "title": "Multiscale Ethics — Choosing Ends, Means and Your Part in the Work",
+      "staticPath": "/generated/patterns/D.6"
     },
     {
       "id": "E.1",
