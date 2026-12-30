@@ -92,6 +92,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/A.2.8.PER"
     },
     {
+      "id": "A.2.8.RT",
+      "title": "Establish Who Can Require or Change What",
+      "staticPath": "/generated/patterns/A.2.8.RT"
+    },
+    {
       "id": "A.2.9",
       "title": "U.SpeechAct — Communicative Work and Its Intended Use",
       "staticPath": "/generated/patterns/A.2.9"
@@ -247,6 +252,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/A.6.3.RT.OE"
     },
     {
+      "id": "A.6.3.RT.OE.LR",
+      "title": "Express and Reconstruct a Line of Reasoning",
+      "staticPath": "/generated/patterns/A.6.3.RT.OE.LR"
+    },
+    {
       "id": "A.6.4",
       "title": "EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities",
       "staticPath": "/generated/patterns/A.6.4"
@@ -287,6 +297,36 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/A.6.C"
     },
     {
+      "id": "A.6.CO",
+      "title": "Design Cooperation Between Autonomous Agents",
+      "staticPath": "/generated/patterns/A.6.CO"
+    },
+    {
+      "id": "A.6.CO.AL",
+      "title": "Align What Participants Can Conclude About an Undertaking",
+      "staticPath": "/generated/patterns/A.6.CO.AL"
+    },
+    {
+      "id": "A.6.CO.FIX",
+      "title": "Make Local Corrections Work Together",
+      "staticPath": "/generated/patterns/A.6.CO.FIX"
+    },
+    {
+      "id": "A.6.CO.NET",
+      "title": "Design an Offer Through a Group or Intermediary",
+      "staticPath": "/generated/patterns/A.6.CO.NET"
+    },
+    {
+      "id": "A.6.CO.RE",
+      "title": "Decide What to Rely On and What to Check",
+      "staticPath": "/generated/patterns/A.6.CO.RE"
+    },
+    {
+      "id": "A.6.CO.ST",
+      "title": "Coordinate Through the Work Itself",
+      "staticPath": "/generated/patterns/A.6.CO.ST"
+    },
+    {
       "id": "A.6.F",
       "title": "Function and Functional Precision Restoration (RPR-FUNCTION)",
       "staticPath": "/generated/patterns/A.6.F"
@@ -325,6 +365,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "A.6.REL",
       "title": "Relation Obtaining and Individuation: Distinguish Occurrences When Needed",
       "staticPath": "/generated/patterns/A.6.REL"
+    },
+    {
+      "id": "A.6.RO",
+      "title": "Choose Which Reporting Options to Offer Together",
+      "staticPath": "/generated/patterns/A.6.RO"
     },
     {
       "id": "A.6.RSIG",
@@ -400,6 +445,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "A.13",
       "title": "The Agential Role & Agency Spectrum",
       "staticPath": "/generated/patterns/A.13"
+    },
+    {
+      "id": "A.13.IP",
+      "title": "Infer an Agent’s Policy or Aim from Its Actions",
+      "staticPath": "/generated/patterns/A.13.IP"
     },
     {
       "id": "A.14",
@@ -572,6 +622,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/A.21"
     },
     {
+      "id": "A.21.AU",
+      "title": "Put Authority Checks Where They Can Still Govern Action",
+      "staticPath": "/generated/patterns/A.21.AU"
+    },
+    {
       "id": "A.22",
       "title": "Structure and Structural Views",
       "staticPath": "/generated/patterns/A.22"
@@ -740,6 +795,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "B.5.MPC",
       "title": "Connect Physical, Mathematical and Computational Reasoning",
       "staticPath": "/generated/patterns/B.5.MPC"
+    },
+    {
+      "id": "B.5.MPC.IC",
+      "title": "Choose Indications and Commands for a Required Physical Effect",
+      "staticPath": "/generated/patterns/B.5.MPC.IC"
     },
     {
       "id": "B.5.MPC.R",
@@ -1082,6 +1142,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.26.3"
     },
     {
+      "id": "C.26.3.OR",
+      "title": "Choose Observations and Responses within a Shared Reserve",
+      "staticPath": "/generated/patterns/C.26.3.OR"
+    },
+    {
       "id": "C.27",
       "title": "Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change",
       "staticPath": "/generated/patterns/C.27"
@@ -1105,6 +1170,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "C.28.CM",
       "title": "Construct and Challenge a Causal Model",
       "staticPath": "/generated/patterns/C.28.CM"
+    },
+    {
+      "id": "C.28.IE",
+      "title": "Intervene and Keep the Evidence Needed Later",
+      "staticPath": "/generated/patterns/C.28.IE"
     },
     {
       "id": "C.28.MR",
@@ -1192,6 +1262,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.31.ASAP"
     },
     {
+      "id": "C.31.IA",
+      "title": "Group Changes for Independent Adoption",
+      "staticPath": "/generated/patterns/C.31.IA"
+    },
+    {
       "id": "C.31.RSA",
       "title": "Reusable Structure Accounting",
       "staticPath": "/generated/patterns/C.31.RSA"
@@ -1257,6 +1332,16 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.32.MWA.PP"
     },
     {
+      "id": "C.32.MWA.RL",
+      "title": "Choose Which Changes to Release Together",
+      "staticPath": "/generated/patterns/C.32.MWA.RL"
+    },
+    {
+      "id": "C.32.MWA.TR",
+      "title": "Choose What to Hand Over and Keep the Means to Intervene",
+      "staticPath": "/generated/patterns/C.32.MWA.TR"
+    },
+    {
       "id": "C.32.P2S",
       "title": "Problem-to-Structure Architecturing Unfolding",
       "staticPath": "/generated/patterns/C.32.P2S"
@@ -1317,6 +1402,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.37.MM"
     },
     {
+      "id": "C.37.MM.IE",
+      "title": "Design Independent Edits through Related Views",
+      "staticPath": "/generated/patterns/C.37.MM.IE"
+    },
+    {
       "id": "C.37.MP",
       "title": "Maintain a Method Representation Profile",
       "staticPath": "/generated/patterns/C.37.MP"
@@ -1337,6 +1427,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.39.GA"
     },
     {
+      "id": "C.39.INV",
+      "title": "Invent a Method",
+      "staticPath": "/generated/patterns/C.39.INV"
+    },
+    {
       "id": "C.39.MC",
       "title": "Continue Method Development from Changed Conditions",
       "staticPath": "/generated/patterns/C.39.MC"
@@ -1345,6 +1440,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "C.39.MF",
       "title": "Choose and Reopen a Method Development Focus",
       "staticPath": "/generated/patterns/C.39.MF"
+    },
+    {
+      "id": "C.39.PAR",
+      "title": "Change How You Devise Methods",
+      "staticPath": "/generated/patterns/C.39.PAR"
     },
     {
       "id": "C.39.QR",
@@ -1372,9 +1472,19 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.39.SA"
     },
     {
+      "id": "C.39.SC",
+      "title": "Track Structural Coordinates in Reasoning",
+      "staticPath": "/generated/patterns/C.39.SC"
+    },
+    {
       "id": "C.39.SMS",
       "title": "Build and Revise a Methodological Synthesis across Schools and Practices",
       "staticPath": "/generated/patterns/C.39.SMS"
+    },
+    {
+      "id": "C.39.SMS.MP",
+      "title": "Decide Which Models to Supply and Whom to Teach",
+      "staticPath": "/generated/patterns/C.39.SMS.MP"
     },
     {
       "id": "C.39.SQ",
@@ -1412,6 +1522,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.40.DC"
     },
     {
+      "id": "C.40.EV",
+      "title": "Explain and Shape Evolvability",
+      "staticPath": "/generated/patterns/C.40.EV"
+    },
+    {
       "id": "C.40.JD",
       "title": "Develop a Way, Its Holder and Its Provision Together",
       "staticPath": "/generated/patterns/C.40.JD"
@@ -1420,6 +1535,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "C.40.JF",
       "title": "Qualify Dependencies and Joint Reachability",
       "staticPath": "/generated/patterns/C.40.JF"
+    },
+    {
+      "id": "C.40.LG",
+      "title": "Establish What Learning Would Add",
+      "staticPath": "/generated/patterns/C.40.LG"
     },
     {
       "id": "C.40.NP",
@@ -1503,13 +1623,28 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "C.43",
-      "title": "Connect Observation, Choice and Action in Control",
+      "title": "Control a Process: Coordinate Planning and Correction",
       "staticPath": "/generated/patterns/C.43"
+    },
+    {
+      "id": "C.43.CT",
+      "title": "Keep Control through a Change of Controller",
+      "staticPath": "/generated/patterns/C.43.CT"
+    },
+    {
+      "id": "C.43.EX",
+      "title": "Explain a Control Response",
+      "staticPath": "/generated/patterns/C.43.EX"
     },
     {
       "id": "C.44",
       "title": "Engineer Attention Control for Work with Multiple Demands",
       "staticPath": "/generated/patterns/C.44"
+    },
+    {
+      "id": "C.44.BR",
+      "title": "Decide What Can Wait Until You Return",
+      "staticPath": "/generated/patterns/C.44.BR"
     },
     {
       "id": "C.45",
@@ -1550,6 +1685,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "D.6",
       "title": "Multiscale Ethics — Choosing Ends, Means and Your Part in the Work",
       "staticPath": "/generated/patterns/D.6"
+    },
+    {
+      "id": "D.7",
+      "title": "Design a Service That Protects Those at Risk",
+      "staticPath": "/generated/patterns/D.7"
     },
     {
       "id": "E.1",
@@ -2023,7 +2163,7 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
     },
     {
       "id": "F.19",
-      "title": "Ontology-First Plain Technical Rewriting",
+      "title": "Rewrite Technical Prose So Readers Can Use It",
       "staticPath": "/generated/patterns/F.19"
     },
     {
