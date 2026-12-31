@@ -1657,6 +1657,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.46"
     },
     {
+      "id": "C.47",
+      "title": "Explain a Mathematical Method in Natural Language",
+      "staticPath": "/generated/patterns/C.47"
+    },
+    {
       "id": "D.1",
       "title": "Clarify an Ethical Claim's Value Basis (Value Plurality)",
       "staticPath": "/generated/patterns/D.1"
