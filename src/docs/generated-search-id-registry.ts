@@ -1642,9 +1642,19 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.44"
     },
     {
+      "id": "C.44.AR",
+      "title": "Evaluate Attentional Reliability in Work",
+      "staticPath": "/generated/patterns/C.44.AR"
+    },
+    {
       "id": "C.44.BR",
       "title": "Decide What Can Wait Until You Return",
       "staticPath": "/generated/patterns/C.44.BR"
+    },
+    {
+      "id": "C.44.RG",
+      "title": "Redirect Attention When Work Drifts from the Goal",
+      "staticPath": "/generated/patterns/C.44.RG"
     },
     {
       "id": "C.45",
@@ -2065,6 +2075,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "id": "F.0.2.MA",
       "title": "Synthesize and Allocate Method Contributions",
       "staticPath": "/generated/patterns/F.0.2.MA"
+    },
+    {
+      "id": "F.0.2.OA",
+      "title": "Build a Shared Ontology from Different Accounts",
+      "staticPath": "/generated/patterns/F.0.2.OA"
     },
     {
       "id": "F.0.2.RC",
