@@ -1642,9 +1642,19 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.44"
     },
     {
+      "id": "C.44.AR",
+      "title": "Evaluate Attentional Reliability in Work",
+      "staticPath": "/generated/patterns/C.44.AR"
+    },
+    {
       "id": "C.44.BR",
       "title": "Decide What Can Wait Until You Return",
       "staticPath": "/generated/patterns/C.44.BR"
+    },
+    {
+      "id": "C.44.RG",
+      "title": "Redirect Attention When Work Drifts from the Goal",
+      "staticPath": "/generated/patterns/C.44.RG"
     },
     {
       "id": "C.45",
