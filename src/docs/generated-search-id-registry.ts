@@ -1697,6 +1697,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.47"
     },
     {
+      "id": "C.48",
+      "title": "What Is Worth Pursuing? Goals and Usefulness",
+      "staticPath": "/generated/patterns/C.48"
+    },
+    {
       "id": "D.1",
       "title": "Clarify an Ethical Claim's Value Basis (Value Plurality)",
       "staticPath": "/generated/patterns/D.1"
