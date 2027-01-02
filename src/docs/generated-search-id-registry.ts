@@ -42,6 +42,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/A.1.STM"
     },
     {
+      "id": "A.1.USE",
+      "title": "Develop a Concept for a Whole in Use",
+      "staticPath": "/generated/patterns/A.1.USE"
+    },
+    {
       "id": "A.2",
       "title": "System-Role Kinds and Assignments",
       "staticPath": "/generated/patterns/A.2"
@@ -1002,6 +1007,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.11.DUA"
     },
     {
+      "id": "C.11.GD",
+      "title": "Choose How to Decide as a Group",
+      "staticPath": "/generated/patterns/C.11.GD"
+    },
+    {
       "id": "C.11.MV",
       "title": "Compare the Worth of a Method Option",
       "staticPath": "/generated/patterns/C.11.MV"
@@ -1302,6 +1312,11 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.32.CONWAY"
     },
     {
+      "id": "C.32.CT",
+      "title": "Design a Creator Team and Its Work Together",
+      "staticPath": "/generated/patterns/C.32.CT"
+    },
+    {
       "id": "C.32.FAIL",
       "title": "Architecture Failure Recognition and Repair",
       "staticPath": "/generated/patterns/C.32.FAIL"
@@ -1442,9 +1457,19 @@ export const SEARCH_ID_REGISTRY: SearchIdRegistry = {
       "staticPath": "/generated/patterns/C.39.MF"
     },
     {
+      "id": "C.39.MWP",
+      "title": "Refine a Method and a Work Plan Together",
+      "staticPath": "/generated/patterns/C.39.MWP"
+    },
+    {
       "id": "C.39.PAR",
       "title": "Change How You Devise Methods",
       "staticPath": "/generated/patterns/C.39.PAR"
+    },
+    {
+      "id": "C.39.PTW",
+      "title": "Principles-to-Work",
+      "staticPath": "/generated/patterns/C.39.PTW"
     },
     {
       "id": "C.39.QR",
